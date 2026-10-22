@@ -1,0 +1,95 @@
+train_brand,category,question
+十六茶,beverage,買いたいか
+アフラック,life_insurance,好感がもてるか
+住友生命,life_insurance,好感がもてるか
+第一生命,life_insurance,好感がもてるか
+日本生命,life_insurance,好感がもてるか
+明治安田生命,life_insurance,好感がもてるか
+PayPay,payment,利用したいか
+ドクターシーラボ アクアコラーゲンゲル エンリッチリフトEX,beauty,買いたいか
+d払い,payment,利用したいか
+資生堂 ザ・コラーゲン,beauty,買いたいか
+りそな銀行,bank,口座を開設したいか
+三井住友銀行,bank,口座を開設したいか
+三菱UFJ銀行,bank,口座を開設したいか
+楽天銀行,bank,口座を開設したいか
+SUUMO,housing_info,利用したいか
+LIFULL HOME'S,housing_info,利用したいか
+いい部屋ネット,housing_info,利用したいか
+アクサのダイレクト自動車保険,car_insurance,好感がもてるか
+ソニー損保の自動車保険,car_insurance,好感がもてるか
+スカパー！,video,加入・継続したいか
+N BOX,car_model,次の車の候補か
+インディード,job,利用したいか
+タウンワーク,job,利用したいか
+マイナビバイト,job,利用したいか
+ハスラー,car_model,次の車の候補か
+au PAY,payment,利用したいか
+午後の紅茶 ミルクティー,beverage,買いたいか
+タント,car_model,次の車の候補か
+NTTドコモ,telecom,契約したいか
+SoftBank,telecom,契約したいか
+au,telecom,契約したいか
+Zoom,biz_tool,利用したいか
+Google Meet,biz_tool,利用したいか
+Microsoft Teams,biz_tool,利用したいか
+Slack,biz_tool,利用したいか
+Chatwork,biz_tool,利用したいか
+LINE WORKS,biz_tool,利用したいか
+Mattermost,biz_tool,利用したいか
+Webex,biz_tool,利用したいか
+Panasonic 冷蔵庫,appliance,買いたいか
+三菱電機 冷蔵庫,appliance,買いたいか
+東芝 冷蔵庫,appliance,買いたいか
+日立 冷蔵庫,appliance,買いたいか
+Panasonic タテ型洗濯機,appliance,買いたいか
+東芝 タテ型洗濯機,appliance,買いたいか
+アイリスオーヤマ タテ型洗濯機,appliance,買いたいか
+Panasonic ドラム式洗濯機,appliance,買いたいか
+東芝 ドラム式洗濯機,appliance,買いたいか
+アイリスオーヤマ ドラム式洗濯機,appliance,買いたいか
+Uber Eats,delivery,利用したいか
+出前館,delivery,利用したいか
+menu,delivery,利用したいか
+楽天モバイル,telecom,契約したいか
+UQ mobile,telecom,契約したいか
+ワイモバイル,telecom,契約したいか
+ahamo,telecom,利用したいか
+povo,telecom,利用したいか
+LINEMO,telecom,利用したいか
+ＳＯＭＰＯダイレクト損害保険の自動車保険,car_insurance,好感がもてるか
+Hulu,video,加入・継続したいか
+タフト,car_model,次の車の候補か
+スペーシア,car_model,次の車の候補か
+パーフェクトワン 薬用リンクルストレッチジェル,beauty,買いたいか
+デコルテ リポソーム アドバンスト リペアセラム,beauty,買いたいか
+トランシーノ ホワイトCプレミアム,beauty,買いたいか
+トランシーノ 薬用メラノシグナルエッセンス,beauty,買いたいか
+Lemino,video,加入・継続したいか
+大正製薬 アルフェ,beauty,買いたいか
+ハイチオール ホワイティア プレミアム,beauty,買いたいか
+アサヒ おいしい水,beverage,買いたいか
+TVer,video,利用したいか
+ABEMA,video,利用したいか
+Netflix,video,利用したいか
+Amazonプライム・ビデオ,video,利用したいか
+プリオール 薬用うるおい美リフトゲル,beauty,買いたいか
+ランコム ジェニフィック アルティメ セラム,beauty,買いたいか
+HAKU メラノフォーカスIV,beauty,買いたいか
+明治　アミノコラーゲン,beauty,買いたいか
+SHISEIDO アルティミューン パワライジング セラム,beauty,買いたいか
+三菱自動車,car_maker,次の車の候補メーカーか
+トヨタ,car_maker,次の車の候補メーカーか
+日産,car_maker,次の車の候補メーカーか
+ホンダ,car_maker,次の車の候補メーカーか
+マツダ,car_maker,次の車の候補メーカーか
+スバル,car_maker,次の車の候補メーカーか
+ONE BY KOSE メラノショット W / メラノショット P,beauty,買いたいか
+ホワイトロジスト ネオジェネシス ブライトニング コンセントレイト/クロノジェネシス ブライトニング コンセントレイト,beauty,買いたいか
+NHK ONE,video,利用したいか
+三井不動産,real_estate,事業内容を知っているか
+三菱地所,real_estate,事業内容を知っているか
+住友不動産,real_estate,事業内容を知っているか
+森ビル,real_estate,事業内容を知っているか
+野村不動産,real_estate,事業内容を知っているか
+東急不動産,real_estate,事業内容を知っているか

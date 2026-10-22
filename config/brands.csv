@@ -1,0 +1,95 @@
+brand_code,brand_name,category,l3_holdout
+B00000819,十六茶,beverage,1
+B00001729,アフラック,life_insurance,1
+B00001730,住友生命,life_insurance,0
+B00001731,第一生命,life_insurance,0
+B00001732,日本生命,life_insurance,0
+B00001733,明治安田生命,life_insurance,0
+B00002819,PayPay,payment,1
+B00003126,ドクターシーラボ アクアコラーゲンゲル エンリッチリフトEX,beauty,0
+B00003226,d払い,payment,0
+B00003330,資生堂 ザ・コラーゲン,beauty,0
+B00003439,りそな銀行,bank,0
+B00003440,三井住友銀行,bank,0
+B00003441,三菱UFJ銀行,bank,0
+B00003442,楽天銀行,bank,0
+B00003487,SUUMO,housing_info,0
+B00003488,LIFULL HOME'S,housing_info,0
+B00003489,いい部屋ネット,housing_info,0
+B00003499,アクサのダイレクト自動車保険,car_insurance,0
+B00003500,ソニー損保の自動車保険,car_insurance,0
+B00003524,スカパー！,video,0
+B00003526,N BOX,car_model,1
+B00003535,インディード,job,0
+B00003536,タウンワーク,job,0
+B00003537,マイナビバイト,job,0
+B00003553,ハスラー,car_model,0
+B00003555,au PAY,payment,0
+B00003557,午後の紅茶 ミルクティー,beverage,1
+B00003561,タント,car_model,0
+B00003567,NTTドコモ,telecom,0
+B00003568,SoftBank,telecom,0
+B00003569,au,telecom,0
+B00003721,Zoom,biz_tool,0
+B00003723,Google Meet,biz_tool,0
+B00003724,Microsoft Teams,biz_tool,0
+B00003725,Slack,biz_tool,0
+B00003726,Chatwork,biz_tool,0
+B00003727,LINE WORKS,biz_tool,0
+B00003728,Mattermost,biz_tool,0
+B00003729,Webex,biz_tool,0
+B00003730,Panasonic 冷蔵庫,appliance,0
+B00003731,三菱電機 冷蔵庫,appliance,0
+B00003732,東芝 冷蔵庫,appliance,0
+B00003733,日立 冷蔵庫,appliance,0
+B00003734,Panasonic タテ型洗濯機,appliance,0
+B00003735,東芝 タテ型洗濯機,appliance,0
+B00003736,アイリスオーヤマ タテ型洗濯機,appliance,0
+B00003737,Panasonic ドラム式洗濯機,appliance,0
+B00003738,東芝 ドラム式洗濯機,appliance,0
+B00003739,アイリスオーヤマ ドラム式洗濯機,appliance,0
+B00004063,Uber Eats,delivery,1
+B00004064,出前館,delivery,0
+B00004065,menu,delivery,0
+B00004071,楽天モバイル,telecom,0
+B00004072,UQ mobile,telecom,0
+B00004073,ワイモバイル,telecom,0
+B00004096,ahamo,telecom,0
+B00004097,povo,telecom,0
+B00004098,LINEMO,telecom,0
+B00004100,ＳＯＭＰＯダイレクト損害保険の自動車保険,car_insurance,0
+B00004164,Hulu,video,0
+B00004165,タフト,car_model,0
+B00004166,スペーシア,car_model,0
+B00004755,パーフェクトワン 薬用リンクルストレッチジェル,beauty,0
+B00004757,デコルテ リポソーム アドバンスト リペアセラム,beauty,0
+B00004991,トランシーノ ホワイトCプレミアム,beauty,1
+B00004995,トランシーノ 薬用メラノシグナルエッセンス,beauty,0
+B00005225,Lemino,video,0
+B00005288,大正製薬 アルフェ,beauty,0
+B00005347,ハイチオール ホワイティア プレミアム,beauty,0
+B00005401,アサヒ おいしい水,beverage,1
+B00005486,TVer,video,0
+B00005488,ABEMA,video,0
+B00005489,Netflix,video,0
+B00005490,Amazonプライム・ビデオ,video,0
+B00005572,プリオール 薬用うるおい美リフトゲル,beauty,0
+B00005595,ランコム ジェニフィック アルティメ セラム,beauty,0
+B00005632,HAKU メラノフォーカスIV,beauty,0
+B00005642,明治　アミノコラーゲン,beauty,0
+B00005684,SHISEIDO アルティミューン パワライジング セラム,beauty,0
+B00005848,三菱自動車,car_maker,0
+B00005849,トヨタ,car_maker,0
+B00005850,日産,car_maker,1
+B00005851,ホンダ,car_maker,0
+B00005852,マツダ,car_maker,0
+B00005853,スバル,car_maker,0
+B00005869,ONE BY KOSE メラノショット W / メラノショット P,beauty,1
+B00005870,ホワイトロジスト ネオジェネシス ブライトニング コンセントレイト/クロノジェネシス ブライトニング コンセントレイト,beauty,0
+B00005878,NHK ONE,video,0
+B00001442,三井不動産_企業認知,real_estate,1
+B00001443,三菱地所_企業認知,real_estate,0
+B00001444,住友不動産_企業認知,real_estate,0
+B00001445,森ビル_企業認知,real_estate,0
+B00001446,野村不動産_企業認知,real_estate,0
+B00005646,東急不動産_企業認知,real_estate,0

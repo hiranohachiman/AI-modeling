@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+# Data files (large / competition data)
+*.csv
+*.xlsx
+*.parquet
+
+# Artifacts (models, submissions, oof, etc.)
+artifacts/
+
+# CatBoost
+catboost_info/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Allow config CSVs
+!config/**/*.csv

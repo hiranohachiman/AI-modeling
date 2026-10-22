@@ -1,0 +1,58 @@
+key_type,key,tightness,note
+category,beauty,1.0,スキンケア/アンチエイジング化粧品の購入意向に直結
+category,beverage,1.0,茶系・紅茶・水・炭酸・缶コーヒーの購入意向に直結
+category,delivery,1.0,食事宅配サービスの利用意向に直結
+category,housing_info,0.8,賃貸住宅を探す予定(住宅情報サイト利用と近い)
+category,life_insurance,0.7,保険の新規加入/見直し意向(商品ではなく会社の意向)
+category,car_insurance,0.7,保険の新規加入/見直し意向
+category,car_model,0.7,自家用車の購入予定(車種の意向とは粒度が違う)
+category,car_maker,0.6,自家用車の購入予定(メーカー好意とは粒度が違う)
+category,telecom,0.6,携帯キャリア見直し/スマホ購入(キャリア契約意向とは少しずれる)
+category,video,0.4,映画を見たい(動画配信の加入意向とは弱い対応)
+category,bank,0.3,資産運用(口座を持ちたいとは別物)
+category,real_estate,0.3,賃貸住宅(デベロッパーの好感とは別物)
+category,payment,0.0,対応する PI_CAT なし
+category,job,0.0,対応する PI_CAT なし
+category,biz_tool,0.0,対応する PI_CAT なし
+category,appliance,0.0,対応する PI_CAT なし
+brand,大正製薬 アルフェ,0.8,ドリンク剤/ビタミン剤(医薬品)
+brand,明治　アミノコラーゲン,0.8,サプリ/ビタミン剤/アンチエイジング
+brand,ハイチオール ホワイティア プレミアム,0.8,ビタミン剤(医薬品)/スキンケア
+brand,資生堂 ザ・コラーゲン,0.8,サプリ/ビタミン剤/アンチエイジング
+test_category,topical_analgesic,0.8,鎮痛剤/頭痛薬(貼り薬と内服の違いはある)
+test_category,antifungal,0.0,対応する PI_CAT なし
+test_category,laundry,0.9,家庭用洗剤に直結
+test_category,fabric_softener,0.7,家庭用洗剤(柔軟剤は洗剤の周辺)
+test_category,deodorizer,0.5,家庭用洗剤(消臭剤は住宅用洗剤の周辺)
+test_category,blood_donation,0.0,対応する PI_CAT なし
+test_category,beauty,1.0,スキンケア/アンチエイジングに直結
+test_category,green_tea,1.0,茶系飲料に直結
+test_category,barley_tea,1.0,茶系飲料に直結
+test_category,black_tea,1.0,紅茶系飲料に直結
+test_category,coffee,1.0,缶コーヒー/チルドカップコーヒーに直結
+test_category,carbonated,1.0,炭酸飲料に直結
+test_category,water,1.0,ミネラルウォーターに直結
+test_category,sparkling_water,0.8,ミネラルウォーター/炭酸
+test_category,juice,1.0,果汁飲料に直結
+test_category,lactic,0.9,ヨーグルト/乳製品
+test_category,calpis,0.5,乳製品/スポーツドリンク/炭酸(いずれも部分一致)
+test_category,beer,1.0,ビールに直結
+test_category,liquor,0.8,酎ハイ・カクテル
+test_category,otc_vitamin,0.9,ビタミン剤(医薬品)/ドリンク剤
+test_category,beauty_supplement,0.7,ビタミン剤/スキンケア
+test_category,haircare,1.0,ヘアケア製品に直結
+test_category,education,0.9,通信教育に直結
+test_category,housing,0.8,賃貸住宅を探す予定
+test_category,moving,0.5,賃貸住宅(引越し需要の代理)
+test_category,travel,0.9,海外/国内旅行に直結
+test_category,loan,1.0,カードローンに直結
+test_category,apparel,0.3,ファストファッション店(紳士服店とは別)
+test_category,fast_food,0.3,インスタント食品(弱い代理)
+test_category,restaurant,0.0,対応する PI_CAT なし
+test_category,oral_care,0.0,対応する PI_CAT なし
+test_category,car_model,0.7,自家用車の購入予定
+test_category,car_maker,0.6,自家用車の購入予定
+test_category,bank,0.3,資産運用
+test_category,railway,0.4,国内旅行(鉄道好感の弱い代理)
+test_category,real_estate,0.3,賃貸住宅
+test_brand,ユニクロ,0.9,ファストファッション店に直結

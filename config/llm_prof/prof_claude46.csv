@@ -1,0 +1,1329 @@
+brand,item,weight
+十六茶,PI_35,3
+十六茶,PS_35,3
+十六茶,PI_02,1
+十六茶,FEMALE,1
+十六茶,AGE,1
+十六茶,SEN_18,1
+アフラック,PI_15,3
+アフラック,PS_15,3
+アフラック,MARRIED,1
+アフラック,AGE,1
+アフラック,SEN_24,1
+アフラック,SEN_13,1
+アフラック,INCOME,1
+住友生命,PI_15,3
+住友生命,PS_15,3
+住友生命,MARRIED,2
+住友生命,AGE,1
+住友生命,SEN_08,1
+住友生命,SEN_29,1
+第一生命,PI_15,3
+第一生命,PS_15,3
+第一生命,MARRIED,2
+第一生命,AGE,1
+第一生命,HOME_OWNER,1
+第一生命,SEN_08,1
+日本生命,PI_15,3
+日本生命,PS_15,3
+日本生命,MARRIED,2
+日本生命,HAS_CHILD,1
+日本生命,AGE,1
+日本生命,SEN_05,1
+日本生命,INCOME,1
+明治安田生命,PI_15,3
+明治安田生命,PS_15,3
+明治安田生命,MARRIED,1
+明治安田生命,WITH_KIDS,1
+明治安田生命,AGE,1
+明治安田生命,SEN_16,1
+PayPay,PI_54,2
+PayPay,INNOVATOR,2
+PayPay,CONVENIENCE_FREQ,1
+PayPay,SEN_09,1
+PayPay,AGE,-1
+PayPay,CH_12,1
+ドクターシーラボ アクアコラーゲンゲル エンリッチリフトEX,PI_12,3
+ドクターシーラボ アクアコラーゲンゲル エンリッチリフトEX,PS_12,3
+ドクターシーラボ アクアコラーゲンゲル エンリッチリフトEX,PI_10,2
+ドクターシーラボ アクアコラーゲンゲル エンリッチリフトEX,FEMALE,3
+ドクターシーラボ アクアコラーゲンゲル エンリッチリフトEX,AGE,2
+ドクターシーラボ アクアコラーゲンゲル エンリッチリフトEX,DRUGSTORE_USER,1
+ドクターシーラボ アクアコラーゲンゲル エンリッチリフトEX,SYM_14,1
+d払い,PI_54,2
+d払い,PI_26,1
+d払い,INNOVATOR,1
+d払い,SEN_09,1
+d払い,AGE,1
+d払い,CH_12,1
+資生堂 ザ・コラーゲン,PI_12,3
+資生堂 ザ・コラーゲン,PI_10,2
+資生堂 ザ・コラーゲン,PI_06,2
+資生堂 ザ・コラーゲン,FEMALE,3
+資生堂 ザ・コラーゲン,SYM_14,2
+資生堂 ザ・コラーゲン,PS_06,1
+資生堂 ザ・コラーゲン,AGE,1
+りそな銀行,PI_16,2
+りそな銀行,PS_16,1
+りそな銀行,INCOME,1
+りそな銀行,JOB_OFFICE,2
+りそな銀行,AGE,1
+りそな銀行,SEN_09,1
+三井住友銀行,PI_16,2
+三井住友銀行,PS_16,1
+三井住友銀行,INCOME,2
+三井住友銀行,JOB_OFFICE,2
+三井住友銀行,AGE,1
+三井住友銀行,PREF_TOKYO,1
+三井住友銀行,SEN_08,1
+三菱UFJ銀行,PI_16,2
+三菱UFJ銀行,PS_16,1
+三菱UFJ銀行,INCOME,2
+三菱UFJ銀行,JOB_OFFICE,2
+三菱UFJ銀行,ASSETS,1
+三菱UFJ銀行,SEN_08,1
+三菱UFJ銀行,PREF_TOKYO,1
+楽天銀行,PI_16,2
+楽天銀行,PS_16,1
+楽天銀行,CH_11,2
+楽天銀行,INNOVATOR,1
+楽天銀行,AGE,-1
+楽天銀行,SEN_01,1
+楽天銀行,SEN_24,1
+SUUMO,PI_14,3
+SUUMO,PS_14,2
+SUUMO,AGE,-1
+SUUMO,RENTER,2
+SUUMO,SINGLE,1
+SUUMO,SEN_24,1
+LIFULL HOME'S,PI_14,3
+LIFULL HOME'S,PS_14,2
+LIFULL HOME'S,RENTER,2
+LIFULL HOME'S,SEN_24,2
+LIFULL HOME'S,AGE,-1
+LIFULL HOME'S,CH_11,1
+いい部屋ネット,PI_14,3
+いい部屋ネット,PS_14,2
+いい部屋ネット,RENTER,2
+いい部屋ネット,SINGLE,2
+いい部屋ネット,AGE,-2
+いい部屋ネット,SEN_01,1
+アクサのダイレクト自動車保険,PI_13,2
+アクサのダイレクト自動車保険,PS_13,2
+アクサのダイレクト自動車保険,PI_15,2
+アクサのダイレクト自動車保険,GOODS_03,2
+アクサのダイレクト自動車保険,SEN_01,1
+アクサのダイレクト自動車保険,SEN_24,1
+アクサのダイレクト自動車保険,CH_11,1
+ソニー損保の自動車保険,PI_13,2
+ソニー損保の自動車保険,PS_13,2
+ソニー損保の自動車保険,PI_15,2
+ソニー損保の自動車保険,GOODS_03,2
+ソニー損保の自動車保険,SEN_02,1
+ソニー損保の自動車保険,SEN_24,1
+ソニー損保の自動車保険,INNOVATOR,1
+スカパー！,HOB_06,2
+スカパー！,HOB_09,2
+スカパー！,PI_21,1
+スカパー！,AGE,1
+スカパー！,INCOME,1
+スカパー！,SEN_28,1
+N BOX,PI_13,3
+N BOX,PS_13,2
+N BOX,FEMALE,1
+N BOX,WITH_KIDS,1
+N BOX,SEN_09,1
+N BOX,SEN_02,1
+インディード,JOB_PARTTIME,2
+インディード,JOB_NONE,2
+インディード,AGE,-1
+インディード,CH_12,1
+インディード,SEN_24,1
+インディード,PI_26,1
+タウンワーク,JOB_PARTTIME,2
+タウンワーク,JOB_STUDENT,2
+タウンワーク,JOB_NONE,1
+タウンワーク,AGE,-2
+タウンワーク,SEN_01,1
+マイナビバイト,JOB_STUDENT,3
+マイナビバイト,JOB_PARTTIME,2
+マイナビバイト,AGE,-2
+マイナビバイト,SEN_01,1
+マイナビバイト,CH_12,1
+ハスラー,PI_13,3
+ハスラー,PS_13,2
+ハスラー,HOB_05,2
+ハスラー,HOB_28,1
+ハスラー,FEMALE,-1
+ハスラー,SEN_06,1
+au PAY,PI_54,2
+au PAY,PI_26,1
+au PAY,INNOVATOR,1
+au PAY,SEN_09,1
+au PAY,CH_01,1
+午後の紅茶 ミルクティー,PI_36,3
+午後の紅茶 ミルクティー,PS_36,3
+午後の紅茶 ミルクティー,PI_33,2
+午後の紅茶 ミルクティー,FEMALE,2
+午後の紅茶 ミルクティー,AGE,-1
+午後の紅茶 ミルクティー,CONVENIENCE_FREQ,1
+タント,PI_13,3
+タント,PS_13,2
+タント,FEMALE,2
+タント,WITH_KIDS,2
+タント,CHILD_U12,1
+タント,SEN_09,1
+NTTドコモ,PI_26,2
+NTTドコモ,PI_54,2
+NTTドコモ,AGE,1
+NTTドコモ,SEN_08,1
+NTTドコモ,SEN_13,1
+NTTドコモ,INCOME,1
+SoftBank,PI_26,2
+SoftBank,PI_54,2
+SoftBank,INNOVATOR,1
+SoftBank,SEN_09,1
+SoftBank,AGE,-1
+au,PI_26,2
+au,PI_54,2
+au,SEN_08,1
+au,SEN_13,1
+au,SEN_05,1
+Zoom,JOB_OFFICE,3
+Zoom,GOODS_20,2
+Zoom,INNOVATOR,1
+Zoom,PI_54,1
+Zoom,SEN_09,1
+Google Meet,JOB_OFFICE,3
+Google Meet,GOODS_20,2
+Google Meet,INNOVATOR,1
+Google Meet,AGE,-1
+Google Meet,CH_11,1
+Microsoft Teams,JOB_OFFICE,3
+Microsoft Teams,GOODS_20,2
+Microsoft Teams,GOODS_19,1
+Microsoft Teams,INCOME,1
+Microsoft Teams,SEN_09,1
+Slack,JOB_OFFICE,3
+Slack,INNOVATOR,2
+Slack,GOODS_20,1
+Slack,AGE,-1
+Slack,HOB_17,1
+Chatwork,JOB_OFFICE,3
+Chatwork,SEN_29,1
+Chatwork,GOODS_20,1
+Chatwork,INNOVATOR,1
+Chatwork,AGE,1
+LINE WORKS,JOB_OFFICE,2
+LINE WORKS,JOB_PARTTIME,1
+LINE WORKS,CH_12,1
+LINE WORKS,SEN_09,1
+LINE WORKS,INNOVATOR,1
+Mattermost,JOB_OFFICE,3
+Mattermost,INNOVATOR,3
+Mattermost,HOB_17,2
+Mattermost,GOODS_20,1
+Mattermost,AGE,-1
+Webex,JOB_OFFICE,3
+Webex,INCOME,1
+Webex,GOODS_20,1
+Webex,AGE,1
+Webex,SEN_08,1
+Panasonic 冷蔵庫,PI_08,1
+Panasonic 冷蔵庫,MARRIED,2
+Panasonic 冷蔵庫,HOME_OWNER,1
+Panasonic 冷蔵庫,SEN_03,1
+Panasonic 冷蔵庫,SEN_08,1
+Panasonic 冷蔵庫,INCOME,1
+三菱電機 冷蔵庫,PI_08,1
+三菱電機 冷蔵庫,MARRIED,2
+三菱電機 冷蔵庫,HOME_OWNER,1
+三菱電機 冷蔵庫,SEN_03,2
+三菱電機 冷蔵庫,INCOME,1
+三菱電機 冷蔵庫,SEN_29,1
+東芝 冷蔵庫,PI_08,1
+東芝 冷蔵庫,MARRIED,2
+東芝 冷蔵庫,HOME_OWNER,1
+東芝 冷蔵庫,SEN_02,2
+東芝 冷蔵庫,SEN_29,1
+日立 冷蔵庫,PI_08,1
+日立 冷蔵庫,MARRIED,2
+日立 冷蔵庫,HOME_OWNER,1
+日立 冷蔵庫,SEN_03,1
+日立 冷蔵庫,SEN_16,1
+日立 冷蔵庫,INCOME,1
+Panasonic タテ型洗濯機,PI_08,2
+Panasonic タテ型洗濯機,MARRIED,2
+Panasonic タテ型洗濯機,SEN_08,1
+Panasonic タテ型洗濯機,SEN_03,1
+Panasonic タテ型洗濯機,INCOME,1
+東芝 タテ型洗濯機,PI_08,2
+東芝 タテ型洗濯機,MARRIED,2
+東芝 タテ型洗濯機,SEN_02,1
+東芝 タテ型洗濯機,SEN_29,1
+東芝 タテ型洗濯機,INCOME,-1
+アイリスオーヤマ タテ型洗濯機,PI_08,2
+アイリスオーヤマ タテ型洗濯機,SEN_01,3
+アイリスオーヤマ タテ型洗濯機,RENTER,1
+アイリスオーヤマ タテ型洗濯機,SINGLE,1
+アイリスオーヤマ タテ型洗濯機,MARRIED,1
+Panasonic ドラム式洗濯機,PI_08,2
+Panasonic ドラム式洗濯機,MARRIED,2
+Panasonic ドラム式洗濯機,INCOME,2
+Panasonic ドラム式洗濯機,HOME_OWNER,1
+Panasonic ドラム式洗濯機,SEN_03,2
+Panasonic ドラム式洗濯機,SEN_09,1
+東芝 ドラム式洗濯機,PI_08,2
+東芝 ドラム式洗濯機,MARRIED,2
+東芝 ドラム式洗濯機,INCOME,1
+東芝 ドラム式洗濯機,HOME_OWNER,1
+東芝 ドラム式洗濯機,SEN_02,2
+アイリスオーヤマ ドラム式洗濯機,PI_08,2
+アイリスオーヤマ ドラム式洗濯機,SEN_01,3
+アイリスオーヤマ ドラム式洗濯機,INNOVATOR,1
+アイリスオーヤマ ドラム式洗濯機,SEN_02,1
+アイリスオーヤマ ドラム式洗濯機,RENTER,1
+Uber Eats,PI_30,3
+Uber Eats,PS_30,2
+Uber Eats,SINGLE,1
+Uber Eats,AGE,-2
+Uber Eats,INNOVATOR,2
+Uber Eats,CH_12,1
+Uber Eats,CONVENIENCE_FREQ,1
+出前館,PI_30,3
+出前館,PS_30,2
+出前館,SINGLE,1
+出前館,AGE,-1
+出前館,CH_12,1
+出前館,SEN_29,1
+menu,PI_30,3
+menu,PS_30,2
+menu,INNOVATOR,2
+menu,AGE,-2
+menu,CH_12,1
+menu,SEN_01,1
+楽天モバイル,PI_26,3
+楽天モバイル,PI_54,2
+楽天モバイル,SEN_01,2
+楽天モバイル,CH_11,1
+楽天モバイル,INNOVATOR,1
+楽天モバイル,AGE,-1
+UQ mobile,PI_26,3
+UQ mobile,PI_54,2
+UQ mobile,SEN_01,2
+UQ mobile,SEN_02,1
+UQ mobile,AGE,-1
+ワイモバイル,PI_26,3
+ワイモバイル,PI_54,2
+ワイモバイル,SEN_01,2
+ワイモバイル,SEN_09,1
+ワイモバイル,AGE,-1
+ahamo,PI_26,3
+ahamo,PI_54,2
+ahamo,INNOVATOR,2
+ahamo,SEN_01,1
+ahamo,AGE,-2
+ahamo,CH_12,1
+povo,PI_26,3
+povo,PI_54,2
+povo,INNOVATOR,2
+povo,SEN_01,2
+povo,AGE,-2
+LINEMO,PI_26,3
+LINEMO,PI_54,2
+LINEMO,INNOVATOR,2
+LINEMO,SEN_01,2
+LINEMO,AGE,-2
+LINEMO,CH_12,1
+ＳＯＭＰＯダイレクト損害保険の自動車保険,PI_13,2
+ＳＯＭＰＯダイレクト損害保険の自動車保険,PS_13,2
+ＳＯＭＰＯダイレクト損害保険の自動車保険,PI_15,2
+ＳＯＭＰＯダイレクト損害保険の自動車保険,GOODS_03,2
+ＳＯＭＰＯダイレクト損害保険の自動車保険,SEN_01,2
+ＳＯＭＰＯダイレクト損害保険の自動車保険,CH_11,1
+Hulu,PI_21,2
+Hulu,HOB_09,2
+Hulu,HOB_08,1
+Hulu,INNOVATOR,1
+Hulu,CH_11,1
+Hulu,AGE,-1
+タフト,PI_13,3
+タフト,PS_13,2
+タフト,HOB_05,1
+タフト,HOB_28,1
+タフト,FEMALE,-1
+タフト,SEN_14,1
+スペーシア,PI_13,3
+スペーシア,PS_13,2
+スペーシア,FEMALE,2
+スペーシア,WITH_KIDS,1
+スペーシア,SEN_02,1
+スペーシア,SEN_09,1
+パーフェクトワン 薬用リンクルストレッチジェル,PI_12,3
+パーフェクトワン 薬用リンクルストレッチジェル,PS_12,2
+パーフェクトワン 薬用リンクルストレッチジェル,FEMALE,3
+パーフェクトワン 薬用リンクルストレッチジェル,AGE,2
+パーフェクトワン 薬用リンクルストレッチジェル,SYM_14,2
+パーフェクトワン 薬用リンクルストレッチジェル,DRUGSTORE_USER,1
+パーフェクトワン 薬用リンクルストレッチジェル,SEN_09,1
+デコルテ リポソーム アドバンスト リペアセラム,PI_10,3
+デコルテ リポソーム アドバンスト リペアセラム,PS_10,2
+デコルテ リポソーム アドバンスト リペアセラム,PI_12,2
+デコルテ リポソーム アドバンスト リペアセラム,FEMALE,3
+デコルテ リポソーム アドバンスト リペアセラム,DEPT_USER,2
+デコルテ リポソーム アドバンスト リペアセラム,INCOME,2
+デコルテ リポソーム アドバンスト リペアセラム,SEN_03,1
+トランシーノ ホワイトCプレミアム,PI_53,2
+トランシーノ ホワイトCプレミアム,PI_10,2
+トランシーノ ホワイトCプレミアム,FEMALE,3
+トランシーノ ホワイトCプレミアム,SYM_14,3
+トランシーノ ホワイトCプレミアム,DRUGSTORE_USER,2
+トランシーノ ホワイトCプレミアム,PI_12,1
+トランシーノ ホワイトCプレミアム,AGE,1
+トランシーノ 薬用メラノシグナルエッセンス,PI_10,3
+トランシーノ 薬用メラノシグナルエッセンス,PS_10,2
+トランシーノ 薬用メラノシグナルエッセンス,FEMALE,3
+トランシーノ 薬用メラノシグナルエッセンス,SYM_14,3
+トランシーノ 薬用メラノシグナルエッセンス,DRUGSTORE_USER,1
+トランシーノ 薬用メラノシグナルエッセンス,PI_12,2
+Lemino,PI_21,2
+Lemino,HOB_09,2
+Lemino,PI_24,1
+Lemino,INNOVATOR,1
+Lemino,AGE,-1
+大正製薬 アルフェ,PI_47,2
+大正製薬 アルフェ,PS_47,1
+大正製薬 アルフェ,FEMALE,3
+大正製薬 アルフェ,SYM_11,3
+大正製薬 アルフェ,SYM_21,2
+大正製薬 アルフェ,SYM_10,1
+大正製薬 アルフェ,DRUGSTORE_USER,1
+ハイチオール ホワイティア プレミアム,PI_53,2
+ハイチオール ホワイティア プレミアム,FEMALE,3
+ハイチオール ホワイティア プレミアム,SYM_14,3
+ハイチオール ホワイティア プレミアム,DRUGSTORE_USER,2
+ハイチオール ホワイティア プレミアム,PI_10,1
+ハイチオール ホワイティア プレミアム,PI_12,1
+アサヒ おいしい水,PI_37,3
+アサヒ おいしい水,PS_37,3
+アサヒ おいしい水,FEMALE,1
+アサヒ おいしい水,SEN_01,1
+アサヒ おいしい水,CH_03,1
+TVer,PI_21,1
+TVer,HOB_09,2
+TVer,PI_54,1
+TVer,SEN_01,1
+TVer,CH_12,1
+ABEMA,HOB_09,2
+ABEMA,HOB_06,1
+ABEMA,INNOVATOR,2
+ABEMA,AGE,-2
+ABEMA,PI_54,1
+ABEMA,CH_12,1
+Netflix,PI_21,2
+Netflix,HOB_09,2
+Netflix,HOB_08,1
+Netflix,INNOVATOR,2
+Netflix,INCOME,1
+Netflix,AGE,-1
+Netflix,CH_11,1
+Amazonプライム・ビデオ,PI_21,2
+Amazonプライム・ビデオ,HOB_09,2
+Amazonプライム・ビデオ,CH_11,2
+Amazonプライム・ビデオ,SEN_02,1
+Amazonプライム・ビデオ,INNOVATOR,1
+プリオール 薬用うるおい美リフトゲル,PI_12,3
+プリオール 薬用うるおい美リフトゲル,PS_12,2
+プリオール 薬用うるおい美リフトゲル,FEMALE,3
+プリオール 薬用うるおい美リフトゲル,AGE,3
+プリオール 薬用うるおい美リフトゲル,SYM_14,1
+プリオール 薬用うるおい美リフトゲル,DRUGSTORE_USER,1
+ランコム ジェニフィック アルティメ セラム,PI_10,3
+ランコム ジェニフィック アルティメ セラム,PS_10,2
+ランコム ジェニフィック アルティメ セラム,PI_12,2
+ランコム ジェニフィック アルティメ セラム,FEMALE,3
+ランコム ジェニフィック アルティメ セラム,INCOME,2
+ランコム ジェニフィック アルティメ セラム,DEPT_USER,2
+ランコム ジェニフィック アルティメ セラム,SEN_04,2
+HAKU メラノフォーカスIV,PI_10,3
+HAKU メラノフォーカスIV,PS_10,2
+HAKU メラノフォーカスIV,FEMALE,3
+HAKU メラノフォーカスIV,SYM_14,3
+HAKU メラノフォーカスIV,PI_12,2
+HAKU メラノフォーカスIV,DEPT_USER,1
+HAKU メラノフォーカスIV,SEN_03,1
+明治　アミノコラーゲン,PI_06,2
+明治　アミノコラーゲン,PS_06,2
+明治　アミノコラーゲン,PI_12,1
+明治　アミノコラーゲン,FEMALE,3
+明治　アミノコラーゲン,AGE,2
+明治　アミノコラーゲン,SYM_14,1
+明治　アミノコラーゲン,SEN_18,1
+SHISEIDO アルティミューン パワライジング セラム,PI_10,3
+SHISEIDO アルティミューン パワライジング セラム,PS_10,2
+SHISEIDO アルティミューン パワライジング セラム,PI_12,2
+SHISEIDO アルティミューン パワライジング セラム,FEMALE,3
+SHISEIDO アルティミューン パワライジング セラム,INCOME,2
+SHISEIDO アルティミューン パワライジング セラム,DEPT_USER,2
+SHISEIDO アルティミューン パワライジング セラム,SEN_03,2
+三菱自動車,PI_13,3
+三菱自動車,PS_13,2
+三菱自動車,HOB_05,1
+三菱自動車,HOB_28,1
+三菱自動車,FEMALE,-1
+三菱自動車,SEN_29,1
+トヨタ,PI_13,3
+トヨタ,PS_13,2
+トヨタ,SEN_08,1
+トヨタ,INCOME,1
+トヨタ,SEN_05,1
+トヨタ,SEN_16,1
+日産,PI_13,3
+日産,PS_13,2
+日産,GOODS_01,1
+日産,INNOVATOR,1
+日産,SEN_08,1
+ホンダ,PI_13,3
+ホンダ,PS_13,2
+ホンダ,HOB_01,1
+ホンダ,SEN_02,1
+ホンダ,SEN_08,1
+マツダ,PI_13,3
+マツダ,PS_13,2
+マツダ,HOB_28,1
+マツダ,SEN_06,1
+マツダ,SEN_14,1
+マツダ,FEMALE,-1
+スバル,PI_13,3
+スバル,PS_13,2
+スバル,HOB_05,2
+スバル,SEN_18,1
+スバル,FEMALE,-2
+スバル,HOB_28,1
+ONE BY KOSE メラノショット W / メラノショット P,PI_10,3
+ONE BY KOSE メラノショット W / メラノショット P,PS_10,2
+ONE BY KOSE メラノショット W / メラノショット P,FEMALE,3
+ONE BY KOSE メラノショット W / メラノショット P,SYM_14,3
+ONE BY KOSE メラノショット W / メラノショット P,DRUGSTORE_USER,1
+ONE BY KOSE メラノショット W / メラノショット P,PI_12,1
+ONE BY KOSE メラノショット W / メラノショット P,SEN_02,1
+ホワイトロジスト ネオジェネシス ブライトニング コンセントレイト/クロノジェネシス ブライトニング コンセントレイト,PI_10,3
+ホワイトロジスト ネオジェネシス ブライトニング コンセントレイト/クロノジェネシス ブライトニング コンセントレイト,PS_10,2
+ホワイトロジスト ネオジェネシス ブライトニング コンセントレイト/クロノジェネシス ブライトニング コンセントレイト,PI_12,2
+ホワイトロジスト ネオジェネシス ブライトニング コンセントレイト/クロノジェネシス ブライトニング コンセントレイト,FEMALE,3
+ホワイトロジスト ネオジェネシス ブライトニング コンセントレイト/クロノジェネシス ブライトニング コンセントレイト,INCOME,2
+ホワイトロジスト ネオジェネシス ブライトニング コンセントレイト/クロノジェネシス ブライトニング コンセントレイト,DEPT_USER,2
+ホワイトロジスト ネオジェネシス ブライトニング コンセントレイト/クロノジェネシス ブライトニング コンセントレイト,SEN_04,1
+NHK ONE,HOB_09,1
+NHK ONE,HOB_16,2
+NHK ONE,AGE,1
+NHK ONE,SEN_25,1
+NHK ONE,HOB_08,1
+三井不動産,PI_16,1
+三井不動産,INCOME,2
+三井不動産,ASSETS,1
+三井不動産,JOB_OFFICE,2
+三井不動産,PREF_TOKYO,2
+三井不動産,SEN_24,1
+三菱地所,PI_16,1
+三菱地所,INCOME,2
+三菱地所,ASSETS,1
+三菱地所,JOB_OFFICE,2
+三菱地所,PREF_TOKYO,2
+三菱地所,SEN_08,1
+住友不動産,PI_16,1
+住友不動産,INCOME,2
+住友不動産,JOB_OFFICE,2
+住友不動産,PREF_TOKYO,2
+住友不動産,SEN_03,1
+森ビル,INCOME,2
+森ビル,ASSETS,2
+森ビル,JOB_OFFICE,2
+森ビル,PREF_TOKYO,3
+森ビル,INNOVATOR,1
+野村不動産,PI_16,1
+野村不動産,INCOME,2
+野村不動産,JOB_OFFICE,2
+野村不動産,PREF_TOKYO,1
+野村不動産,HOME_OWNER,1
+野村不動産,SEN_24,1
+東急不動産,INCOME,2
+東急不動産,JOB_OFFICE,2
+東急不動産,PREF_TOKYO,2
+東急不動産,HOME_OWNER,1
+東急不動産,SEN_15,1
+サロンパス,PS_51,3
+サロンパス,PI_51,3
+サロンパス,SYM_05,2
+サロンパス,SYM_04,2
+サロンパス,AGE,1
+サロンパス,DRUGSTORE_USER,1
+トクホン,PS_51,3
+トクホン,PI_51,3
+トクホン,SYM_05,2
+トクホン,SYM_04,2
+トクホン,AGE,2
+トクホン,DRUGSTORE_USER,1
+ロイヒつぼ膏,PS_51,3
+ロイヒつぼ膏,PI_51,3
+ロイヒつぼ膏,SYM_04,3
+ロイヒつぼ膏,SYM_05,2
+ロイヒつぼ膏,AGE,2
+ロイヒつぼ膏,SYM_06,1
+のびのびサロンシップ,PS_51,3
+のびのびサロンシップ,PI_51,3
+のびのびサロンシップ,SYM_05,2
+のびのびサロンシップ,SYM_04,2
+のびのびサロンシップ,AGE,1
+のびのびサロンシップ,DRUGSTORE_USER,1
+のびのびサロンシップ,SEN_09,1
+パテックス,PS_51,3
+パテックス,PI_51,3
+パテックス,SYM_04,2
+パテックス,SYM_05,2
+パテックス,SYM_09,1
+パテックス,DRUGSTORE_USER,1
+ハリックス,PS_51,3
+ハリックス,PI_51,3
+ハリックス,SYM_04,2
+ハリックス,SYM_05,2
+ハリックス,AGE,1
+ハリックス,SEN_01,1
+第3類パップ剤（プライベートブランド）,PS_51,3
+第3類パップ剤（プライベートブランド）,PI_51,3
+第3類パップ剤（プライベートブランド）,SYM_04,2
+第3類パップ剤（プライベートブランド）,SYM_05,2
+第3類パップ剤（プライベートブランド）,SEN_01,2
+第3類パップ剤（プライベートブランド）,SEN_22,1
+フェイタス5.0,PS_51,3
+フェイタス5.0,PI_51,3
+フェイタス5.0,SYM_04,2
+フェイタス5.0,SYM_05,2
+フェイタス5.0,SYM_09,1
+フェイタス5.0,DRUGSTORE_USER,1
+フェイタス5.0,AGE,1
+フェイタスZαジクサス,PS_51,3
+フェイタスZαジクサス,PI_51,3
+フェイタスZαジクサス,SYM_05,3
+フェイタスZαジクサス,SYM_06,2
+フェイタスZαジクサス,SYM_04,2
+フェイタスZαジクサス,DRUGSTORE_USER,1
+バンテリンコーワパットEX,PS_51,3
+バンテリンコーワパットEX,PI_51,3
+バンテリンコーワパットEX,SYM_05,2
+バンテリンコーワパットEX,SYM_06,2
+バンテリンコーワパットEX,SYM_04,1
+バンテリンコーワパットEX,HOB_01,1
+バンテリンコーワパットEX,DRUGSTORE_USER,1
+ボルタレンEX/ACαテープ,PS_51,3
+ボルタレンEX/ACαテープ,PI_51,3
+ボルタレンEX/ACαテープ,SYM_05,3
+ボルタレンEX/ACαテープ,SYM_06,3
+ボルタレンEX/ACαテープ,SYM_04,1
+ボルタレンEX/ACαテープ,DRUGSTORE_USER,1
+ロキソニンSテープ,PS_51,3
+ロキソニンSテープ,PI_51,3
+ロキソニンSテープ,SYM_05,2
+ロキソニンSテープ,SYM_04,2
+ロキソニンSテープ,SYM_06,1
+ロキソニンSテープ,DRUGSTORE_USER,1
+ロキソニンSテープ,SEN_03,1
+ロキソニンEXテープ,PS_51,3
+ロキソニンEXテープ,PI_51,3
+ロキソニンEXテープ,SYM_05,3
+ロキソニンEXテープ,SYM_06,2
+ロキソニンEXテープ,SYM_04,2
+ロキソニンEXテープ,DRUGSTORE_USER,1
+ロキソプロフェン系のテープ剤（プライベートブランド）,PS_51,3
+ロキソプロフェン系のテープ剤（プライベートブランド）,PI_51,3
+ロキソプロフェン系のテープ剤（プライベートブランド）,SYM_05,2
+ロキソプロフェン系のテープ剤（プライベートブランド）,SYM_04,2
+ロキソプロフェン系のテープ剤（プライベートブランド）,SEN_01,2
+ロキソプロフェン系のテープ剤（プライベートブランド）,SEN_22,2
+エアーサロンパス,PS_51,3
+エアーサロンパス,PI_51,2
+エアーサロンパス,SYM_09,3
+エアーサロンパス,SYM_04,1
+エアーサロンパス,HOB_01,2
+エアーサロンパス,DRUGSTORE_USER,1
+バンテリンコーワエアロゲルEX,PS_51,3
+バンテリンコーワエアロゲルEX,PI_51,2
+バンテリンコーワエアロゲルEX,SYM_09,2
+バンテリンコーワエアロゲルEX,SYM_05,2
+バンテリンコーワエアロゲルEX,HOB_01,1
+バンテリンコーワエアロゲルEX,DRUGSTORE_USER,1
+バンテリンコーワエアロゲルEX,FEMALE,-1
+トクホンダッシュエアロ,PS_51,3
+トクホンダッシュエアロ,PI_51,2
+トクホンダッシュエアロ,SYM_09,2
+トクホンダッシュエアロ,SYM_04,2
+トクホンダッシュエアロ,HOB_01,1
+トクホンダッシュエアロ,AGE,1
+サロメチール・ゾル,PS_51,3
+サロメチール・ゾル,PI_51,2
+サロメチール・ゾル,SYM_09,2
+サロメチール・ゾル,SYM_04,2
+サロメチール・ゾル,AGE,2
+サロメチール・ゾル,SEN_16,1
+ボルタレンEXスプレー,PS_51,3
+ボルタレンEXスプレー,PI_51,2
+ボルタレンEXスプレー,SYM_05,3
+ボルタレンEXスプレー,SYM_09,2
+ボルタレンEXスプレー,SYM_06,2
+ボルタレンEXスプレー,DRUGSTORE_USER,1
+ブテナロックＶα,SYM_27,3
+ブテナロックＶα,FEMALE,-2
+ブテナロックＶα,AGE,1
+ブテナロックＶα,DRUGSTORE_USER,2
+ブテナロックＶα,PI_51,1
+ダマリンL,SYM_27,3
+ダマリンL,FEMALE,-2
+ダマリンL,AGE,1
+ダマリンL,DRUGSTORE_USER,2
+ダマリンL,SEN_08,1
+エクシブ,SYM_27,3
+エクシブ,FEMALE,1
+エクシブ,DRUGSTORE_USER,2
+エクシブ,SEN_06,1
+エクシブ,SYM_25,1
+ピロエースW,SYM_27,3
+ピロエースW,FEMALE,-2
+ピロエースW,AGE,1
+ピロエースW,DRUGSTORE_USER,2
+ピロエースW,SEN_02,1
+アリエール,PI_08,3
+アリエール,PS_08,3
+アリエール,MARRIED,1
+アリエール,SEN_18,1
+アリエール,CH_03,1
+アタック,PI_08,3
+アタック,PS_08,3
+アタック,MARRIED,1
+アタック,SEN_29,1
+アタック,CH_03,1
+アタック,SEN_02,1
+トップ,PI_08,3
+トップ,PS_08,3
+トップ,MARRIED,1
+トップ,SEN_01,1
+トップ,CH_03,1
+献血,HOB_30,3
+献血,SEN_17,1
+献血,HOB_01,1
+献血,AGE,-1
+献血,JOB_OFFICE,1
+プリオール薬用リンクル美コルセットゲルn,PI_12,3
+プリオール薬用リンクル美コルセットゲルn,PS_12,2
+プリオール薬用リンクル美コルセットゲルn,FEMALE,3
+プリオール薬用リンクル美コルセットゲルn,AGE,3
+プリオール薬用リンクル美コルセットゲルn,DRUGSTORE_USER,1
+プリオール薬用リンクル美コルセットゲルn,SYM_14,1
+プリオール薬用リンクル美コルセットゲルn,SEN_09,1
+颯,PI_35,3
+颯,PS_35,3
+颯,INNOVATOR,1
+颯,AGE,-1
+颯,CONVENIENCE_FREQ,1
+お～いお茶,PI_35,3
+お～いお茶,PS_35,3
+お～いお茶,AGE,1
+お～いお茶,SEN_05,1
+お～いお茶,CONVENIENCE_FREQ,1
+伊右衛門,PI_35,3
+伊右衛門,PS_35,3
+伊右衛門,SEN_03,1
+伊右衛門,SEN_15,1
+伊右衛門,CONVENIENCE_FREQ,1
+綾鷹,PI_35,3
+綾鷹,PS_35,3
+綾鷹,SEN_03,1
+綾鷹,AGE,1
+綾鷹,CONVENIENCE_FREQ,1
+生茶,PI_35,3
+生茶,PS_35,3
+生茶,FEMALE,1
+生茶,AGE,-1
+生茶,CONVENIENCE_FREQ,1
+ワンダ（クリアブラック/ロイヤルラテ）,PI_32,3
+ワンダ（クリアブラック/ロイヤルラテ）,PS_32,3
+ワンダ（クリアブラック/ロイヤルラテ）,FEMALE,-1
+ワンダ（クリアブラック/ロイヤルラテ）,JOB_OFFICE,1
+ワンダ（クリアブラック/ロイヤルラテ）,CONVENIENCE_FREQ,1
+ジョージアジャパンクラフトマン,PI_32,3
+ジョージアジャパンクラフトマン,PS_32,2
+ジョージアジャパンクラフトマン,PI_34,1
+ジョージアジャパンクラフトマン,CONVENIENCE_FREQ,2
+ジョージアジャパンクラフトマン,JOB_OFFICE,1
+クラフトボス,PI_32,3
+クラフトボス,PS_32,2
+クラフトボス,PI_34,2
+クラフトボス,CONVENIENCE_FREQ,1
+クラフトボス,JOB_OFFICE,1
+クラフトボス,SEN_15,1
+FIREONEDAY,PI_32,3
+FIREONEDAY,PS_32,3
+FIREONEDAY,FEMALE,-2
+FIREONEDAY,JOB_OFFICE,1
+FIREONEDAY,CONVENIENCE_FREQ,2
+COSTA,PI_34,3
+COSTA,PS_34,2
+COSTA,PI_32,2
+COSTA,SEN_03,1
+COSTA,CONVENIENCE_FREQ,1
+COSTA,INCOME,1
+午後の紅茶シリーズ,PI_36,3
+午後の紅茶シリーズ,PS_36,3
+午後の紅茶シリーズ,PI_33,2
+午後の紅茶シリーズ,FEMALE,1
+午後の紅茶シリーズ,CONVENIENCE_FREQ,1
+三ツ矢シリーズ,PI_31,3
+三ツ矢シリーズ,PS_31,3
+三ツ矢シリーズ,SEN_29,1
+三ツ矢シリーズ,CONVENIENCE_FREQ,1
+三ツ矢シリーズ,AGE,-1
+い・ろ・は・す天然水,PI_37,3
+い・ろ・は・す天然水,PS_37,3
+い・ろ・は・す天然水,FEMALE,1
+い・ろ・は・す天然水,SEN_17,1
+い・ろ・は・す天然水,CONVENIENCE_FREQ,1
+サントリー天然水,PI_37,3
+サントリー天然水,PS_37,3
+サントリー天然水,SEN_08,1
+サントリー天然水,SEN_18,1
+サントリー天然水,CONVENIENCE_FREQ,1
+サントリー天然水きりっと果実,PI_39,2
+サントリー天然水きりっと果実,PI_37,2
+サントリー天然水きりっと果実,PS_37,1
+サントリー天然水きりっと果実,FEMALE,2
+サントリー天然水きりっと果実,AGE,-1
+サントリー天然水きりっと果実,CONVENIENCE_FREQ,1
+クリスタルガイザー,PI_37,3
+クリスタルガイザー,PS_37,3
+クリスタルガイザー,SEN_01,1
+クリスタルガイザー,CH_11,1
+クリスタルガイザー,CONVENIENCE_FREQ,1
+ヤクルト1000、Y1000,PI_43,2
+ヤクルト1000、Y1000,PS_43,2
+ヤクルト1000、Y1000,SYM_16,2
+ヤクルト1000、Y1000,SYM_21,1
+ヤクルト1000、Y1000,SEN_18,1
+ヤクルト1000、Y1000,FEMALE,1
+ヤクルト1000、Y1000,INNOVATOR,1
+PLUSカルピスシリーズ,PI_43,2
+PLUSカルピスシリーズ,PS_43,1
+PLUSカルピスシリーズ,PI_02,2
+PLUSカルピスシリーズ,SEN_18,1
+PLUSカルピスシリーズ,FEMALE,1
+PLUSカルピスシリーズ,CONVENIENCE_FREQ,1
+明治プロビオヨーグルトR-1,PI_43,3
+明治プロビオヨーグルトR-1,PS_43,3
+明治プロビオヨーグルトR-1,SYM_20,2
+明治プロビオヨーグルトR-1,SEN_18,1
+明治プロビオヨーグルトR-1,WITH_KIDS,1
+キリンプラズマ乳酸菌シリーズ,PI_43,2
+キリンプラズマ乳酸菌シリーズ,PI_02,2
+キリンプラズマ乳酸菌シリーズ,PS_43,1
+キリンプラズマ乳酸菌シリーズ,SYM_20,2
+キリンプラズマ乳酸菌シリーズ,SEN_18,1
+キリンプラズマ乳酸菌シリーズ,INNOVATOR,1
+キリンおいしい免疫ケア,PI_02,2
+キリンおいしい免疫ケア,PI_43,2
+キリンおいしい免疫ケア,SYM_20,2
+キリンおいしい免疫ケア,SEN_18,2
+キリンおいしい免疫ケア,AGE,1
+ピルクルミラクルケア,PI_43,2
+ピルクルミラクルケア,PS_43,2
+ピルクルミラクルケア,SEN_01,1
+ピルクルミラクルケア,SEN_18,1
+ピルクルミラクルケア,AGE,-1
+ピルクルミラクルケア,CONVENIENCE_FREQ,1
+PLUSカルピス睡眠・腸活ケア,PI_43,2
+PLUSカルピス睡眠・腸活ケア,PI_02,2
+PLUSカルピス睡眠・腸活ケア,SYM_16,2
+PLUSカルピス睡眠・腸活ケア,SYM_30,1
+PLUSカルピス睡眠・腸活ケア,SEN_18,1
+PLUSカルピス睡眠・腸活ケア,FEMALE,1
+PLUSカルピス免疫サポート,PI_43,2
+PLUSカルピス免疫サポート,PI_02,2
+PLUSカルピス免疫サポート,SYM_20,2
+PLUSカルピス免疫サポート,SEN_18,1
+PLUSカルピス免疫サポート,FEMALE,1
+カルピスシリーズ,PI_31,1
+カルピスシリーズ,PI_43,2
+カルピスシリーズ,PS_43,1
+カルピスシリーズ,FEMALE,1
+カルピスシリーズ,AGE,-1
+カルピスシリーズ,WITH_KIDS,1
+カルピスシリーズ,CONVENIENCE_FREQ,1
+クラフトボスシリーズ,PI_32,3
+クラフトボスシリーズ,PS_32,2
+クラフトボスシリーズ,PI_34,2
+クラフトボスシリーズ,JOB_OFFICE,2
+クラフトボスシリーズ,CONVENIENCE_FREQ,1
+爽健美茶,PI_35,3
+爽健美茶,PS_35,3
+爽健美茶,FEMALE,2
+爽健美茶,SEN_18,1
+爽健美茶,CONVENIENCE_FREQ,1
+やかんの麦茶,PI_35,3
+やかんの麦茶,PS_35,3
+やかんの麦茶,WITH_KIDS,1
+やかんの麦茶,SEN_29,1
+やかんの麦茶,CONVENIENCE_FREQ,1
+グリーンダカラやさしい麦茶,PI_35,3
+グリーンダカラやさしい麦茶,PS_35,2
+グリーンダカラやさしい麦茶,PI_38,1
+グリーンダカラやさしい麦茶,WITH_KIDS,2
+グリーンダカラやさしい麦茶,FEMALE,1
+グリーンダカラやさしい麦茶,CONVENIENCE_FREQ,1
+ウィルキンソンタンサン,PI_31,2
+ウィルキンソンタンサン,PI_37,2
+ウィルキンソンタンサン,PS_31,1
+ウィルキンソンタンサン,PS_37,1
+ウィルキンソンタンサン,SEN_03,1
+ウィルキンソンタンサン,CONVENIENCE_FREQ,1
+伊賀の天然水強炭酸水,PI_37,2
+伊賀の天然水強炭酸水,PI_31,1
+伊賀の天然水強炭酸水,SEN_01,2
+伊賀の天然水強炭酸水,CH_03,1
+伊賀の天然水強炭酸水,PS_37,1
+サントリー天然水SPARKLING／レモン,PI_37,2
+サントリー天然水SPARKLING／レモン,PI_31,2
+サントリー天然水SPARKLING／レモン,PS_37,1
+サントリー天然水SPARKLING／レモン,SEN_08,1
+サントリー天然水SPARKLING／レモン,CONVENIENCE_FREQ,1
+セブンプレミアム強炭酸水,PI_37,2
+セブンプレミアム強炭酸水,PI_31,1
+セブンプレミアム強炭酸水,SEN_01,2
+セブンプレミアム強炭酸水,SEN_22,2
+セブンプレミアム強炭酸水,CH_01,1
+CRYSTALSPARK,PI_37,2
+CRYSTALSPARK,PI_31,1
+CRYSTALSPARK,INNOVATOR,1
+CRYSTALSPARK,CONVENIENCE_FREQ,1
+CRYSTALSPARK,SEN_11,1
+三ツ矢サイダー,PI_31,3
+三ツ矢サイダー,PS_31,3
+三ツ矢サイダー,SEN_29,1
+三ツ矢サイダー,AGE,-1
+三ツ矢サイダー,SEN_05,1
+三ツ矢サイダー,CONVENIENCE_FREQ,1
+コカ・コーラ,PI_31,3
+コカ・コーラ,PS_31,3
+コカ・コーラ,FEMALE,-1
+コカ・コーラ,CONVENIENCE_FREQ,2
+コカ・コーラ,AGE,-1
+C.C.レモン,PI_31,3
+C.C.レモン,PS_31,2
+C.C.レモン,PI_39,1
+C.C.レモン,CONVENIENCE_FREQ,1
+C.C.レモン,AGE,-1
+ファンタ,PI_31,3
+ファンタ,PS_31,3
+ファンタ,AGE,-2
+ファンタ,CONVENIENCE_FREQ,1
+ファンタ,SEN_11,1
+CALPIS濃いめ,PI_31,1
+CALPIS濃いめ,PI_43,1
+CALPIS濃いめ,AGE,1
+CALPIS濃いめ,SEN_15,1
+CALPIS濃いめ,CONVENIENCE_FREQ,1
+ジョージアカフェラテ,PI_32,2
+ジョージアカフェラテ,PI_34,2
+ジョージアカフェラテ,PS_32,2
+ジョージアカフェラテ,FEMALE,1
+ジョージアカフェラテ,CONVENIENCE_FREQ,1
+ジョージアカフェラテ,AGE,-1
+綾鷹濃い抹茶ラテ,PI_35,2
+綾鷹濃い抹茶ラテ,PS_35,1
+綾鷹濃い抹茶ラテ,PI_34,2
+綾鷹濃い抹茶ラテ,FEMALE,2
+綾鷹濃い抹茶ラテ,AGE,-1
+綾鷹濃い抹茶ラテ,SEN_11,1
+綾鷹濃い抹茶ラテ,CONVENIENCE_FREQ,1
+カルピスウォーター,PI_31,1
+カルピスウォーター,PI_43,1
+カルピスウォーター,AGE,-2
+カルピスウォーター,CONVENIENCE_FREQ,2
+カルピスウォーター,FEMALE,1
+アリナミンEXプラス,PI_53,3
+アリナミンEXプラス,PS_53,2
+アリナミンEXプラス,SYM_21,3
+アリナミンEXプラス,SYM_04,2
+アリナミンEXプラス,SYM_02,1
+アリナミンEXプラス,DRUGSTORE_USER,1
+アリナミンEXプラス,AGE,1
+チョコラBB,PI_53,3
+チョコラBB,PS_53,2
+チョコラBB,FEMALE,3
+チョコラBB,SYM_14,2
+チョコラBB,SYM_26,1
+チョコラBB,DRUGSTORE_USER,1
+サカイ引越センター,PI_14,2
+サカイ引越センター,PS_14,2
+サカイ引越センター,RENTER,1
+サカイ引越センター,AGE,-1
+サカイ引越センター,SEN_08,1
+サカイ引越センター,SEN_13,1
+アート引越センター,PI_14,2
+アート引越センター,PS_14,2
+アート引越センター,RENTER,1
+アート引越センター,SEN_03,1
+アート引越センター,SEN_13,1
+アリさんマークの引越社,PI_14,2
+アリさんマークの引越社,PS_14,2
+アリさんマークの引越社,RENTER,1
+アリさんマークの引越社,SEN_01,1
+アリさんマークの引越社,SEN_02,1
+日本通運（日通）の引越サービス,PI_14,2
+日本通運（日通）の引越サービス,PS_14,2
+日本通運（日通）の引越サービス,RENTER,1
+日本通運（日通）の引越サービス,SEN_08,1
+日本通運（日通）の引越サービス,JOB_OFFICE,1
+日本通運（日通）の引越サービス,AGE,1
+スーパードライ,PI_44,3
+スーパードライ,PS_44,3
+スーパードライ,FEMALE,-1
+スーパードライ,AGE,1
+スーパードライ,SEN_05,1
+スーパードライ,CONVENIENCE_FREQ,1
+本麒麟,PI_45,3
+本麒麟,PS_45,3
+本麒麟,SEN_01,2
+本麒麟,FEMALE,-1
+本麒麟,CH_03,1
+金麦,PI_45,3
+金麦,PS_45,3
+金麦,SEN_01,1
+金麦,FEMALE,1
+金麦,CH_03,1
+一番搾り,PI_44,3
+一番搾り,PS_44,3
+一番搾り,SEN_03,1
+一番搾り,AGE,1
+一番搾り,FEMALE,-1
+一番搾り,SEN_05,1
+フィット,PI_13,3
+フィット,PS_13,2
+フィット,SEN_02,2
+フィット,FEMALE,1
+フィット,AGE,-1
+フィット,SEN_09,1
+リーフ,PI_13,3
+リーフ,PS_13,2
+リーフ,GOODS_01,2
+リーフ,INNOVATOR,2
+リーフ,SEN_17,1
+リーフ,INCOME,1
+セレナ,PI_13,3
+セレナ,PS_13,2
+セレナ,WITH_KIDS,3
+セレナ,CHILD_U12,1
+セレナ,HOB_29,1
+セレナ,INCOME,1
+トラベルコ,PI_20,3
+トラベルコ,PS_20,2
+トラベルコ,PI_19,2
+トラベルコ,SEN_01,1
+トラベルコ,SEN_24,2
+トラベルコ,CH_11,1
+エクスペディア,PI_19,3
+エクスペディア,PS_19,2
+エクスペディア,HOB_27,2
+エクスペディア,CH_11,1
+エクスペディア,INNOVATOR,1
+エクスペディア,PI_20,1
+ホテルズドットコム,PI_19,3
+ホテルズドットコム,PS_19,2
+ホテルズドットコム,HOB_27,2
+ホテルズドットコム,CH_11,1
+ホテルズドットコム,SEN_24,1
+トリバゴ,PI_20,2
+トリバゴ,PI_19,2
+トリバゴ,PS_19,1
+トリバゴ,SEN_01,2
+トリバゴ,SEN_24,2
+トリバゴ,CH_11,1
+プロミス,PI_17,3
+プロミス,PS_17,2
+プロミス,SEN_27,2
+プロミス,INCOME,-1
+プロミス,AGE,-1
+アコム,PI_17,3
+アコム,PS_17,2
+アコム,SEN_27,2
+アコム,INCOME,-1
+アコム,SINGLE,1
+アイフル,PI_17,3
+アイフル,PS_17,2
+アイフル,SEN_27,2
+アイフル,INCOME,-1
+アイフル,AGE,-1
+アイフル,SINGLE,1
+＋ｔｍｒ（プラストゥモロー）のインバスシリーズ,PI_09,3
+＋ｔｍｒ（プラストゥモロー）のインバスシリーズ,PS_09,2
+＋ｔｍｒ（プラストゥモロー）のインバスシリーズ,FEMALE,3
+＋ｔｍｒ（プラストゥモロー）のインバスシリーズ,SEN_03,1
+＋ｔｍｒ（プラストゥモロー）のインバスシリーズ,SEN_15,1
+＋ｔｍｒ（プラストゥモロー）のインバスシリーズ,INNOVATOR,1
+プリュスオーのインバスシリーズ,PI_09,3
+プリュスオーのインバスシリーズ,PS_09,2
+プリュスオーのインバスシリーズ,FEMALE,3
+プリュスオーのインバスシリーズ,SEN_02,1
+プリュスオーのインバスシリーズ,DRUGSTORE_USER,1
+プリュスオーのインバスシリーズ,SEN_15,1
+THEANSWERのインバスシリーズ,PI_09,3
+THEANSWERのインバスシリーズ,PS_09,2
+THEANSWERのインバスシリーズ,FEMALE,3
+THEANSWERのインバスシリーズ,INNOVATOR,2
+THEANSWERのインバスシリーズ,SEN_14,1
+THEANSWERのインバスシリーズ,SEN_03,1
+ファブリーズ,PI_08,2
+ファブリーズ,PS_08,1
+ファブリーズ,MARRIED,1
+ファブリーズ,SEN_08,1
+ファブリーズ,CH_03,1
+ファブリーズ,SEN_18,1
+リセッシュ,PI_08,2
+リセッシュ,PS_08,1
+リセッシュ,MARRIED,1
+リセッシュ,SEN_29,1
+リセッシュ,CH_03,1
+リセッシュ,FEMALE,1
+消臭力,PI_08,2
+消臭力,PS_08,1
+消臭力,SEN_01,1
+消臭力,DRUGSTORE_USER,1
+消臭力,MARRIED,1
+消臭元,PI_08,2
+消臭元,PS_08,1
+消臭元,SEN_01,1
+消臭元,SEN_02,1
+消臭元,DRUGSTORE_USER,1
+ポリデント,SYM_33,2
+ポリデント,AGE,3
+ポリデント,DRUGSTORE_USER,2
+ポリデント,MARRIED,1
+ポリデント,FEMALE,1
+シュミテクト,SYM_33,3
+シュミテクト,DRUGSTORE_USER,2
+シュミテクト,AGE,1
+シュミテクト,SEN_03,1
+シュミテクト,SEN_18,1
+マクドナルド,CH_13,3
+マクドナルド,WITH_KIDS,1
+マクドナルド,AGE,-1
+マクドナルド,CONVENIENCE_FREQ,1
+マクドナルド,SEN_09,1
+ケンタッキーフライドチキン,CH_13,2
+ケンタッキーフライドチキン,WITH_KIDS,2
+ケンタッキーフライドチキン,FEMALE,1
+ケンタッキーフライドチキン,SEN_03,1
+ケンタッキーフライドチキン,HOB_21,1
+ドミノ・ピザ,PI_30,2
+ドミノ・ピザ,CH_13,1
+ドミノ・ピザ,WITH_KIDS,2
+ドミノ・ピザ,AGE,-1
+ドミノ・ピザ,CH_12,1
+ドミノ・ピザ,HOB_21,1
+プラウド,INCOME,3
+プラウド,HOME_OWNER,1
+プラウド,PREF_TOKYO,2
+プラウド,JOB_OFFICE,2
+プラウド,SEN_03,1
+プラウド,SEN_04,1
+ヘーベルハウス,INCOME,3
+ヘーベルハウス,HOME_OWNER,1
+ヘーベルハウス,MORTGAGE,1
+ヘーベルハウス,SEN_16,2
+ヘーベルハウス,SEN_03,1
+ヘーベルハウス,WITH_KIDS,1
+UR賃貸住宅,PI_14,3
+UR賃貸住宅,RENTER,2
+UR賃貸住宅,INCOME,-1
+UR賃貸住宅,SEN_01,1
+UR賃貸住宅,PREF_TOKYO,1
+三井のリハウス,HOME_OWNER,1
+三井のリハウス,INCOME,2
+三井のリハウス,PI_14,1
+三井のリハウス,SEN_08,1
+三井のリハウス,PREF_TOKYO,1
+三井のリハウス,SEN_24,1
+ユニクロ,PI_18,3
+ユニクロ,PS_18,3
+ユニクロ,SEN_02,1
+ユニクロ,CH_06,1
+ユニクロ,SEN_09,1
+洋服の青山,PI_18,1
+洋服の青山,JOB_OFFICE,2
+洋服の青山,FEMALE,-2
+洋服の青山,AGE,1
+洋服の青山,SEN_02,1
+洋服の青山,CH_06,1
+AOKI,PI_18,1
+AOKI,JOB_OFFICE,2
+AOKI,FEMALE,-2
+AOKI,SEN_01,1
+AOKI,AGE,1
+みずほ銀行,PI_16,2
+みずほ銀行,PS_16,1
+みずほ銀行,INCOME,1
+みずほ銀行,JOB_OFFICE,2
+みずほ銀行,PREF_TOKYO,2
+みずほ銀行,SEN_08,1
+丸亀製麺,CH_13,2
+丸亀製麺,HOB_21,2
+丸亀製麺,SEN_02,1
+丸亀製麺,WITH_KIDS,1
+丸亀製麺,CONVENIENCE_FREQ,1
+ガスト,CH_13,2
+ガスト,HOB_21,1
+ガスト,SEN_01,1
+ガスト,WITH_KIDS,1
+ガスト,CONVENIENCE_FREQ,1
+サイゼリヤ,CH_13,2
+サイゼリヤ,HOB_21,1
+サイゼリヤ,SEN_01,2
+サイゼリヤ,AGE,-1
+サイゼリヤ,JOB_STUDENT,1
+レノア,PI_08,3
+レノア,PS_08,2
+レノア,FEMALE,2
+レノア,MARRIED,1
+レノア,SEN_08,1
+レノア,CH_03,1
+フレアフレグランス,PI_08,3
+フレアフレグランス,PS_08,2
+フレアフレグランス,FEMALE,3
+フレアフレグランス,SEN_06,1
+フレアフレグランス,SEN_11,1
+フレアフレグランス,AGE,-1
+ソフラン,PI_08,3
+ソフラン,PS_08,2
+ソフラン,FEMALE,2
+ソフラン,SEN_02,1
+ソフラン,MARRIED,1
+ソフラン,CH_03,1
+進研ゼミ,PI_23,3
+進研ゼミ,PS_23,2
+進研ゼミ,CHILD_U12,2
+進研ゼミ,CHILD_TEEN,2
+進研ゼミ,WITH_KIDS,2
+進研ゼミ,INCOME,1
+家庭教師のトライ,PI_23,3
+家庭教師のトライ,PS_23,2
+家庭教師のトライ,CHILD_TEEN,2
+家庭教師のトライ,WITH_KIDS,2
+家庭教師のトライ,INCOME,2
+こどもちゃれんじ,CHILD_U12,3
+こどもちゃれんじ,WITH_KIDS,3
+こどもちゃれんじ,PI_23,2
+こどもちゃれんじ,FEMALE,1
+こどもちゃれんじ,INCOME,1
+ユーキャン,PI_23,3
+ユーキャン,PS_23,2
+ユーキャン,FEMALE,1
+ユーキャン,JOB_HOMEMAKER,1
+ユーキャン,SEN_28,1
+ユーキャン,HOB_16,1
+トヨタ自動車,PI_13,2
+トヨタ自動車,PS_13,2
+トヨタ自動車,SEN_08,2
+トヨタ自動車,SEN_29,1
+トヨタ自動車,INCOME,1
+トヨタ自動車,SEN_16,1
+東海旅客鉄道,PI_20,2
+東海旅客鉄道,HOB_26,2
+東海旅客鉄道,JOB_OFFICE,1
+東海旅客鉄道,PREF_TOKYO,1
+東海旅客鉄道,INCOME,1
+京浜急行電鉄,JOB_OFFICE,2
+京浜急行電鉄,PREF_TOKYO,2
+京浜急行電鉄,PI_55,1
+京浜急行電鉄,HOB_26,1
+京浜急行電鉄,HOB_27,1
+東日本旅客鉄道,HOB_26,2
+東日本旅客鉄道,PI_20,2
+東日本旅客鉄道,JOB_OFFICE,1
+東日本旅客鉄道,PREF_TOKYO,1
+東日本旅客鉄道,INCOME,1
+TheCHOYA,PI_46,3
+TheCHOYA,PS_46,2
+TheCHOYA,FEMALE,2
+TheCHOYA,HOB_21,1
+TheCHOYA,AGE,1
+サントリージャパニーズジン翠（SUI）,PI_46,2
+サントリージャパニーズジン翠（SUI）,PS_46,2
+サントリージャパニーズジン翠（SUI）,HOB_21,2
+サントリージャパニーズジン翠（SUI）,INNOVATOR,1
+サントリージャパニーズジン翠（SUI）,SEN_15,1
+サントリージャパニーズジン翠（SUI）,FEMALE,-1
+スタディサプリENGLISH,PI_23,2
+スタディサプリENGLISH,PI_19,1
+スタディサプリENGLISH,HOB_27,1
+スタディサプリENGLISH,JOB_OFFICE,1
+スタディサプリENGLISH,INNOVATOR,1
+スタディサプリENGLISH,AGE,-1
+スタディサプリENGLISH,CH_12,1
+DMM英会話,PI_23,2
+DMM英会話,PI_19,1
+DMM英会話,HOB_27,1
+DMM英会話,JOB_OFFICE,1
+DMM英会話,CH_11,1
+DMM英会話,AGE,-1
+トランシーノEX,PI_53,2
+トランシーノEX,PI_52,1
+トランシーノEX,FEMALE,3
+トランシーノEX,SYM_14,3
+トランシーノEX,DRUGSTORE_USER,2
+トランシーノEX,AGE,1
+ハイチオールCプラス2,PI_53,2
+ハイチオールCプラス2,FEMALE,3
+ハイチオールCプラス2,SYM_14,3
+ハイチオールCプラス2,SYM_26,1
+ハイチオールCプラス2,DRUGSTORE_USER,2
+シナールLホワイトエクシアプレミアム2000,PI_53,2
+シナールLホワイトエクシアプレミアム2000,FEMALE,3
+シナールLホワイトエクシアプレミアム2000,SYM_14,3
+シナールLホワイトエクシアプレミアム2000,DRUGSTORE_USER,2
+シナールLホワイトエクシアプレミアム2000,SEN_03,1
+アサヒパーフェクトアスタコラーゲン,PI_06,2
+アサヒパーフェクトアスタコラーゲン,PS_06,2
+アサヒパーフェクトアスタコラーゲン,FEMALE,3
+アサヒパーフェクトアスタコラーゲン,PI_12,1
+アサヒパーフェクトアスタコラーゲン,SYM_14,1
+アサヒパーフェクトアスタコラーゲン,AGE,1
+アサヒパーフェクトアスタコラーゲン,SEN_18,1
+エーザイチョコラBBリッチセラミド,PI_53,1
+エーザイチョコラBBリッチセラミド,PI_06,1
+エーザイチョコラBBリッチセラミド,FEMALE,3
+エーザイチョコラBBリッチセラミド,SYM_14,2
+エーザイチョコラBBリッチセラミド,SYM_25,1
+エーザイチョコラBBリッチセラミド,DRUGSTORE_USER,2
+エーザイチョコラBBリッチセラミド,SEN_18,1
+トランシーノ薬用ブライトニングフェイシャルマスク,PI_10,2
+トランシーノ薬用ブライトニングフェイシャルマスク,FEMALE,3
+トランシーノ薬用ブライトニングフェイシャルマスク,SYM_14,3
+トランシーノ薬用ブライトニングフェイシャルマスク,DRUGSTORE_USER,2
+トランシーノ薬用ブライトニングフェイシャルマスク,PI_12,1
+トランシーノ薬用ブライトニングフェイシャルマスク,PS_10,1
+ONEBYKOSEメラノショットWマスク,PI_10,2
+ONEBYKOSEメラノショットWマスク,FEMALE,3
+ONEBYKOSEメラノショットWマスク,SYM_14,3
+ONEBYKOSEメラノショットWマスク,PS_10,1
+ONEBYKOSEメラノショットWマスク,PI_12,1
+ONEBYKOSEメラノショットWマスク,SEN_02,1
+ONEBYKOSEメラノショットWマスク,DRUGSTORE_USER,1
+エリクシールホワイトクリアエフェクトマスク,PI_10,3
+エリクシールホワイトクリアエフェクトマスク,PS_10,2
+エリクシールホワイトクリアエフェクトマスク,FEMALE,3
+エリクシールホワイトクリアエフェクトマスク,SYM_14,2
+エリクシールホワイトクリアエフェクトマスク,PI_12,2
+エリクシールホワイトクリアエフェクトマスク,DEPT_USER,1
+クリアターンごめんね素肌マスク,PI_10,2
+クリアターンごめんね素肌マスク,FEMALE,3
+クリアターンごめんね素肌マスク,SYM_14,1
+クリアターンごめんね素肌マスク,AGE,-1
+クリアターンごめんね素肌マスク,SEN_01,2
+クリアターンごめんね素肌マスク,DRUGSTORE_USER,2
+クリアターンごめんね素肌マスク,SEN_11,1

@@ -97,6 +97,27 @@ def user_reliability(visible_qids: list[str]) -> pd.DataFrame:
     return f.astype("float32")
 
 
+def user_discrimination(visible_qids: list[str]) -> pd.DataFrame:
+    """回答者側の「ブランドこだわり度」: 同カテゴリの複数ブランド(2 波平均)に対する回答の SD を、カテゴリごとに
+    回答者平均 SD で正規化して平均したもの(u_disc)。visible_qids だけから作るので、カテゴリ抜き検証では当該カテゴリを含まない。
+    EDA: 16 カテゴリの split-half 相関 0.57 の安定した個人特性。u_ord_std(回答全体の SD)との相関 0.70。
+    u_disc_abs: 正規化前の平均 SD。u_disc_n: 使えたカテゴリ数。"""
+    _, _, yord = target_matrices()
+    meta = question_meta().set_index("qid").loc[visible_qids]
+    Yb = yord[visible_qids].T.groupby(meta["brand_name"]).mean().T
+    cat_of = meta.drop_duplicates("brand_name").set_index("brand_name")["category"]
+    norm, raw = [], []
+    for c, g in cat_of.groupby(cat_of):
+        if len(g) < 2:
+            continue
+        sd = Yb[list(g.index)].std(axis=1, ddof=1)
+        raw.append(sd); norm.append(sd / sd.mean())
+    f = pd.DataFrame(index=yord.index)
+    N, R = pd.concat(norm, axis=1), pd.concat(raw, axis=1)
+    f["u_disc"] = N.mean(1); f["u_disc_abs"] = R.mean(1); f["u_disc_n"] = N.notna().sum(1)
+    return f.astype("float32")
+
+
 # 学習側に無い qtype を最も近い学習 qtype に寄せる(回答者の「同タイプ yes 率」を引くため)
 QTYPE_FALLBACK = {"do": "use", "visit": "use", "interest": "buy", "loan": "use"}
 

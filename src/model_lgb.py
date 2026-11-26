@@ -11,7 +11,12 @@
 from __future__ import annotations
 
 import argparse
+import os
 import re
+import sys
+
+if any(f'"model":{sp}"{m}"' in " ".join(sys.argv) for m in ("tabm", "realmlp", "tabicl", "tabpfn", "tabfm") for sp in ("", " ")):
+    import torch  # noqa: F401  lightgbm より先に読み込まないと libomp の二重ロードで segfault する(TabNNModel 用)
 
 import lightgbm as lgb
 import numpy as np
@@ -82,7 +87,53 @@ def estimate_base_rate(qinfo: pd.DataFrame, train_q: pd.DataFrame, exclude_self:
 
 
 # ---------------------------------------------------------------- 特徴組み立て
-EXTRAS_ALL = ("attr", "type", "knnw", "knn10", "pscat", "cm", "fam", "knn1", "fillu", "lsim", "prof", "seg", "tight", "nousvd", "loo", "notype", "rel", "pinc")
+EXTRAS_ALL = ("catout", "attr", "type", "knnw", "knn10", "pscat", "cm", "fam", "knn1", "fillu", "lsim", "prof", "seg", "tight", "nousvd", "loo", "notype", "rel", "pinc", "inv", "udisc", "drv", "drvax", "pers", "pcat", "cinfo", "mag", "cinfolean", "ae", "aenolat", "indiv", "sty", "uhalf", "relfix", "scitem", "sessout", "ssr")
+
+
+def fix_rel_reference(X: pd.DataFrame, Xtr: pd.DataFrame, n_base: int) -> pd.DataFrame:
+    """検証/テスト行の *_rel(回答者平均との差)の基準を、学習行と同じ「学習設問集合での回答者平均」に差し替える(extras="relfix")。
+
+    assemble は *_rel を「渡された pairs に含まれる設問」での回答者平均との差として作るので、学習行は学習設問集合、
+    検証行は検証 fold の設問集合、テスト行はテスト 138 問(飲料 48・外用鎮痛剤 19 など構成が偏る)が基準になり、
+    同じ値でも学習時と意味がずれる。基準を学習側に固定すると同じ学習済みモデルのまま L1 +0.0010 / L2 +0.0033 / L3 +0.0025。
+    Xtr: build_train の出力(先頭 n_base 行 = 通常行、残り = xcat 複製行)。q_xcat=1 の行は xcat 複製行側の平均を基準にする
+    (類似ブランド転移などは「同カテゴリ無し」条件で水準が変わるため)。学習側に居ない回答者の行は元の値のまま。
+    _rel から作る交互作用(inv の *_xdisc / *_xneed、udisc の *_xud、tight の x_picat_t)も同じ式で作り直す。列順は変えない。"""
+    rel_cols = [c for c in X.columns if c.endswith("_rel") and c[:-4] in X.columns and c[:-4] in Xtr.columns]
+    if not rel_cols:
+        return X
+    bases = [c[:-4] for c in rel_cols]
+    ref0 = Xtr.iloc[:n_base].groupby("SampleID")[bases].mean()
+    ref1 = Xtr.iloc[n_base:].groupby("SampleID")[bases].mean() if n_base < len(Xtr) else ref0
+    X = X.copy()
+    xc = X["q_xcat"].values == 1
+    sid = X["SampleID"]
+    for c, b in zip(rel_cols, bases):
+        r = np.where(xc, sid.map(ref1[b]).values.astype(float), sid.map(ref0[b]).values.astype(float))
+        new = X[b].values.astype(float) - r
+        keep_old = np.isnan(r) & ~np.isnan(X[b].values.astype(float))      # 学習側に基準が無い回答者
+        X[c] = np.where(keep_old, X[c].values.astype(float), new).astype(X[c].dtype)
+    if "b_var_brand_disc" in X.columns:
+        disc = X["b_var_brand_disc"].fillna(3.0) - 3.0
+        for c in rel_cols:
+            if f"{c}_xdisc" in X.columns:
+                X[f"{c}_xdisc"] = (X[c].fillna(0) * disc).astype("float32")
+    if "x_picat_rel_xneed" in X.columns:
+        X["x_picat_rel_xneed"] = (X["x_picat_rel"].fillna(0) * (X["b_var_cat_need"].fillna(3.0) - 3.0)).astype("float32")
+    if "u_disc" in X.columns:
+        ud = X["u_disc"].fillna(1.0) - 1.0
+        for c in rel_cols:
+            if f"{c}_xud" in X.columns:
+                X[f"{c}_xud"] = (X[c].fillna(0) * ud).astype("float32")
+    if "x_picat_t" in X.columns and "q_tight" in X.columns:
+        X["x_picat_t"] = (X["x_picat_rel"].fillna(0) * X["q_tight"]).astype("float32")
+    if "x_picat_tmax" in X.columns and "x_picat_max" in Xtr.columns:     # tight: (x_picat_max − 回答者平均) × 密さ も同じ基準で
+        m0 = Xtr.iloc[:n_base].groupby("SampleID")["x_picat_max"].mean()
+        m1 = Xtr.iloc[n_base:].groupby("SampleID")["x_picat_max"].mean() if n_base < len(Xtr) else m0
+        r = np.where(xc, sid.map(m1).values.astype(float), sid.map(m0).values.astype(float))
+        d = pd.Series(X["x_picat_max"].values.astype(float) - r).fillna(0).values
+        X["x_picat_tmax"] = (d * X["q_tight"].values.astype(float)).astype("float32")
+    return X
 
 
 def assemble(pairs: pd.DataFrame, qinfo: pd.DataFrame, train_qids: list[str], use_affinity: bool,
@@ -96,6 +147,8 @@ def assemble(pairs: pd.DataFrame, qinfo: pd.DataFrame, train_qids: list[str], us
     u = user_response_features(train_qids).astype("float32")
     X = pairs[["SampleID", "qid"]].copy()
     X = X.join(u, on="SampleID").join(static(), on="SampleID")
+    so = "sessout" in extras    # 行と同じ調査日(= 同じ配信回)に聴取された学習設問を、転移特徴・スタイル特徴の可視集合から除く(sessout.py)
+    so_sty = so and os.environ.get("SESSOUT_STY", "1") == "1"    # SESSOUT_STY=0: スタイル特徴(sty / uhalf)は従来どおり、転移特徴だけ除く
     if "loo" in extras:         # 学習行では回答者特徴から自分の回答を除く(leave-one-out)。検証/テスト行は可視設問に自分が無いので元のまま
         # 不採用: LOO は回答者内で y と逆相関する(y=1 の行ほど率が下がる)ため木がそれを学習し、L3 0.868→0.851 に悪化
         _, ybin_all, yord_all = target_matrices()
@@ -121,6 +174,19 @@ def assemble(pairs: pd.DataFrame, qinfo: pd.DataFrame, train_qids: list[str], us
                 v = X[col].values.astype(float)
                 loo_v = np.where(n_t > 1, (v * n_t - np.nan_to_num(yb)) / np.maximum(n_t - 1, 1), np.nan)
                 X[col] = np.where(own_t, loo_v, v).astype("float32")
+    if "sty" in extras:         # 回答スタイルの設問型別分解(事実系/意向系/同qtype の yes 率)。学習行はブランド半分割で自分の回答を含めない
+        from style_features import style_features
+        if so_sty:
+            from sessout import style_by_date
+            X = X.merge(style_by_date(pairs, qinfo, train_qids), on=["SampleID", "qid"], how="left")
+        else:
+            X = X.merge(style_features(pairs, qinfo, train_qids), on=["SampleID", "qid"], how="left")
+    if "uhalf" in extras:       # 学習行の u_yes_rate 等も同じ半分割の反対側で作り直す(sty との組で自分側の yes 率が復元されるのを防ぐ)
+        from style_features import half_user_features
+        X = half_user_features(X, train_qids, sessout=so_sty)
+    if "catout" in extras:      # スタイル特徴(u_* / sty_*)を「行と同じカテゴリの学習設問を除いて」作り直す(未知カテゴリのテスト設問と意味を揃える)
+        from style_features import catout_features
+        X = catout_features(X, qinfo, train_qids, sty="sty" in extras)
     X["q_wave"] = X["qid"].map(qinfo["wave"]).astype("float32")
     X["q_n_choices"] = X["qid"].map(qinfo["n_choices"]).astype("float32")
     X["q_base_est"] = X["qid"].map(base_rate).astype("float32")
@@ -145,6 +211,10 @@ def assemble(pairs: pd.DataFrame, qinfo: pd.DataFrame, train_qids: list[str], us
         X = X.merge(a, on=["SampleID", "qid"], how="left")
         for c in ("x_picat", "x_scale") + (("x_pscat",) if "pscat" in extras else ()):
             X[f"{c}_rel"] = X[c] - X.groupby("SampleID")[c].transform("mean")
+        if "scitem" in extras:  # 製品関与尺度の項目別(「あてはまるものはない」を除いた平均・項目 1〜10・該当なしフラグ)
+            from category_map import scale_item_features
+            X = X.merge(scale_item_features(qinfo.reset_index()), on=["SampleID", "qid"], how="left")
+            X["x_sc_inv_rel"] = X["x_sc_inv"] - X.groupby("SampleID")["x_sc_inv"].transform("mean")
         if "tight" in extras:   # PI_CAT 対応の密さ × 親和性(対応が密な設問ほど x_picat を強く使えるようにする)
             from category_map import picat_tightness
             X["q_tight"] = X["qid"].map(picat_tightness(qinfo)).astype("float32")
@@ -156,22 +226,31 @@ def assemble(pairs: pd.DataFrame, qinfo: pd.DataFrame, train_qids: list[str], us
         for f in NUM:
             X[f"b_{f}"] = X["qid"].map(qi[f"b_{f}"]).astype("float32")
         X = X.merge(interaction_features(pairs, qinfo), on=["SampleID", "qid"], how="left")
-        X = X.merge(knn_transfer(pairs, qinfo, train_q, k=knn_k, exclude_same_cat=xcat, both_waves="knnw" in extras,
-                                 nearest="knn1" in extras), on=["SampleID", "qid"], how="left")
+
+        def _transfer(fn, **kw):    # 転移特徴の呼び出し。sessout なら調査日ごとに分け、その日の学習設問を除いて計算する
+            if not so:
+                return fn(pairs, qinfo, train_q, **kw)
+            from sessout import by_date
+            if fn is knn_transfer:  # 属性の標準化は分けない場合と同じ集合(学習設問 + 対象設問)で行う
+                kw["norm_q"] = pd.concat([train_q, qinfo])
+            return by_date(fn, pairs, qinfo, train_q, **kw)
+
+        X = X.merge(_transfer(knn_transfer, k=knn_k, exclude_same_cat=xcat, both_waves="knnw" in extras,
+                              nearest="knn1" in extras), on=["SampleID", "qid"], how="left")
         rel = ["x_link", "x_knn", "x_knn_bin"] + (["x_knn1"] if "knn1" in extras else [])
         if "fam" in extras:     # 系列・同企業ブランドへの回答の直接転移
             from family import family_features
-            X = X.merge(family_features(pairs, qinfo, train_q, exclude_same_cat=xcat), on=["SampleID", "qid"], how="left")
+            X = X.merge(_transfer(family_features, exclude_same_cat=xcat), on=["SampleID", "qid"], how="left")
             # 親族が無い設問は kNN 転移で埋める(欠損の有無で回答者内の予測水準が割れて user-AUC が崩れるのを防ぐ)
             X["x_fam"] = X["x_fam"].fillna(X["x_knn"]); X["x_fam_bin"] = X["x_fam_bin"].fillna(X["x_knn_bin"])
             rel += ["x_fam", "x_fam_bin"]
         if "lsim" in extras:    # LLM が選んだ「回答者層が重なる」学習ブランドへの回答の重み付き転移
             from llm_sim import llm_sim_features
-            X = X.merge(llm_sim_features(pairs, qinfo, train_q, exclude_same_cat=xcat), on=["SampleID", "qid"], how="left")
+            X = X.merge(_transfer(llm_sim_features, exclude_same_cat=xcat), on=["SampleID", "qid"], how="left")
             X["x_lsim"] = X["x_lsim"].fillna(X["x_knn"]); X["x_lsim_bin"] = X["x_lsim_bin"].fillna(X["x_knn_bin"])
             rel += ["x_lsim", "x_lsim_bin"]
         if "knn10" in extras:   # 粗いスケールの近傍(k=10)も併用
-            k10 = knn_transfer(pairs, qinfo, train_q, k=10, exclude_same_cat=xcat, both_waves="knnw" in extras)
+            k10 = _transfer(knn_transfer, k=10, exclude_same_cat=xcat, both_waves="knnw" in extras)
             k10 = k10[["SampleID", "qid", "x_knn", "x_knn_bin"]].rename(columns={"x_knn": "x_knn10", "x_knn_bin": "x_knn10_bin"})
             X = X.merge(k10, on=["SampleID", "qid"], how="left")
             rel += ["x_knn10", "x_knn10_bin"]
@@ -186,6 +265,56 @@ def assemble(pairs: pd.DataFrame, qinfo: pd.DataFrame, train_qids: list[str], us
         X = X.merge(llm_prof_features(pairs, qinfo), on=["SampleID", "qid"], how="left")
         for c in PROF_COLS:
             X[f"{c}_rel"] = X[c] - X.groupby("SampleID")[c].transform("mean")
+    if "drv" in extras:         # LLM が指定した「購入の決め手タイプ」(価値観 9 軸 + チャネル 10 軸) × 回答者の軸スコア
+        from llm_drv import llm_drv_features
+        D = llm_drv_features(pairs, qinfo, per_axis="drvax" in extras)
+        X = X.merge(D, on=["SampleID", "qid"], how="left")
+        for c in [c for c in D.columns if c.startswith("x_drv")]:
+            X[f"{c}_rel"] = X[c] - X.groupby("SampleID")[c].transform("mean")
+    if "pers" in extras:        # LLM がペルソナ(回答者クラスタ)になりきって付けた「このブランドを買いたいか」評点 1〜5
+        from persona import persona_features
+        P = persona_features(pairs, qinfo)
+        X = X.merge(P, on=["SampleID", "qid"], how="left")
+        for c in ("x_pers", "x_pers_hard"):
+            X[f"{c}_rel"] = X[c] - X.groupby("SampleID")[c].transform("mean")
+            X[f"{c}_brel"] = X[c] - X.groupby("qid")[c].transform("mean")     # 同ブランド内の回答者間相対(「このブランドで誰が買うか」)
+    if "ssr" in extras:         # 論文SSR: ペルソナ自由文×Likertアンカー埋め込み類似度の期待評点
+        from ssr_features import ssr_features
+        S = ssr_features(pairs, qinfo)
+        X = X.merge(S, on=["SampleID", "qid"], how="left")
+        for c in ("x_ssr", "x_ssr_hard"):
+            X[f"{c}_rel"] = X[c] - X.groupby("SampleID")[c].transform("mean")
+            X[f"{c}_brel"] = X[c] - X.groupby("qid")[c].transform("mean")
+    if "cinfo" in extras or "mag" in extras:   # 未使用だった Web利用状況 CAT_INFO(カテゴリ別情報検索)/ 雑誌閲読 → 設問カテゴリ(scale)経由の回答者関与
+        from webmag_features import user_webmag, webmag_features
+        W = webmag_features(qinfo.reset_index(), cinfo="cinfo" in extras, mag="mag" in extras)
+        X = X.merge(W, on=["SampleID", "qid"], how="left")
+        U = user_webmag()
+        keep = ([c for c in U.columns if c.startswith("u_cinfo")] if "cinfo" in extras else []) + (["u_mag_n"] if "mag" in extras else [])
+        X = X.join(U[keep], on="SampleID")
+        for c in [c for c in W.columns if c.startswith("x_cinfo_n") or c.startswith("x_cinfo_any") or c == "x_mag"]:
+            X[f"{c}_rel"] = X[c] - X.groupby("SampleID")[c].transform("mean")
+        if "cinfolean" in extras:   # 情報源別・回答者レベル・_rel を落とし、x_cinfo_n / x_cinfo_any だけ残す
+            X = X.drop(columns=[c for c in X.columns if (c.startswith("x_cinfo_") and c not in ("x_cinfo_n", "x_cinfo_any")) or c.startswith("u_cinfo")])
+    if "ae" in extras:          # 欠損補完 AE: LOO 潜在ベクトル(学習行は自分の回答列をマスク)+ 復元 PI_CAT/PS_CAT による親和性
+        from ae_features import ae_features
+        A = ae_features(X[["SampleID", "qid"]], qinfo, train_qids, xcat=xcat).drop(columns=["x_ae_fill"])
+        X = X.merge(A, on=["SampleID", "qid"], how="left")
+        for c in ("x_picat_ae", "x_pscat_ae"):
+            X[f"{c}_rel"] = X[c] - X.groupby("SampleID")[c].transform("mean")
+        if "aenolat" in extras:  # 潜在ベクトルは使わず復元 PI_CAT/PS_CAT だけ
+            X = X.drop(columns=[c for c in X.columns if c.startswith("u_ae")])
+    if "indiv" in extras:       # LLM が回答者カード(個票プロファイル)を読んで付けた「このカテゴリの設問に肯定的に答える確率」(回答者 × カテゴリ)
+        from llm_indiv import indiv_features
+        I = indiv_features(pairs, qinfo)
+        X = X.merge(I, on=["SampleID", "qid"], how="left")
+        X["x_indiv_brel"] = X["x_indiv"] - X.groupby("qid")["x_indiv"].transform("mean")   # 同ブランド内の回答者間相対
+    if "pcat" in extras:        # LLM ペルソナによる「同カテゴリ内のブランド順位」(+1 最上位 … -1 最下位)。カテゴリ水準を含まない純粋なブランド選好
+        from persona import persona_features
+        P = persona_features(pairs, qinfo, source="rank")
+        X = X.merge(P, on=["SampleID", "qid"], how="left")
+        for c in ("x_pcat", "x_pcat_hard"):
+            X[f"{c}_brel"] = X[c] - X.groupby("qid")[c].transform("mean")
     if "seg" in extras:         # LLM が推定した性別×年代セグメント別肯定率(ブランド平均からの相対差)
         from llm_seg import llm_seg_features
         X = X.merge(llm_seg_features(pairs, qinfo), on=["SampleID", "qid"], how="left")
@@ -198,6 +327,15 @@ def assemble(pairs: pd.DataFrame, qinfo: pd.DataFrame, train_qids: list[str], us
     if "type" in extras:        # 回答者の同 qtype yes 率(自ブランド除外)
         from features import type_rate_feature
         X = X.merge(type_rate_feature(pairs, qinfo, train_qids), on=["SampleID", "qid"], how="left")
+    if "inv" in extras:         # LLM こだわり度 × 回答者側の相対シグナル: こだわりが小さいカテゴリでは「カテゴリを使うか」(picat)が、大きい
+        # カテゴリではブランド固有の手掛かり(類似ブランド転移・プロファイル)が効くはず、という構造を明示する
+        if "b_var_brand_disc" in X.columns:
+            disc = X["b_var_brand_disc"].fillna(3.0) - 3.0            # 中心化(-2〜+2)
+            for c in ("x_picat_rel", "x_pscat_rel", "x_knn_rel", "x_lsim_rel", "x_fam_rel", "x_prof_rel"):
+                if c in X.columns:
+                    X[f"{c}_xdisc"] = (X[c].fillna(0) * disc).astype("float32")
+            if "x_picat_rel" in X.columns and "b_var_cat_need" in X.columns:
+                X["x_picat_rel_xneed"] = (X["x_picat_rel"].fillna(0) * (X["b_var_cat_need"].fillna(3.0) - 3.0)).astype("float32")
     if "pinc" in extras:        # 価格 × 世帯年収: カテゴリ内で高価なブランドほど低所得層の意向が下がる、を回答者内の順位に反映する
         main = load_main().set_index("SampleID")
         inc = pd.to_numeric(main["INCOM_SA"], errors="coerce")
@@ -205,6 +343,15 @@ def assemble(pairs: pd.DataFrame, qinfo: pd.DataFrame, train_qids: list[str], us
         pcols = [c for c in ("b_ext_pr_unit_rel", "b_ext_pr_price_rel", "b_price") if c in X.columns]
         for c in pcols:
             X[f"x_{c[2:]}_inc"] = (X[c].fillna(0).values * X["SampleID"].map(inc_z).values).astype("float32")
+    if "udisc" in extras:       # 回答者側のこだわり度(同カテゴリ内ブランド間の回答 SD)。LLM のカテゴリ側こだわり度との交互作用も
+        from features import user_discrimination
+        X = X.join(user_discrimination(train_qids), on="SampleID")
+        ud = (X["u_disc"].fillna(1.0) - 1.0)
+        if "b_var_brand_disc" in X.columns:
+            X["x_udisc_bdisc"] = (ud * (X["b_var_brand_disc"].fillna(3.0) - 3.0)).astype("float32")
+        for c in ("x_picat_rel", "x_lsim_rel", "x_prof_rel"):
+            if c in X.columns:
+                X[f"{c}_xud"] = (X[c].fillna(0) * ud).astype("float32")
     if "rel" in extras:         # 回答の信頼度(波間一貫性・直線回答)。不真面目な回答者の予測を水準寄りに縮めるための手がかり
         from features import user_reliability
         X = X.join(user_reliability(train_qids), on="SampleID")
@@ -292,6 +439,120 @@ class ForestModel:
 
     def predict_proba(self, X: pd.DataFrame) -> np.ndarray:
         return self.m.predict_proba(self._design(X))
+
+
+class TabNNModel(ForestModel):
+    """表形式データ用の新しめの NN(2024〜2026): pytabkit の TabM(パラメータ効率的アンサンブル MLP, ICLR 2025)/ RealMLP(事前調整 MLP)、
+    tabicl の TabICLv2(事前学習済み in-context 学習トランスフォーマー, ICML 2026; 学習行は部分抽出した文脈として使う)。
+    前処理は ForestModel と同じ(欠損→中央値+フラグ、カテゴリ→コード)。params: model=tabm|realmlp|tabicl, nn_epochs, nn_ctx(ICL 文脈行数), device"""
+
+    def fit(self, X: pd.DataFrame, y: np.ndarray, categorical_feature: list[str], weight=None):
+        import torch
+        p = self.p
+        self.cat = [c for c in categorical_feature if c in X.columns]
+        self.num = [c for c in X.columns if c not in self.cat]
+        Xn = X[self.num].astype(float); self.med = Xn.median(); self.na_cols = [c for c in self.num if Xn[c].isna().any()]
+        A = self._design(X); yv = np.asarray(y).astype(int)
+        kind = p.get("model"); seed = int(p.get("seed", 0))
+        dev = p.get("device") or ("mps" if torch.backends.mps.is_available() else "cpu")
+        self.kind = kind
+        if kind == "tabicl":
+            from tabicl import TabICLClassifier
+            n_ctx = int(p.get("nn_ctx", 20000))
+            rs = np.random.RandomState(seed)
+            idx = rs.choice(len(A), size=min(n_ctx, len(A)), replace=False)
+            self.m = TabICLClassifier(n_estimators=int(p.get("n_estimators", 4)), device=dev, random_state=seed, verbose=False)
+            self.m.fit(A[idx], yv[idx])
+            print(f"    tabicl: 文脈 {len(idx)} 行 × {A.shape[1]} 列, device={dev}")
+        elif kind == "tabpfn":
+            # TabPFN-3.5(Prior Labs, 2026/9; 表形式基盤モデル、学習行を文脈として in-context 推論)。
+            # nn_ctx 行を抽出して文脈にする(16GB Mac の MPS では数万行が限度)。nn_bags>1 なら別抽出の文脈で複数回推論して平均
+            # 16GB Mac(MPS 上限 7.5GB)では TabPFN-3.5-Fast + 文脈 5 万行 + KV キャッシュ(fit_with_cache)で 5000 行/25 秒。
+            # キャッシュ構築が OOM になったら fit_preprocessors(毎回文脈を再計算、約 3 倍遅い)に落とす
+            import gc
+            from tabpfn import TabPFNClassifier
+            gc.collect()                     # 前 fold のモデル(KV キャッシュ)を確実に解放してから次を作る
+            if dev == "mps":
+                torch.mps.empty_cache()
+            n_ctx = int(p.get("nn_ctx", 50000)); self.n_bags = int(p.get("nn_bags", 1))
+            n_est = int(p.get("n_estimators", 4)); mp = p.get("model_path", "tabpfn-v3.5-fast-20260909.safetensors")
+            rs = np.random.RandomState(seed)
+            self.m = []
+            for b in range(self.n_bags):
+                idx = rs.choice(len(A), size=min(n_ctx, len(A)), replace=False)
+                for fm in (p.get("fit_mode", "fit_with_cache"), "fit_preprocessors"):
+                    try:
+                        m = TabPFNClassifier(n_estimators=n_est, device=dev, random_state=seed + b, ignore_pretraining_limits=True,
+                                             model_path=mp, fit_mode=fm)
+                        m.fit(A[idx], yv[idx])
+                        break
+                    except RuntimeError as e:
+                        if "out of memory" not in str(e) or fm == "fit_preprocessors":
+                            raise
+                        print(f"    tabpfn: {fm} で OOM → fit_preprocessors に切替")
+                        if dev == "mps":
+                            torch.mps.empty_cache()
+                self.m.append(m)
+            print(f"    tabpfn: 文脈 {min(n_ctx, len(A))} 行 × {A.shape[1]} 列 × {self.n_bags} bag, n_estimators={n_est}, {fm}, model={mp[:20]}, device={dev}")
+        elif kind == "tabfm":
+            # Google TabFM v1.0.0(Python>=3.11 の別環境 TABFM_PY で tabfm_runner.py を subprocess 実行)。
+            # 文脈プール nn_pool 行を書き出し、推定器ごとに nn_ctx 行を文脈に使う(モデル設計上の上限は GPU 8GB で 1000 行程度)
+            import tempfile
+            self.tmp = tempfile.mkdtemp(prefix="tabfm_")
+            n_pool = int(p.get("nn_pool", 20000))
+            rs = np.random.RandomState(seed)
+            idx = rs.choice(len(A), size=min(n_pool, len(A)), replace=False)
+            np.save(f"{self.tmp}/xtr.npy", A[idx]); np.save(f"{self.tmp}/ytr.npy", yv[idx])
+            self.m = None
+            print(f"    tabfm: 文脈プール {len(idx)} 行 × {A.shape[1]} 列, ctx={int(p.get('nn_ctx', 1000))}, n_estimators={int(p.get('n_estimators', 4))}")
+        else:
+            from pytabkit import RealMLP_TD_Classifier, TabM_D_Classifier
+            cls = TabM_D_Classifier if kind == "tabm" else RealMLP_TD_Classifier
+            kw = dict(n_epochs=int(p.get("nn_epochs", 20)), device=dev, random_state=seed, verbosity=0,
+                      val_fraction=float(p.get("val_fraction", 0.1)), n_threads=int(p.get("n_jobs", 8)))
+            if kind == "tabm":
+                kw.update(arch_type="tabm-mini", tabm_k=int(p.get("tabm_k", 16)), batch_size=int(p.get("batch_size", 1024)))
+            else:
+                kw.update(batch_size=int(p.get("batch_size", 1024)))
+            self.m = cls(**kw)
+            self.m.fit(A, yv)
+        return self
+
+    def predict_proba(self, X: pd.DataFrame) -> np.ndarray:
+        A = self._design(X)
+        if self.kind == "tabicl":
+            out = [self.m.predict_proba(A[i:i + 50000]) for i in range(0, len(A), 50000)]
+            return np.vstack(out)
+        if self.kind == "tabpfn":
+            import torch
+            step = int(self.p.get("pred_chunk", 5000))
+
+            def _chunked(m):
+                out, i, s = [], 0, step
+                while i < len(A):
+                    try:
+                        out.append(m.predict_proba(A[i:i + s])); i += s
+                    except Exception as e:             # MPS OOM → チャンクを半分にして同じ位置から再試行
+                        if "out of memory" not in str(e) or s <= 250:
+                            raise
+                        s //= 2
+                        torch.mps.empty_cache() if torch.backends.mps.is_available() else None
+                        print(f"    tabpfn: predict OOM → chunk {s}")
+                return np.vstack(out)
+            return np.mean([_chunked(m) for m in self.m], axis=0)
+        if self.kind == "tabfm":
+            import os, subprocess
+            from pathlib import Path
+            p = self.p
+            py = os.environ.get("TABFM_PY", str(Path.home() / ".venvs" / "tabfm" / "bin" / "python"))
+            np.save(f"{self.tmp}/xte.npy", A)
+            cmd = [py, str(Path(__file__).parent / "tabfm_runner.py"), "--xtr", f"{self.tmp}/xtr.npy", "--ytr", f"{self.tmp}/ytr.npy",
+                   "--xte", f"{self.tmp}/xte.npy", "--out", f"{self.tmp}/pred.npy", "--ctx", str(int(p.get("nn_ctx", 1000))),
+                   "--n_est", str(int(p.get("n_estimators", 4))), "--device", p.get("device", "mps"), "--seed", str(int(p.get("seed", 0)))]
+            subprocess.run(cmd, check=True)
+            pr = np.load(f"{self.tmp}/pred.npy").astype(float)
+            return np.column_stack([1 - pr, pr])
+        return self.m.predict_proba(A)
 
 
 class CatModel:
@@ -384,8 +645,9 @@ def fit(Xtr: pd.DataFrame, ytr: np.ndarray, params: dict = PARAMS, weight: np.nd
     if bag_n > 1:
         return BagModel(params, bag_n, bag_frac, bag_users).fit(Xtr, ytr, weight), feats
     clean, uw, drop_col = params.pop("clean", None), params.pop("user_weight", None), params.pop("drop_cols", None)
-    if drop_col:
-        feats = [c for c in feats if not any(c.startswith(p) for p in drop_col)]
+    if drop_col:    # 完全一致で除外。"x_knn*" のように末尾 * を付けると前方一致
+        pref = tuple(p[:-1] for p in drop_col if p.endswith("*"))
+        feats = [c for c in feats if c not in drop_col and not (pref and c.startswith(pref))]
     obj = params.get("objective")
     if clean is not None or uw is not None:
         # データクレンジング: 学習行から不真面目回答者を外す/重みを下げる(検証・テスト行はそのまま)。
@@ -411,6 +673,9 @@ def fit(Xtr: pd.DataFrame, ytr: np.ndarray, params: dict = PARAMS, weight: np.nd
         return model, feats
     if params.get("model") in ("et", "rf"):
         model = ForestModel(params).fit(Xtr[feats], ytr, ["q_type", "q_category"], weight)
+        return model, feats
+    if params.get("model") in ("tabm", "realmlp", "tabicl", "tabpfn", "tabfm"):
+        model = TabNNModel(params).fit(Xtr[feats], ytr, ["q_type", "q_category"], weight)
         return model, feats
     if obj == "lambdarank":
         # クエリ=回答者 or 設問(xcat 複製行は q_xcat で別クエリにする)。lambdarank はグループ内の対順序を直接最適化する。
@@ -524,6 +789,8 @@ def predict_factory(use_affinity: bool, params: dict = PARAMS, oracle_base: bool
             base_va = va_q["rate"]
         va = build_long(sp.valid_qids)
         Xva = assemble(va, va_q, sp.train_qids, use_affinity, base_va, use_brand, tr_q, knn_k=knn_k, extras=extras)
+        if "relfix" in extras:      # *_rel の基準を学習設問集合での回答者平均に固定
+            Xva = fix_rel_reference(Xva, Xtr, len(Xtr) // 2 if augment_xcat else len(Xtr))
         for X in (Xtr, Xva):
             _set_categories(X, qtypes, cats)
         y = tr["y_ord"].values if target == "ord" else tr["y"].values
@@ -537,6 +804,7 @@ def predict_factory(use_affinity: bool, params: dict = PARAMS, oracle_base: bool
         if recenter_alpha > 0 and target in ("bin", "rank"):
             from scipy.special import expit
             pr = out["pred"].values if target == "bin" else expit(out["pred"].values)   # ランクスコアは logit 相当とみなす
+            out["raw"] = pr                                                              # 再センタリング前(テスト予測 testpred_* と同じ尺度)
             out["pred"] = recenter(pr, out["qid"], base_va, recenter_alpha)
         if hasattr(model, "booster_"):
             _fit_predict.last_importance = pd.Series(model.booster_.feature_importance("gain"), index=feats).sort_values(ascending=False)

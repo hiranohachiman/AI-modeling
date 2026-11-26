@@ -8,6 +8,7 @@
 from __future__ import annotations
 
 import argparse
+import os
 
 import numpy as np
 import pandas as pd
@@ -15,7 +16,7 @@ from scipy.special import expit
 
 import model_lgb
 from data import ART, CFG, FILES, question_meta
-from model_lgb import PARAMS, _set_categories, assemble, base_rates, build_train, fit, recenter
+from model_lgb import PARAMS, _set_categories, assemble, base_rates, build_train, fit, fix_rel_reference, recenter
 
 
 def to_unit(p: np.ndarray) -> np.ndarray:
@@ -38,14 +39,19 @@ def main(seeds: int, use_affinity: bool, use_brand: bool, augment_xcat: bool, ta
     Xtr, tr, tr_q = build_train(all_qids, use_affinity, use_brand, augment_xcat, extras=extras)
 
     # テスト側: 設問情報を学習側と同じ列構成にする(category は学習語彙へ対応させた train_category)
-    te_q = tq.set_index("qid")[["wave", "n_choices", "qtype", "train_category", "brand_name", "picat", "scale"]].rename(
-        columns={"train_category": "category"})
+    te_q = tq.set_index("qid")[["wave", "n_choices", "qtype", "train_category", "brand_name", "picat", "scale", "test_category"]].rename(
+        columns={"train_category": "category"})      # test_category は indiv(回答者×未知カテゴリ)特徴の対応に使う
     _, base_te = base_rates(tr_q, te_q, use_brand)
     Xte = assemble(test[["SampleID", "qid"]], te_q, all_qids, use_affinity, base_te, use_brand, tr_q, extras=extras)
+    Xte_cur = None
+    if "relfix" in extras:          # *_rel の基準をテスト 138 問ではなく学習設問集合での回答者平均に固定(CV と同じ)
+        if os.environ.get("RELFIX_SAVE_CUR"):   # 比較用: 同じ学習済みモデルで従来基準(テスト 138 問)の予測も testpred_{tag}__cur に保存
+            Xte_cur = Xte
+        Xte = fix_rel_reference(Xte, Xtr, len(Xtr) // 2 if augment_xcat else len(Xtr))
 
     qtypes = sorted(meta["qtype"].unique())
     cats = sorted(meta["category"].dropna().unique())
-    for X in (Xtr, Xte):
+    for X in (Xtr, Xte) + (() if Xte_cur is None else (Xte_cur,)):
         _set_categories(X, qtypes, cats)
     assert list(Xtr.columns) == list(Xte.columns), "学習とテストで列がずれている"
 
@@ -55,20 +61,26 @@ def main(seeds: int, use_affinity: bool, use_brand: bool, augment_xcat: bool, ta
     if target == "rank":
         p["objective"] = "lambdarank"
     y = tr["y_ord"].values if target == "ord" else tr["y"].values
-    preds = np.zeros(len(Xte))
+    preds = np.zeros(len(Xte)); preds_cur = np.zeros(len(Xte))
     for s in range(seeds):
         model, feats = fit(Xtr, y, {**p, "seed": s})
         pr = model.predict_proba(Xte[feats])[:, 1] if target == "bin" else model.predict(Xte[feats])
         if target == "rank":
             pr = expit(pr)          # ランクスコアは logit 相当とみなして確率スケールへ
         preds += pr / seeds
-        print(f"seed {s} done")
+        if Xte_cur is not None:
+            prc = model.predict_proba(Xte_cur[feats])[:, 1] if target == "bin" else model.predict(Xte_cur[feats])
+            preds_cur += (expit(prc) if target == "rank" else prc) / seeds
+        print(f"seed {s} done", flush=True)
+    if Xte_cur is not None:
+        pd.DataFrame({"RowID": test["RowID"], "SampleID": test["SampleID"], "qid": test["qid"], "pred": preds_cur}).to_parquet(ART / f"testpred_{tag}__cur.parquet")
     if target in ("bin", "rank") and recenter_alpha > 0:
         preds = recenter(preds, test["qid"], base_te, recenter_alpha)
 
     sub = pd.DataFrame({"RowID": test["RowID"], "target": to_unit(preds)})
     out = ART / f"submission_{tag}.csv"
-    sub.to_csv(out, index=False)
+    if not os.environ.get("PT_NO_SUB"):     # ブレンド用の構成別予測だけ欲しいとき(PT_NO_SUB=1)は構成別の提出 CSV(15MB)を書かない
+        sub.to_csv(out, index=False)
     # 生の予測確率も保存(複数構成のランク平均 blend_sub.py 用)
     pd.DataFrame({"RowID": test["RowID"], "SampleID": test["SampleID"], "qid": test["qid"], "pred": preds}).to_parquet(ART / f"testpred_{tag}.parquet")
 

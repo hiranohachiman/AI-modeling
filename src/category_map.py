@@ -16,10 +16,13 @@ PI_Scale_CC_II_MX (CC=1〜16, 各11項目, 0/1):
 """
 from __future__ import annotations
 
+import os
+from functools import lru_cache
+
 import numpy as np
 import pandas as pd
 
-from data import load_main
+from data import load_defn, load_main
 
 # カテゴリ既定値
 CAT_TO_PICAT: dict[str, list[int]] = {
@@ -68,11 +71,71 @@ def picat_tightness(qinfo: pd.DataFrame) -> pd.Series:
     return pd.Series(out, name="q_tight")
 
 
+def scale_mode() -> str:
+    """PI_CAT / PS_CAT の 0〜1 化の方式。既定("")は従来どおり一律 (4−v)/3・(5−v)/4。
+    CAT_SCALE=sem: 項目ごとに選択肢の数へ合わせる(最上位 → 1、最下位 → 0 の等間隔)。
+    PI_CAT は大半が 4 段階だが 07〜09 は 2 値(自分で買うと思う / 自分では買わない)、15 は 3 段階、13・26 は 5 択、
+    PS_CAT は 5 段階のほか 2 値・3〜6 段階が混在していて、一律の式だと「買わない」が 0.667 や 0.75 になる。"""
+    return os.environ.get("CAT_SCALE", "")
+
+
+@lru_cache(maxsize=None)
+def _n_codes(prefix: str) -> pd.Series:
+    """コードブック上の選択肢の数(項目ごと)。"""
+    d = load_defn("メインデータ").set_index("var")
+    out = {}
+    for i in range(1, 57):
+        var = f"{prefix}{i:02d}"; r = d.loc[var]
+        out[var] = sum(1 for c in d.columns if str(c).isdigit() and pd.notna(r[c]))
+    return pd.Series(out, dtype=float)
+
+
+def picat_values(v: pd.DataFrame) -> pd.DataFrame:
+    """PI_CAT の生コード(列 = PI_CAT_NN、一部の列だけでもよい)→ 0〜1(1 が最も前向き)。
+    sem: 順序尺度でない選択肢は意味でまとめる(13 自家用車: 軽/普通は区別せず「1年以内 / それ以降 / 予定なし」、
+    26 キャリア見直し: 「契約していない」は最下位と同じ)。2 値項目の値は CAT_PIBIN="上,下" で変えられる(既定 1,0)。"""
+    mode = scale_mode()
+    if mode == "pibin":
+        # 2 値項目(07 調味料 / 08 家庭用洗剤 / 09 ヘアケア: 1 = 自分で買うと思う, 2 = 自分では買わない)だけ 1 / 0 に直す。他は従来どおり。
+        # 従来式だと「自分では買わない」が 0.667(4 段階の「買いたい」相当)になる。学習設問はこの 3 項目を使っていないので学習行列は変わらず、
+        # 変わるのはテストの洗剤・柔軟剤・消臭・ヘアケア 13 問の特徴だけ。値 (1, 0) は、4 段階の項目を 2 値に潰す OOF の模擬で
+        # (1, 0.667) / (1, 0) / (0.833, 0.167) を比べて最良だったもの(飲料 fold の設問 AUC: 潰す前 0.811 → 0.788 / 0.820 / 0.814)。
+        out = (4 - v) / 3
+        n = _n_codes("PI_CAT_")[list(v.columns)]
+        for c in v.columns:
+            if n[c] == 2:
+                out[c] = v[c].map({1: 1.0, 2: 0.0})
+        return out
+    if mode != "sem":
+        return (4 - v) / 3  # 1→1.0 (ぜひ), 4→0.0
+    n = _n_codes("PI_CAT_")[list(v.columns)]
+    out = (n - v) / (n - 1)
+    if "PI_CAT_13" in v.columns:
+        out["PI_CAT_13"] = v["PI_CAT_13"].map({1: 1.0, 2: 1.0, 3: 0.5, 4: 0.5, 5: 0.0})
+    if "PI_CAT_26" in v.columns:
+        out["PI_CAT_26"] = v["PI_CAT_26"].map({1: 1.0, 2: 2 / 3, 3: 1 / 3, 4: 0.0, 5: 0.0})
+    pb = os.environ.get("CAT_PIBIN", "")
+    if pb:
+        hi, lo = (float(x) for x in pb.split(","))
+        for c in v.columns:
+            if n[c] == 2:
+                out[c] = v[c].map({1: hi, 2: lo})
+    return out
+
+
+def pscat_values(v: pd.DataFrame) -> pd.DataFrame:
+    """PS_CAT の生コード → 0〜1(1 が最も頻繁/経験あり)。sem: 項目ごとの選択肢数で等間隔。"""
+    if scale_mode() != "sem":
+        return (5 - v) / 4
+    n = _n_codes("PS_CAT_")[list(v.columns)]
+    return (n - v) / (n - 1)
+
+
 def _picat_matrix() -> pd.DataFrame:
     main = load_main().set_index("SampleID")
     cols = [f"PI_CAT_{i:02d}" for i in range(1, 57)]
     v = main[cols].apply(pd.to_numeric, errors="coerce")
-    return (4 - v) / 3  # 1→1.0 (ぜひ), 4→0.0
+    return picat_values(v)
 
 
 def _scale_matrix() -> pd.DataFrame:
@@ -82,6 +145,42 @@ def _scale_matrix() -> pd.DataFrame:
         cols = [x for x in main.columns if x.startswith(f"PI_Scale_{c:02d}_")]
         out[c] = main[cols].apply(pd.to_numeric, errors="coerce").mean(1)
     return pd.DataFrame(out)
+
+
+def scale_item_features(meta: pd.DataFrame) -> pd.DataFrame:
+    """製品関与尺度(PI_Scale)の項目別特徴。meta: qid, brand_name, category [, scale]。
+    PI_Scale は 16 カテゴリ共通の 11 項目(1 関心がある / 2 使うのが楽しい / 3 生活に役立つ / 4 情報を集めたい / 5 複数ブランドを知っている /
+    6 広告に接した / 7 違いがわかる / 8 人に助言できる / 9 次に買いたい特定ブランドがある / 10 指名買いする / 11 あてはまるものはない)。
+    既存の x_scale は 11 項目の単純平均で「あてはまるものはない」も 1/11 として足してしまうので、関与ゼロの人と 1 項目だけの人が同じ値になる。
+    ここでは x_sc_inv(項目 1〜10 の平均)、x_sc_none(項目 11)、x_sc_01〜x_sc_10(項目別。項目の意味はカテゴリ共通)を返す。
+    返り値: ロング形式 (SampleID, qid, x_sc_inv, x_sc_none, x_sc_01 … x_sc_10)。対応カテゴリが無い設問は欠損。"""
+    main = load_main().set_index("SampleID")
+    has_sc = "scale" in meta.columns
+    items = {}
+    for c in range(1, 17):
+        for k in range(1, 12):
+            items[(c, k)] = pd.to_numeric(main[f"PI_Scale_{c:02d}_{k:02d}_MX"], errors="coerce")
+    names = ["x_sc_inv", "x_sc_none"] + [f"x_sc_{k:02d}" for k in range(1, 11)]
+    rows = []
+    for m in meta.itertuples():
+        sc = _parse(m.scale) if has_sc else None
+        if sc is None:
+            sc = BRAND_TO_SCALE.get(m.brand_name, CAT_TO_SCALE.get(m.category, []))
+        f = pd.DataFrame(index=main.index)
+        f["qid"] = m.qid
+        if sc:
+            per = {k: pd.concat([items[(c, k)] for c in sc], axis=1).mean(1) for k in range(1, 12)}
+            f["x_sc_inv"] = pd.concat([per[k] for k in range(1, 11)], axis=1).mean(1)
+            f["x_sc_none"] = per[11]
+            for k in range(1, 11):
+                f[f"x_sc_{k:02d}"] = per[k]
+        else:
+            for n in names:
+                f[n] = np.nan
+        rows.append(f.reset_index())
+    out = pd.concat(rows, ignore_index=True)
+    out[names] = out[names].astype("float32")
+    return out
 
 
 def _parse(v) -> list[int] | None:
@@ -97,7 +196,7 @@ def _pscat_matrix() -> pd.DataFrame:
     main = load_main().set_index("SampleID")
     cols = [f"PS_CAT_{i:02d}" for i in range(1, 57)]
     v = main[cols].apply(pd.to_numeric, errors="coerce")
-    return (5 - v) / 4
+    return pscat_values(v)
 
 
 def affinity_features(meta: pd.DataFrame, use_pscat: bool = False) -> pd.DataFrame:

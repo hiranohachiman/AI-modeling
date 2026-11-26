@@ -1,0 +1,17 @@
+category,brand_disc,consensus,rate_mean
+real_estate,1.0,1.0,0.27
+job,1.7,2.1,0.17
+delivery,2.1,2.5,0.21
+car_model,2.1,2.1,0.07
+housing_info,2.2,3.2,0.2
+car_insurance,2.3,2.5,0.17
+beauty,2.7,1.5,0.13
+life_insurance,2.7,1.5,0.21
+car_maker,3.4,3.7,0.27
+beverage,3.8,1.6,0.46
+appliance,3.8,3.8,0.23
+biz_tool,3.8,4.4,0.19
+payment,4.6,4.7,0.42
+bank,4.8,4.1,0.36
+video,4.8,4.9,0.32
+telecom,5.0,4.1,0.22

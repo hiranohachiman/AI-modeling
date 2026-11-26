@@ -28,7 +28,7 @@ from data import ART, CFG, FILES, question_meta, target_matrices
 from features import build_long
 from folds import Split
 from llm_prof import load_prof
-from model_lgb import assemble, base_rates, build_train, train_qinfo
+from model_lgb import assemble, base_rates, build_train, fix_rel_reference, train_qinfo
 from profile_items import item_matrix
 
 DEVICE = torch.device("mps" if torch.backends.mps.is_available() else "cpu")
@@ -219,6 +219,8 @@ def predict_factory(seeds: int = 1, watch: bool = False, **kw):
         va_q = train_qinfo(sp.valid_qids); _, base_va = base_rates(tr_q, va_q, True)
         va = build_long(sp.valid_qids)
         Xva = assemble(va, va_q, sp.train_qids, True, base_va, True, tr_q, extras=EXTRAS)
+        if "relfix" in EXTRAS:      # *_rel の基準を学習設問集合での回答者平均に固定(model_lgb.fix_rel_reference)
+            Xva = fix_rel_reference(Xva, Xtr, len(Xtr) // 2)
         out = va[["SampleID", "qid"]].copy(); pr = np.zeros(len(va))
         eval_fn = None
         if watch:   # エポックごとの検証スコア(診断用。モデル選択には使わない)
@@ -266,11 +268,21 @@ if __name__ == "__main__":
             columns={"train_category": "category"})
         _, base_te = base_rates(tr_q, te_q, True)
         Xte = assemble(test[["SampleID", "qid"]], te_q, all_q, True, base_te, True, tr_q, extras=EXTRAS)
+        Xte_cur = None
+        if "relfix" in EXTRAS:
+            if os.environ.get("RELFIX_SAVE_CUR"):   # 比較用: 同じ学習済みモデルで従来基準の予測も testpred_{tag}__cur に保存
+                Xte_cur = Xte
+            Xte = fix_rel_reference(Xte, Xtr, len(Xtr) // 2)
         assert list(Xtr.columns) == list(Xte.columns)
-        pr = np.zeros(len(test))
+        pr = np.zeros(len(test)); pr_cur = np.zeros(len(test))
         for s in range(a.seeds):
-            pr += Hybrid(all_q, seed=s, **kw).fit(tr_q, Xtr, tr["y"].values).predict(Xte, te_q, base_te) / a.seeds
+            m = Hybrid(all_q, seed=s, **kw).fit(tr_q, Xtr, tr["y"].values)
+            pr += m.predict(Xte, te_q, base_te) / a.seeds
+            if Xte_cur is not None:
+                pr_cur += m.predict(Xte_cur, te_q, base_te) / a.seeds
             print(f"seed {s} done", flush=True)
+        if Xte_cur is not None:
+            pd.DataFrame({"RowID": test["RowID"], "SampleID": test["SampleID"], "qid": test["qid"], "pred": pr_cur}).to_parquet(ART / f"testpred_{a.tag}__cur.parquet")
         pd.DataFrame({"RowID": test["RowID"], "SampleID": test["SampleID"], "qid": test["qid"], "pred": pr}).to_parquet(ART / f"testpred_{a.tag}.parquet")
         print("saved", ART / f"testpred_{a.tag}.parquet", pr.min().round(3), pr.mean().round(3), pr.max().round(3))
     else:

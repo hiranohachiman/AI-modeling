@@ -76,6 +76,28 @@ for _src in EXT_FEATS:
         CAL_FEATS += _cols
 
 
+# LLM によるカテゴリの「ブランド間ばらつき(こだわり度)」ラベル(config/llm_var/var_*.csv、PROMPT.md 参照)。
+# LLM_VAR=1 で複数モデルの平均を b_var_* 属性に加える。LLM_VAR_MODELS=opus55,gemini4 で使うモデルを限定。
+# LLM_VAR_DIR=llm_var_na で学習側実測アンカー無しの版(OOF のリーク確認用)に切替。
+LLM_VAR = os.environ.get("LLM_VAR") == "1"
+VAR_COLS = ["brand_disc", "consensus", "cat_need"]
+
+
+def llm_var_table() -> pd.DataFrame:
+    import glob
+    files = sorted(glob.glob(str(CFG / os.environ.get("LLM_VAR_DIR", "llm_var") / "var_*.csv")))
+    only = os.environ.get("LLM_VAR_MODELS")
+    if only:
+        files = [f for f in files if os.path.basename(f)[4:-4] in only.split(",")]
+    dfs = [pd.read_csv(f).set_index("brand")[VAR_COLS].apply(pd.to_numeric, errors="coerce").clip(1, 5) for f in files]
+    m = pd.concat(dfs).groupby(level=0).mean()
+    return m.add_prefix("var_")
+
+
+if LLM_VAR:
+    NUM += [f"var_{c}" for c in VAR_COLS]
+
+
 @lru_cache(maxsize=None)
 def brand_table() -> pd.DataFrame:
     b = pd.read_csv(CFG / "brand_attributes.csv").set_index("brand_name")
@@ -83,6 +105,11 @@ def brand_table() -> pd.DataFrame:
         b["llm_rate"] = b[LLM_RATE_COL].fillna(b["llm_rate"])
     if EXT_FEATS:
         b = b.join(external_table())
+    if LLM_VAR:
+        v = llm_var_table()
+        b = b.join(v)
+        for c in v.columns:
+            b[c] = b[c].fillna(v[c].median())
     return b
 
 
@@ -141,11 +168,12 @@ def _link_matrix() -> pd.DataFrame:
     main = load_main().set_index("SampleID")
     web = load_table("web").set_index("SampleID")
     src = main.join(web, rsuffix="_web")
+    from category_map import picat_values
     out = {}
     for c in src.columns:
         v = pd.to_numeric(src[c], errors="coerce")
         if c.startswith("PI_CAT_"):
-            out[c] = (4 - v) / 3
+            out[c] = picat_values(v.to_frame(c))[c]      # 既定は (4 − v)/3。CAT_SCALE=sem なら項目ごとの選択肢数に合わせる
         elif c.startswith("NET_Freq_"):
             out[c] = (7 - v) / 6          # 1=ほぼ毎日 … 7=利用していない
         elif c.startswith("CV_"):
@@ -188,15 +216,17 @@ def interaction_features(pairs: pd.DataFrame, qinfo: pd.DataFrame) -> pd.DataFra
 # ---------------------------------------------------------------- 類似ブランド転移
 def knn_transfer(pairs: pd.DataFrame, qinfo: pd.DataFrame, train_q: pd.DataFrame, k: int = 5,
                  cat_weight: float = 1.0, exclude_same_cat: bool = False, both_waves: bool = False,
-                 nearest: bool = False) -> pd.DataFrame:
+                 nearest: bool = False, norm_q: pd.DataFrame | None = None) -> pd.DataFrame:
     """各設問について、属性空間で最も近い学習側ブランド k 個(自ブランド除外)を選び、
     回答者のそれらへの順序スコア平均 x_knn / 二値平均 x_knn_bin を返す。学習側の qinfo に対しても同じ手順。
-    exclude_same_cat=True は同カテゴリの学習ブランドを候補から外す(「未知カテゴリ」条件のシミュレーション)。"""
+    exclude_same_cat=True は同カテゴリの学習ブランドを候補から外す(「未知カテゴリ」条件のシミュレーション)。
+    norm_q: 属性の標準化(平均・SD)に使う設問集合(brand_name 列を持つ表)。既定は train_q + qinfo。
+            sessout で設問を調査日ごとに分けて呼ぶときに、分けない場合と同じ標準化にするために渡す。"""
     _, ybin, yord = target_matrices()
     tq = attach(train_q.copy()); qi = attach(qinfo.copy())
     tq["brand_code"] = [q.split("_")[-1] for q in tq.index]
     feats = ["aware", "share", "price", "freq", "fem", "age", "kids", "health", "llm_rate"]
-    M = pd.concat([tq, qi])[["b_" + f for f in feats]].astype(float)
+    M = (pd.concat([tq, qi]) if norm_q is None else attach(norm_q.copy()))[["b_" + f for f in feats]].astype(float)
     mu, sd = M.mean(), M.std().replace(0, 1)
     Ztr = ((tq[["b_" + f for f in feats]] - mu) / sd).values
     Zq = ((qi[["b_" + f for f in feats]] - mu) / sd).values

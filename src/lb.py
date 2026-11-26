@@ -64,7 +64,7 @@ def run_experiment(name: str, predict_fn: Callable[[Split], pd.DataFrame],
         for sp in splits(lv):
             pred = predict_fn(sp)
             truth = build_long(sp.valid_qids)
-            d = truth.merge(pred[["SampleID", "qid", "pred"]], on=["SampleID", "qid"], how="left")
+            d = truth.merge(pred[["SampleID", "qid", "pred"] + (["raw"] if "raw" in pred.columns else [])], on=["SampleID", "qid"], how="left")
             if d["pred"].isna().any():
                 raise ValueError(f"{name} {lv} fold{sp.fold}: 予測が欠けているペアがあります ({d['pred'].isna().sum()}件)")
             d["fold"] = sp.fold

@@ -1,0 +1,53 @@
+brand,metric,value,unit,population,year,source,url,note
+TVer,usage_rate,35.9,pct,全国13〜79歳 n=1800,2025,総務省情報通信政策研究所「令和7年度 情報通信メディアの利用時間と情報行動に関する調査」,https://signal-base.net/media/douga-haishin-service-riyouritsu-data,前年(2024)は32.2%。SIGNAL BASEによる総務省報告書の転載
+TVer,users,44700000,persons,全国(ユニークブラウザ),2026,株式会社TVer プレスリリース,https://tver.co.jp/news/20260317,2026年1月の月間ユーザー数(MUB)。2025年12月は4460万
+TVer,usage_rate,59.7,pct,東京都15〜69歳 n=650,2025,博報堂メディア環境研究所「メディア定点調査2025」,https://www.hakuhodo.co.jp/news/newsrelease/117303/,東京都のみ。2020年19.8%から約3倍
+Netflix,usage_rate,30.8,pct,全国13〜79歳 n=1800,2025,総務省情報通信政策研究所「令和7年度 情報通信メディアの利用時間と情報行動に関する調査」,https://signal-base.net/media/douga-haishin-service-riyouritsu-data,前年(2024)は26.1%
+Netflix,users,10000000,persons,日本国内会員数,2024,日経ビジネス(Netflix日本法人 坂本和隆氏の発言),https://business.nikkei.com/atcl/gen/19/00670/112900036/,2024年上期に1000万人超
+Netflix,usage_rate,36.0,pct,有料動画配信サービス利用者(インターネットユーザー n=4333のうち有料利用者),2025,ICT総研「2025年 有料動画配信サービス利用動向に関する調査」,https://ictr.co.jp/report/20250423.html/,分母は有料動画配信利用者であり全体ではない
+Amazonプライム・ビデオ,usage_rate,40.6,pct,全国13〜79歳 n=1800,2025,総務省情報通信政策研究所「令和7年度 情報通信メディアの利用時間と情報行動に関する調査」,https://signal-base.net/media/douga-haishin-service-riyouritsu-data,前年(2024)は39.2%
+Amazonプライム・ビデオ,usage_rate,66.2,pct,有料動画配信サービス利用者(インターネットユーザー n=4333のうち有料利用者),2025,ICT総研「2025年 有料動画配信サービス利用動向に関する調査」,https://ictr.co.jp/report/20250423.html/,分母は有料動画配信利用者であり全体ではない
+ABEMA,usage_rate,15.4,pct,全国13〜79歳 n=1800,2025,総務省情報通信政策研究所「令和7年度 情報通信メディアの利用時間と情報行動に関する調査」,https://signal-base.net/media/douga-haishin-service-riyouritsu-data,前年(2024)は15.1%
+ABEMA,users,30000000,persons,週間利用者数(WAU) 最大値,2026,サイバーエージェント公式オウンドメディア(ABEMA開局10年),https://www.cyberagent.co.jp/way/list/detail/id=33142,平常時でも最大3000万WAU規模
+Hulu,usage_rate,7.4,pct,全国13〜79歳 n=1800,2025,総務省情報通信政策研究所「令和7年度 情報通信メディアの利用時間と情報行動に関する調査」,https://signal-base.net/media/douga-haishin-service-riyouritsu-data,前年(2024)は7.2%
+Hulu,users,3000000,persons,日本国内有料会員数,2026,Media Play News(HBO Max配信拡大報道),https://www.mediaplaynews.com/hbo-max-expands-japanese-distribution-through-prime-video-channels-hulu-japan/,報道ベース(約300万)。日テレHDは会員数を公式開示していない
+NHK ONE,usage_rate,9.2,pct,全国13〜79歳 n=1800,2025,総務省情報通信政策研究所「令和7年度 情報通信メディアの利用時間と情報行動に関する調査」,https://signal-base.net/media/douga-haishin-service-riyouritsu-data,前身「NHKプラス」としての利用率。前年(2024)は8.3%
+NHK ONE,usage_rate,11,pct,全世代,2025,NHK経営委員会資料「インターネット業務の評価」,https://www.nhk.or.jp/keiei-iinkai/giji/2026/1499/pdf/1499-03-01s06.pdf,NHKプラス全世代利用率(2022年5%→2024年9%→2025年11%)。ID登録数は669万件(2025年9月末)
+NHK ONE,users,4560000,persons,契約確認済みアカウント数,2026,NHK会長会見(日本経済新聞報道),https://www.nikkei.com/article/DGXZQOUC217OQ0R21C26A0000000/,2026年9月末時点。2026年3月末は362万件
+Lemino,usage_rate,2.1,pct,全国13〜79歳 n=1800,2025,総務省情報通信政策研究所「令和7年度 情報通信メディアの利用時間と情報行動に関する調査」,https://signal-base.net/media/douga-haishin-service-riyouritsu-data,前年(2024)も2.1%
+スカパー！,users,2454348,persons,加入件数(IC数・スカパー！3サービス合計),2026,スカパーJSAT IR「2026年3月末現在 加入件数について」,https://www.skyperfectjsat.space/jp/news/20260402,2026年3月末時点。契約者数ベースは1880334件
+スカパー！,users,2602000,persons,加入件数(IC数・スカパー！3サービス合計),2025,スカパーJSAT「2026年3月期 決算短信 補足資料」,https://www2.jpx.co.jp/disc/94120/140120260427512456.pdf,2025年3月末時点(2025年3月期末)
+PayPay,usage_rate,65.2,pct,全国18〜69歳のQR・バーコード決済利用者 n=16396,2025,MMD研究所「2025年7月決済・金融サービスの利用動向調査」,https://prtimes.jp/main/html/rd/p/000000047.000004240.html,分母はQR決済利用者(スマホ所有者の73.6%)。全体換算すると約48%
+PayPay,usage_rate,56,pct,全国の消費者(決済動向調査),2025,インフキュリオン「決済動向2025年調査」(Square記事経由),https://squareup.com/jp/ja/townsquare/market-share-of-qr-code-payment,各種決済サービスの利用率。二次情報
+PayPay,users,73360000,persons,登録ユーザー数,2026,PayPay株式会社 有価証券報告書(第8期),https://ir.paypay.ne.jp/jp/assets/PayPay%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%20%E6%9C%89%E4%BE%A1%E8%A8%BC%E5%88%B8%E5%A0%B1%E5%91%8A%E6%9B%B8%EF%BC%8D%E7%AC%AC8%E6%9C%9F.pdf,2026年3月末時点。日本のスマホユーザーの78%相当と記載。2026年8月に7500万突破
+d払い,usage_rate,28.2,pct,全国18〜69歳のQR・バーコード決済利用者 n=16396,2025,MMD研究所「2025年7月決済・金融サービスの利用動向調査」,https://prtimes.jp/main/html/rd/p/000000047.000004240.html,分母はQR決済利用者
+d払い,usage_rate,21,pct,全国の消費者(決済動向調査),2025,インフキュリオン「決済動向2025年調査」(Square記事経由),https://squareup.com/jp/ja/townsquare/market-share-of-qr-code-payment,二次情報
+d払い,users,70040000,persons,d払いユーザー数(アプリDL数+d払い(iD)会員数),2025,NTTドコモ プレスリリース 事業データ,https://prtimes.jp/a/?c=141840&f=d141840-152-bc7e52dca3adeaa16b51e5e35157be62.pdf&r=152,2025年9月末時点。2026年3月末は7488万
+au PAY,usage_rate,20.1,pct,全国18〜69歳のQR・バーコード決済利用者 n=16396,2025,MMD研究所「2025年7月決済・金融サービスの利用動向調査」(スマホライフPLUS転載),https://sumaholife-plus.jp/money/37189/,分母はQR決済利用者
+au PAY,usage_rate,14,pct,全国の消費者(決済動向調査),2025,インフキュリオン「決済動向2025年調査」(Square記事経由),https://squareup.com/jp/ja/townsquare/market-share-of-qr-code-payment,二次情報
+au PAY,users,40430000,persons,au PAY会員数,2026,auフィナンシャルサービス 記者発表(テレ東プラス記事),https://www.tv-tokyo.co.jp/plus/external-pr/entry/246008.html,2026年3月末時点
+NTTドコモ,share,33.1,pct,携帯電話契約数(全国・MVNO含む分母),2025,総務省「電気通信サービスの契約数及びシェアに関する四半期データ(令和7年度第3四半期)」,https://orefolder.jp/2026/05/soumu-share-202512/,2025年12月末。グループ(ahamo等)含む。MVNO除く分母では39.6%
+NTTドコモ,usage_rate,27.7,pct,全国18〜69歳のスマホ通信契約者 n=36421,2025,MMD研究所「2025年9月MNOのシェア・満足度調査」,https://mmdlabo.jp/investigation/detail_2491.html,メイン利用スマホの通信サービス(docomoブランド単体。ahamoは別集計)
+au,share,26.3,pct,携帯電話契約数(全国・MVNO含む分母),2025,総務省「電気通信サービスの契約数及びシェアに関する四半期データ(令和7年度第3四半期)」,https://orefolder.jp/2026/05/soumu-share-202512/,2025年12月末。KDDIグループ(UQ mobile・povo含む)
+au,usage_rate,14.6,pct,全国18〜69歳のスマホ通信契約者 n=36421,2025,MMD研究所「2025年9月MNOのシェア・満足度調査」,https://mmdlabo.jp/investigation/detail_2491.html,auブランド単体のメイン利用率
+SoftBank,share,19.1,pct,携帯電話契約数(全国・MVNO含む分母),2025,総務省「電気通信サービスの契約数及びシェアに関する四半期データ(令和7年度第3四半期)」,https://orefolder.jp/2026/05/soumu-share-202512/,2025年12月末。ソフトバンクグループ(Y!mobile・LINEMO含む)
+SoftBank,usage_rate,9.7,pct,全国18〜69歳のスマホ通信契約者 n=36421,2025,MMD研究所「2025年9月MNOのシェア・満足度調査」,https://mmdlabo.jp/investigation/detail_2491.html,SoftBankブランド単体のメイン利用率
+楽天モバイル,share,3.5,pct,携帯電話契約数(全国・MVNO含む分母),2025,総務省「電気通信サービスの契約数及びシェアに関する四半期データ(令和7年度第3四半期)」,https://orefolder.jp/2026/05/soumu-share-202512/,2025年12月末
+楽天モバイル,usage_rate,10.0,pct,全国18〜69歳のスマホ通信契約者 n=36421,2025,MMD研究所「2025年9月MNOのシェア・満足度調査」,https://mmdlabo.jp/investigation/detail_2491.html,メイン利用率。2025年2月比+0.6pt
+楽天モバイル,users,11000000,persons,契約回線数(MNO+MVNO+MVNE),2026,楽天モバイル発表(BizPLUS記事経由),https://bizplus.jp/mobile/ahamo-povo-linemo-rakuten-business-scale/,2026年9月24日時点で1100万回線突破。2025年12月に1000万
+UQ mobile,usage_rate,8.8,pct,全国18〜69歳のスマホ通信契約者 n=36421,2025,MMD研究所「2025年9月MNOのシェア・満足度調査」,https://mmdlabo.jp/investigation/detail_2491.html,メイン利用率
+UQ mobile,users,10000000,persons,累計契約者数,2024,KDDIリリース(モバイルびより集計),https://mvno.xsrv.jp/mvno/user-data/,2024年7月15日に累計1000万突破。累計値のため現在契約数ではない
+ワイモバイル,usage_rate,9.9,pct,全国18〜69歳のスマホ通信契約者 n=36421,2025,MMD研究所「2025年9月MNOのシェア・満足度調査」,https://mmdlabo.jp/investigation/detail_2491.html,Y!mobileのメイン利用率。契約数は非公表
+ahamo,usage_rate,6.6,pct,全国18〜69歳のスマホ通信契約者 n=36421,2025,MMD研究所「2025年9月MNOのシェア・満足度調査」,https://mmdlabo.jp/investigation/detail_2491.html,メイン利用率
+ahamo,users,8000000,persons,契約回線数,2026,NTTドコモ 2025年度決算発表(BizPLUS記事経由),https://bizplus.jp/mobile/ahamo-povo-linemo-rakuten-business-scale/,2026年5月時点で800万回線超。2024年9月に600万
+povo,usage_rate,2.3,pct,全国18〜69歳のスマホ通信契約者 n=36421,2025,MMD研究所「2025年9月MNOのシェア・満足度調査」,https://mmdlabo.jp/investigation/detail_2491.html,メイン利用率。サブ回線では7.5%
+LINEMO,usage_rate,1.2,pct,全国18〜69歳のスマホ通信契約者 n=36421,2025,MMD研究所「2025年9月MNOのシェア・満足度調査」,https://mmdlabo.jp/investigation/detail_2491.html,メイン利用率。契約数は非公表
+三菱UFJ銀行,usage_rate,26.1,pct,全国18〜69歳の銀行口座利用者 n=21701,2025,MMD研究所「2025年7月決済・金融サービスの利用動向調査」,https://prtimes.jp/main/html/rd/p/000000047.000004240.html,口座保有者ベース(口座利用率86.8%)。2026年7月調査では26.3%
+三菱UFJ銀行,usage_rate,33.5,pct,MyVoiceモニター全国 n=9058(40代以上中心),2025,マイボイスコム「銀行の使い分けに関する調査(第5回)」,https://myel.myvoice.jp/products/detail/32109,全回答者ベースの口座保有率。モニターは高年齢層に偏り
+三菱UFJ銀行,usage_rate,21.4,pct,全国18〜69歳 n=14988,2026,MMD研究所「銀行口座と通信キャリア利用に関する調査」,https://mmdlabo.jp/investigation/detail_2545.html,全回答者ベース(口座非保有者含む)。メイン利用率52.8%
+三井住友銀行,usage_rate,9.8,pct,MyVoiceモニター全国のうち銀行口座を使い分けている人,2025,マイボイスコム「銀行の使い分けに関する調査(第5回)」,https://www.myvoice.co.jp/biz/surveys/32109/index.html,メインバンクとして利用している割合。口座保有率は「20%台」としか公表されていない
+三井住友銀行,usage_rate,9.4,pct,全国18〜69歳の銀行口座保有者 n=12670,2026,MMD研究所「銀行口座と通信キャリア利用に関する調査」,https://mmdlabo.jp/investigation/detail_2545.html,公表されたユーザーn=1193を口座保有者12670で除して算出(非ウエイトバック)。メイン利用率48.0%
+りそな銀行,usage_rate,4.4,pct,全国18〜69歳の銀行口座保有者 n=12670,2026,MMD研究所「銀行口座と通信キャリア利用に関する調査」,https://mmdlabo.jp/investigation/detail_2545.html,りそな・埼玉りそな合算のユーザーn=561を口座保有者12670で除して算出(非ウエイトバック)。メイン利用率50.9%
+楽天銀行,usage_rate,28.4,pct,全国18〜69歳の銀行口座利用者 n=21701,2025,MMD研究所「2025年7月決済・金融サービスの利用動向調査」,https://prtimes.jp/main/html/rd/p/000000047.000004240.html,口座保有者ベース。2026年7月調査では29.3%
+楽天銀行,usage_rate,40.8,pct,MyVoiceモニター全国 n=9058(40代以上中心),2025,マイボイスコム「銀行の使い分けに関する調査(第5回)」,https://myel.myvoice.jp/products/detail/32109,全回答者ベースの口座保有率。モニターは高年齢層に偏り
+楽天銀行,users,18070000,persons,預金口座数(単体・解約済み除く),2026,楽天銀行 2026年3月期 決算説明会資料,https://www.rakuten-bank.co.jp/press/2026/260313.html,2026年3月末時点1807万口座。2025年5月に1700万突破

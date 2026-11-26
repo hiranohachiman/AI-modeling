@@ -41,7 +41,15 @@ if __name__ == "__main__":
     ap.add_argument("--recenter", type=float, default=0.0, help="設問水準をベース率へ寄せる強さ alpha(0〜1)")
     ap.add_argument("--rank_tags", nargs="*", default=[], help="ランク目的関数の構成(水準を持たない)")
     ap.add_argument("--lvl_tags", nargs="*", default=None, help="設問水準の参照に使う構成(省略時はランク以外の全て)")
+    ap.add_argument("--lvl_equal", action="store_true", help="設問水準の参照(lvl_tags)を等重みで平均する(並びの重みを変えても水準を変えない)")
     ap.add_argument("--params_file", default=None, help="fit_blend.py の出力(artifacts/ 内)。重み・alpha・ランク構成の位置をここから取る")
+    ap.add_argument("--stage2", default=None, help="picat_stage2.py fit の出力(artifacts/ 内)。未知カテゴリ設問の PI_CAT 後段補正(係数は学習データの OOF から算出)")
+    ap.add_argument("--sess", default=None, help="session_fix.py fit の出力(artifacts/ 内)。同じ調査日に聴取された学習ブランドへの回答による後段補正(係数は学習データの OOF から算出)")
+    ap.add_argument("--resp", default=None, help="resp_level.py fit の出力(artifacts/ 内)。回答者ごとの全体的な高さをプロファイル側へ寄せる後段補正(γ は学習データの交差検証予測から算出)")
+    ap.add_argument("--ps", default=None, help="same_brand_ps.py fit の出力(artifacts/ 内)。同社学習ブランドの PS による後段補正(係数は学習データの OOF から算出)")
+    ap.add_argument("--alpha_file", default=None, help="fit_level.py の出力(artifacts/ 内)。設問水準の alpha をここの値(再センタリング前の OOF から算出)で上書きする")
+    ap.add_argument("--ref_tags", nargs="*", default=None,
+                    help="設問水準の参照(非ランク構成の確率平均)だけを別の構成群から取る。tags と同じ並び・同じ数で渡す(設問内の並びは tags、水準は ref_tags)")
     a = ap.parse_args()
     if a.params_file:
         prm = json.loads((ART / a.params_file).read_text())
@@ -49,6 +57,9 @@ if __name__ == "__main__":
         a.weights = prm["weights"]; a.recenter = prm["alpha"]
         a.rank_tags = [a.tags[prm["configs"].index(c)] for c in prm["rank_configs"]]   # OOF 名 → 同じ位置のテスト tag
         print("ブレンドパラメータ(学習データから算出):", prm)
+    if a.alpha_file:
+        a.recenter = float(json.loads((ART / a.alpha_file).read_text())["alpha"])
+        print(f"設問水準の alpha = {a.recenter}({a.alpha_file}: 再センタリング前の OOF から算出)")
     w = np.array(a.weights or [1.0] * len(a.tags), float)
     assert len(w) == len(a.tags)
     sample = pd.read_csv(FILES["sample"])
@@ -64,8 +75,19 @@ if __name__ == "__main__":
     Zc = Z - Z.groupby(qids.values).transform("mean")               # 設問内相対 logit
     z = (Zc.values * w[None, :]).sum(1) / w.sum()
     if bin_tags:
-        wb = np.array([w[a.tags.index(t)] for t in bin_tags])
-        ref = (P[bin_tags].values * wb[None, :]).sum(1) / wb.sum()  # 二値構成の確率平均(設問水準の参照)
+        wb = np.ones(len(bin_tags)) if a.lvl_equal else np.array([w[a.tags.index(t)] for t in bin_tags])
+        Pl = P
+        if a.ref_tags:                                              # 水準の参照だけ別の構成群(同じ並び)から取る
+            assert len(a.ref_tags) == len(a.tags), "ref_tags は tags と同じ数で渡す"
+            Pl = {}
+            for t, rt in zip(a.tags, a.ref_tags):
+                if t in bin_tags:
+                    pr = pd.read_parquet(ART / f"testpred_{rt}.parquet")
+                    assert (pr["RowID"].values == sample["RowID"].values).all(), f"{rt}: RowID 順が違う"
+                    Pl[t] = np.clip(pr["pred"].values.astype(float), 1e-4, 1 - 1e-4)
+            Pl = pd.DataFrame(Pl)
+            print("設問水準の参照:", [rt for t, rt in zip(a.tags, a.ref_tags) if t in bin_tags])
+        ref = (Pl[bin_tags].values * wb[None, :]).sum(1) / wb.sum()  # 二値構成の確率平均(設問水準の参照)
         lvl = logit(np.clip(pd.Series(ref).groupby(qids.values).transform("mean").values, 1e-4, 1 - 1e-4))
     else:
         assert a.recenter >= 1.0, "ランク構成のみの場合は --recenter 1.0 が必要"
@@ -73,6 +95,18 @@ if __name__ == "__main__":
     pred = expit(z + lvl)                                            # 水準=二値構成の平均水準
     if a.recenter > 0:
         pred = recenter(pred, qids, test_base(), a.recenter, ref=ref)
+    if a.stage2:
+        from picat_stage2 import apply_test
+        pred = apply_test(pred, p["SampleID"], qids, a.stage2)
+    if a.sess:
+        from session_fix import apply_test as apply_sess
+        pred = apply_sess(pred, p["SampleID"], qids, a.sess)
+    if a.ps:
+        from same_brand_ps import apply_to_pred as apply_ps
+        pred = apply_ps(pred, p["SampleID"], qids, a.ps)
+    if a.resp:
+        from resp_level import apply_test as apply_resp
+        pred = apply_resp(pred, p["SampleID"], qids, a.resp)
     sub = pd.DataFrame({"RowID": sample["RowID"], "target": to_unit(pred)})
     out = ART / f"submission_{a.out_tag}.csv"
     sub.to_csv(out, index=False)

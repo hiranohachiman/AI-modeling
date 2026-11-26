@@ -1,0 +1,233 @@
+brand,category,question,set
+十六茶,beverage,買いたいか,train
+アフラック,life_insurance,好感がもてるか,train
+住友生命,life_insurance,好感がもてるか,train
+第一生命,life_insurance,好感がもてるか,train
+日本生命,life_insurance,好感がもてるか,train
+明治安田生命,life_insurance,好感がもてるか,train
+PayPay,payment,利用したいか,train
+ドクターシーラボ アクアコラーゲンゲル エンリッチリフトEX,beauty,買いたいか,train
+d払い,payment,利用したいか,train
+資生堂 ザ・コラーゲン,beauty,買いたいか,train
+りそな銀行,bank,口座を開設したいか,train
+三井住友銀行,bank,口座を開設したいか,train
+三菱UFJ銀行,bank,口座を開設したいか,train
+楽天銀行,bank,口座を開設したいか,train
+SUUMO,housing_info,利用したいか,train
+LIFULL HOME'S,housing_info,利用したいか,train
+いい部屋ネット,housing_info,利用したいか,train
+アクサのダイレクト自動車保険,car_insurance,好感がもてるか,train
+ソニー損保の自動車保険,car_insurance,好感がもてるか,train
+スカパー！,video,加入・継続したいか,train
+N BOX,car_model,次の車の候補か,train
+インディード,job,利用したいか,train
+タウンワーク,job,利用したいか,train
+マイナビバイト,job,利用したいか,train
+ハスラー,car_model,次の車の候補か,train
+au PAY,payment,利用したいか,train
+午後の紅茶 ミルクティー,beverage,買いたいか,train
+タント,car_model,次の車の候補か,train
+NTTドコモ,telecom,契約したいか,train
+SoftBank,telecom,契約したいか,train
+au,telecom,契約したいか,train
+Zoom,biz_tool,利用したいか,train
+Google Meet,biz_tool,利用したいか,train
+Microsoft Teams,biz_tool,利用したいか,train
+Slack,biz_tool,利用したいか,train
+Chatwork,biz_tool,利用したいか,train
+LINE WORKS,biz_tool,利用したいか,train
+Mattermost,biz_tool,利用したいか,train
+Webex,biz_tool,利用したいか,train
+Panasonic 冷蔵庫,appliance,買いたいか,train
+三菱電機 冷蔵庫,appliance,買いたいか,train
+東芝 冷蔵庫,appliance,買いたいか,train
+日立 冷蔵庫,appliance,買いたいか,train
+Panasonic タテ型洗濯機,appliance,買いたいか,train
+東芝 タテ型洗濯機,appliance,買いたいか,train
+アイリスオーヤマ タテ型洗濯機,appliance,買いたいか,train
+Panasonic ドラム式洗濯機,appliance,買いたいか,train
+東芝 ドラム式洗濯機,appliance,買いたいか,train
+アイリスオーヤマ ドラム式洗濯機,appliance,買いたいか,train
+Uber Eats,delivery,利用したいか,train
+出前館,delivery,利用したいか,train
+menu,delivery,利用したいか,train
+楽天モバイル,telecom,契約したいか,train
+UQ mobile,telecom,契約したいか,train
+ワイモバイル,telecom,契約したいか,train
+ahamo,telecom,利用したいか,train
+povo,telecom,利用したいか,train
+LINEMO,telecom,利用したいか,train
+ＳＯＭＰＯダイレクト損害保険の自動車保険,car_insurance,好感がもてるか,train
+Hulu,video,加入・継続したいか,train
+タフト,car_model,次の車の候補か,train
+スペーシア,car_model,次の車の候補か,train
+パーフェクトワン 薬用リンクルストレッチジェル,beauty,買いたいか,train
+デコルテ リポソーム アドバンスト リペアセラム,beauty,買いたいか,train
+トランシーノ ホワイトCプレミアム,beauty,買いたいか,train
+トランシーノ 薬用メラノシグナルエッセンス,beauty,買いたいか,train
+Lemino,video,加入・継続したいか,train
+大正製薬 アルフェ,beauty,買いたいか,train
+ハイチオール ホワイティア プレミアム,beauty,買いたいか,train
+アサヒ おいしい水,beverage,買いたいか,train
+TVer,video,利用したいか,train
+ABEMA,video,利用したいか,train
+Netflix,video,利用したいか,train
+Amazonプライム・ビデオ,video,利用したいか,train
+プリオール 薬用うるおい美リフトゲル,beauty,買いたいか,train
+ランコム ジェニフィック アルティメ セラム,beauty,買いたいか,train
+HAKU メラノフォーカスIV,beauty,買いたいか,train
+明治　アミノコラーゲン,beauty,買いたいか,train
+SHISEIDO アルティミューン パワライジング セラム,beauty,買いたいか,train
+三菱自動車,car_maker,次の車の候補メーカーか,train
+トヨタ,car_maker,次の車の候補メーカーか,train
+日産,car_maker,次の車の候補メーカーか,train
+ホンダ,car_maker,次の車の候補メーカーか,train
+マツダ,car_maker,次の車の候補メーカーか,train
+スバル,car_maker,次の車の候補メーカーか,train
+ONE BY KOSE メラノショット W / メラノショット P,beauty,買いたいか,train
+ホワイトロジスト ネオジェネシス ブライトニング コンセントレイト/クロノジェネシス ブライトニング コンセントレイト,beauty,買いたいか,train
+NHK ONE,video,利用したいか,train
+三井不動産,real_estate,事業内容を知っているか,train
+三菱地所,real_estate,事業内容を知っているか,train
+住友不動産,real_estate,事業内容を知っているか,train
+森ビル,real_estate,事業内容を知っているか,train
+野村不動産,real_estate,事業内容を知っているか,train
+東急不動産,real_estate,事業内容を知っているか,train
+サロンパス,topical_analgesic,買いたいか,test
+トクホン,topical_analgesic,買いたいか,test
+ロイヒつぼ膏,topical_analgesic,買いたいか,test
+のびのびサロンシップ,topical_analgesic,買いたいか,test
+パテックス,topical_analgesic,買いたいか,test
+ハリックス,topical_analgesic,買いたいか,test
+第3類パップ剤（プライベートブランド）,topical_analgesic,買いたいか,test
+フェイタス5.0,topical_analgesic,買いたいか,test
+フェイタスZαジクサス,topical_analgesic,買いたいか,test
+バンテリンコーワパットEX,topical_analgesic,買いたいか,test
+ボルタレンEX/ACαテープ,topical_analgesic,買いたいか,test
+ロキソニンSテープ,topical_analgesic,買いたいか,test
+ロキソニンEXテープ,topical_analgesic,買いたいか,test
+ロキソプロフェン系のテープ剤（プライベートブランド）,topical_analgesic,買いたいか,test
+エアーサロンパス,topical_analgesic,買いたいか,test
+バンテリンコーワエアロゲルEX,topical_analgesic,買いたいか,test
+トクホンダッシュエアロ,topical_analgesic,買いたいか,test
+サロメチール・ゾル,topical_analgesic,買いたいか,test
+ボルタレンEXスプレー,topical_analgesic,買いたいか,test
+ブテナロックＶα,antifungal,買いたいか,test
+ダマリンL,antifungal,買いたいか,test
+エクシブ,antifungal,買いたいか,test
+ピロエースW,antifungal,買いたいか,test
+アリエール,laundry,買いたいか,test
+アタック,laundry,買いたいか,test
+トップ,laundry,買いたいか,test
+献血,blood_donation,行いたいか,test
+プリオール薬用リンクル美コルセットゲルn,beauty,買いたいか,test
+颯,green_tea,買いたいか,test
+お～いお茶,green_tea,買いたいか,test
+伊右衛門,green_tea,買いたいか,test
+綾鷹,green_tea,買いたいか,test
+生茶,green_tea,買いたいか,test
+ワンダ（クリアブラック/ロイヤルラテ）,coffee,買いたいか,test
+ジョージアジャパンクラフトマン,coffee,買いたいか,test
+クラフトボス,coffee,買いたいか,test
+FIREONEDAY,coffee,買いたいか,test
+COSTA,coffee,買いたいか,test
+午後の紅茶シリーズ,black_tea,買いたいか,test
+三ツ矢シリーズ,carbonated,買いたいか,test
+い・ろ・は・す天然水,water,買いたいか,test
+サントリー天然水,water,買いたいか,test
+サントリー天然水きりっと果実,juice,買いたいか,test
+クリスタルガイザー,water,買いたいか,test
+ヤクルト1000、Y1000,lactic,買いたいか,test
+PLUSカルピスシリーズ,lactic,買いたいか,test
+明治プロビオヨーグルトR-1,lactic,買いたいか,test
+キリンプラズマ乳酸菌シリーズ,lactic,買いたいか,test
+キリンおいしい免疫ケア,lactic,買いたいか,test
+ピルクルミラクルケア,lactic,買いたいか,test
+PLUSカルピス睡眠・腸活ケア,lactic,買いたいか,test
+PLUSカルピス免疫サポート,lactic,買いたいか,test
+カルピスシリーズ,calpis,買いたいか,test
+クラフトボスシリーズ,coffee,買いたいか,test
+爽健美茶,barley_tea,買いたいか,test
+やかんの麦茶,barley_tea,買いたいか,test
+グリーンダカラやさしい麦茶,barley_tea,買いたいか,test
+ウィルキンソンタンサン,sparkling_water,買いたいか,test
+伊賀の天然水強炭酸水,sparkling_water,買いたいか,test
+サントリー天然水SPARKLING／レモン,sparkling_water,買いたいか,test
+セブンプレミアム強炭酸水,sparkling_water,買いたいか,test
+CRYSTALSPARK,sparkling_water,買いたいか,test
+三ツ矢サイダー,carbonated,買いたいか,test
+コカ・コーラ,carbonated,買いたいか,test
+C.C.レモン,carbonated,買いたいか,test
+ファンタ,carbonated,買いたいか,test
+CALPIS濃いめ,calpis,買いたいか,test
+ジョージアカフェラテ,coffee,買いたいか,test
+綾鷹濃い抹茶ラテ,green_tea,買いたいか,test
+カルピスウォーター,calpis,買いたいか,test
+アリナミンEXプラス,otc_vitamin,買いたいか,test
+チョコラBB,otc_vitamin,買いたいか,test
+サカイ引越センター,moving,利用したいか,test
+アート引越センター,moving,利用したいか,test
+アリさんマークの引越社,moving,利用したいか,test
+日本通運（日通）の引越サービス,moving,利用したいか,test
+スーパードライ,beer,買いたいか,test
+本麒麟,beer,買いたいか,test
+金麦,beer,買いたいか,test
+一番搾り,beer,買いたいか,test
+フィット,car_model,次の車の候補か,test
+リーフ,car_model,次の車の候補か,test
+セレナ,car_model,次の車の候補か,test
+トラベルコ,travel,利用したいか,test
+エクスペディア,travel,利用したいか,test
+ホテルズドットコム,travel,利用したいか,test
+トリバゴ,travel,利用したいか,test
+プロミス,loan,利用したいか,test
+アコム,loan,利用したいか,test
+アイフル,loan,利用したいか,test
+＋ｔｍｒ（プラストゥモロー）のインバスシリーズ,haircare,買いたいか,test
+プリュスオーのインバスシリーズ,haircare,買いたいか,test
+THEANSWERのインバスシリーズ,haircare,買いたいか,test
+ファブリーズ,deodorizer,買いたいか,test
+リセッシュ,deodorizer,買いたいか,test
+消臭力,deodorizer,買いたいか,test
+消臭元,deodorizer,買いたいか,test
+ポリデント,oral_care,買いたいか,test
+シュミテクト,oral_care,買いたいか,test
+マクドナルド,fast_food,利用したいか,test
+ケンタッキーフライドチキン,fast_food,利用したいか,test
+ドミノ・ピザ,fast_food,利用したいか,test
+プラウド,housing,興味があるか,test
+ヘーベルハウス,housing,興味があるか,test
+UR賃貸住宅,housing,興味があるか,test
+三井のリハウス,housing,興味があるか,test
+ユニクロ,apparel,店舗に行きたいか,test
+洋服の青山,apparel,店舗に行きたいか,test
+AOKI,apparel,店舗に行きたいか,test
+みずほ銀行,bank,口座を開設したいか,test
+丸亀製麺,restaurant,利用したいか,test
+ガスト,restaurant,利用したいか,test
+サイゼリヤ,restaurant,利用したいか,test
+レノア,fabric_softener,買いたいか,test
+フレアフレグランス,fabric_softener,買いたいか,test
+ソフラン,fabric_softener,買いたいか,test
+進研ゼミ,education,利用したいか,test
+家庭教師のトライ,education,利用したいか,test
+こどもちゃれんじ,education,利用したいか,test
+三井不動産,real_estate,好感がもてるか,test
+ユーキャン,education,好感がもてるか,test
+トヨタ自動車,car_maker,好感がもてるか,test
+東海旅客鉄道,railway,好感がもてるか,test
+京浜急行電鉄,railway,好感がもてるか,test
+東日本旅客鉄道,railway,好感がもてるか,test
+TheCHOYA,liquor,買いたいか,test
+サントリージャパニーズジン翠（SUI）,liquor,買いたいか,test
+スタディサプリENGLISH,education,利用したいか,test
+DMM英会話,education,利用したいか,test
+トランシーノEX,beauty_supplement,買いたいか,test
+ハイチオールCプラス2,beauty_supplement,買いたいか,test
+シナールLホワイトエクシアプレミアム2000,beauty_supplement,買いたいか,test
+アサヒパーフェクトアスタコラーゲン,beauty_supplement,買いたいか,test
+エーザイチョコラBBリッチセラミド,beauty_supplement,買いたいか,test
+トランシーノ薬用ブライトニングフェイシャルマスク,beauty,買いたいか,test
+ONEBYKOSEメラノショットWマスク,beauty,買いたいか,test
+エリクシールホワイトクリアエフェクトマスク,beauty,買いたいか,test
+クリアターンごめんね素肌マスク,beauty,買いたいか,test

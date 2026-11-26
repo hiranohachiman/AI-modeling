@@ -1,0 +1,59 @@
+brand,metric,value,unit,population,year,source,url,note
+Zoom,usage_rate,35.7,pct,勤務先でWeb会議ツールを利用するビジネスパーソン（キーマンズネット会員、n=300、全国）,2024,キーマンズネット（ITmedia）「Web会議ツールの利用状況に関する調査2024」,https://kn.itmedia.co.jp/kn/articles/2404/25/news100.html,「Zoomミーティング／有償版」の勤務先利用率（複数回答）。無償版は別枠で34.0%
+Zoom,usage_rate,34.0,pct,勤務先でWeb会議ツールを利用するビジネスパーソン（キーマンズネット会員、n=300、全国）,2024,キーマンズネット（ITmedia）「Web会議ツールの利用状況に関する調査2024」,https://kn.itmedia.co.jp/kn/articles/2404/25/news100.html,「Zoomミーティング／無償版」の勤務先利用率（複数回答）
+Microsoft Teams,usage_rate,70.6,pct,勤務先でWeb会議ツールを利用するビジネスパーソン（キーマンズネット会員、n=300、全国）,2024,キーマンズネット（ITmedia）「Web会議ツールの利用状況に関する調査2024」,https://kn.itmedia.co.jp/kn/articles/2404/25/news100.html,勤務先で利用しているWeb会議ツール（複数回答）
+Microsoft Teams,usage_rate,67.8,pct,勤務先でビジネスチャットを導入済みの回答者（日経BPコンサルティング モニター3300人中の導入済み層）,2024,日経BPコンサルティング「企業のビジネスチャット利用実態調査2024」（Biz Clip掲載）,https://business.ntt-west.co.jp/bizclip/articles/bcl00014-049.html,メインで使用するビジネスチャット（単一回答）。導入率自体は51.1%
+Microsoft Teams,usage_rate,50.0,pct,職場でビジネス用チャットを利用する全国の会社員（20〜59歳、n=633のうち利用者）,2024,Utilly（株式会社GO TO MARKET）ビジネスコミュニケーションツール利用調査,https://prtimes.jp/main/html/rd/p/000000039.000079977.html,現在の職場で最も利用しているビジネス用チャット（単一回答）
+Slack,usage_rate,7.5,pct,勤務先でビジネスチャットを導入済みの回答者（日経BPコンサルティング モニター3300人中の導入済み層）,2024,日経BPコンサルティング「企業のビジネスチャット利用実態調査2024」（Biz Clip掲載）,https://business.ntt-west.co.jp/bizclip/articles/bcl00014-049.html,メインで使用するビジネスチャット（単一回答）
+Slack,usage_rate,7.0,pct,ビジネスチャットの導入に携わった全国20〜60代（n=1629）,2025,BOXIL（スマートキャンプ）ビジネスチャット導入ツール調査,https://boxil.jp/mag/a3438/,導入したビジネスチャットツールの構成比
+Slack,users,1000000,persons,日本国内アクティブユーザー,2020,Slack Japan 発表（INTERNET Watch 報道）,https://internet.watch.impress.co.jp/docs/column/slack_info/1263908.html,日本のアクティブユーザー100万人（世界2位の市場）。2023〜2026年の日本限定公式値は見当たらず
+Google Meet,usage_rate,11.5,pct,勤務先でWeb会議ツールを利用するビジネスパーソン（キーマンズネット会員、n=300、全国）,2024,キーマンズネット（ITmedia）「Web会議ツールの利用状況に関する調査2024」,https://kn.itmedia.co.jp/kn/articles/2404/25/news100.html,勤務先で利用しているWeb会議ツール（複数回答）
+LINE WORKS,usage_rate,16.2,pct,職場でビジネス用チャットを利用する全国の会社員（20〜59歳、n=633のうち利用者）,2024,Utilly（株式会社GO TO MARKET）ビジネスコミュニケーションツール利用調査,https://prtimes.jp/main/html/rd/p/000000039.000079977.html,現在の職場で最も利用しているビジネス用チャット（単一回答）
+LINE WORKS,usage_rate,4.9,pct,勤務先でビジネスチャットを導入済みの回答者（日経BPコンサルティング モニター3300人中の導入済み層）,2024,日経BPコンサルティング「企業のビジネスチャット利用実態調査2024」（Biz Clip掲載）,https://business.ntt-west.co.jp/bizclip/articles/bcl00014-049.html,メインで使用するビジネスチャット（単一回答）
+LINE WORKS,usage_rate,9.21,pct,ビジネスチャットの導入に携わった全国20〜60代（n=1629）,2025,BOXIL（スマートキャンプ）ビジネスチャット導入ツール調査,https://boxil.jp/mag/a3438/,導入したビジネスチャットツールの構成比
+Chatwork,usage_rate,13.8,pct,職場でビジネス用チャットを利用する全国の会社員（20〜59歳、n=633のうち利用者）,2024,Utilly（株式会社GO TO MARKET）ビジネスコミュニケーションツール利用調査,https://prtimes.jp/main/html/rd/p/000000039.000079977.html,現在の職場で最も利用しているビジネス用チャット（単一回答）
+Chatwork,usage_rate,2.3,pct,勤務先でビジネスチャットを導入済みの回答者（日経BPコンサルティング モニター3300人中の導入済み層）,2024,日経BPコンサルティング「企業のビジネスチャット利用実態調査2024」（Biz Clip掲載）,https://business.ntt-west.co.jp/bizclip/articles/bcl00014-049.html,メインで使用するビジネスチャット（単一回答）
+Chatwork,users,7050000,persons,国内利用者ID数,2024,株式会社kubell 発表（財経新聞／フィスコ報道）,https://www.zaikei.co.jp/article/20241024/787753.html,2024年6月末時点の利用者数（ID）705万以上。ニールセンNetView 2024年4月でビジネスチャット国内MAU 6年連続1位
+Webex,usage_rate,14.5,pct,勤務先でWeb会議ツールを利用するビジネスパーソン（キーマンズネット会員、n=300、全国）,2024,キーマンズネット（ITmedia）「Web会議ツールの利用状況に関する調査2024」,https://kn.itmedia.co.jp/kn/articles/2404/25/news100.html,「Cisco Webex Meetings」の勤務先利用率（複数回答）
+Mattermost,,,,,,,,日本の消費者・就業者調査で利用率・利用者数の公開実測値は見つからず
+Uber Eats,usage_rate,41.7,pct,デリバリーサービスをWebサイト・アプリから注文した人（MyVoiceモニター n=9105 の該当者、全国）,2024,マイボイスコム「デリバリーに関するアンケート調査（第9回）」,https://www.myvoice.co.jp/biz/surveys/31506/index.html,直近1年間に利用したデリバリーサービス（複数回答）。全体の飲食デリバリー利用者は4割弱
+Uber Eats,usage_rate,70.6,pct,東京都在住20〜49歳でフード注文・配達プラットフォームを直近1年利用した人（n=143、母集団430人）,2023,MMD研究所「日米仏3ヶ国比較：都市部消費者の食の意識・動向調査 フードデリバリー編」,https://mmdlabo.jp/investigation/detail_2189.html,直近1年間に利用したアプリ・サイト（複数回答）。都市部（東京）限定
+Uber Eats,usage_rate,63.3,pct,フードデリバリー利用経験のある20〜60代男女（n=551）,2025,合同会社YUM JAM「フードデリバリーの利用状況に関する実態調査」,https://newscast.jp/news/1541470,最も利用するフードデリバリーサービス（単一回答）
+出前館,usage_rate,59.3,pct,デリバリーサービスをWebサイト・アプリから注文した人（MyVoiceモニター n=9105 の該当者、全国）,2024,マイボイスコム「デリバリーに関するアンケート調査（第9回）」,https://www.myvoice.co.jp/biz/surveys/31506/index.html,直近1年間に利用したデリバリーサービス（複数回答）。2022年調査から減少
+出前館,usage_rate,69.9,pct,東京都在住20〜49歳でフード注文・配達プラットフォームを直近1年利用した人（n=143、母集団430人）,2023,MMD研究所「日米仏3ヶ国比較：都市部消費者の食の意識・動向調査 フードデリバリー編」,https://mmdlabo.jp/investigation/detail_2189.html,直近1年間に利用したアプリ・サイト（複数回答）。都市部（東京）限定
+出前館,users,4550000,persons,出前館アクティブユーザー（1年以内に1回以上注文したユーザー）,2025,株式会社出前館 有価証券報告書（2025年8月期）,https://info.gbiz.go.jp/hojin/edinetDownload?docId=S100X153,2025年8月末時点455万人（2024年8月期542万人、2023年8月期657万人）
+menu,usage_rate,25.2,pct,東京都在住20〜49歳でフード注文・配達プラットフォームを直近1年利用した人（n=143、母集団430人）,2023,MMD研究所「日米仏3ヶ国比較：都市部消費者の食の意識・動向調査 フードデリバリー編」,https://mmdlabo.jp/investigation/detail_2189.html,直近1年間に利用したアプリ・サイト（複数回答）。都市部（東京）限定
+menu,usage_rate,2.7,pct,フードデリバリー利用経験のある20〜60代男女（n=551）,2025,合同会社YUM JAM「フードデリバリーの利用状況に関する実態調査」,https://newscast.jp/news/1541470,最も利用するフードデリバリーサービス（単一回答）
+menu,usage_rate,1.4,pct,全国20〜60代男女（フードデリバリー利用者 n=623）,2024,株式会社S.E.ネットワーク（Delivery Life）「フードデリバリーの利用状況に関する調査」,https://prtimes.jp/main/html/rd/p/000000006.000143052.html,最もよく利用するフードデリバリーサービス（単一回答）
+SUUMO,awareness,79.4,pct,全国18〜54歳男女（n=5090）,2025,リクルート（SUUMO）認知・利用状況WEB調査（2025年9月）,https://suumo.jp/edit/oudan/welcome/,「住まい探しといえば？」の想起率（純粋想起に近い指標）。リクルート自社調査
+SUUMO,usage_rate,95.0,pct,XROOMS Pro利用経験のある20〜59歳の一般ユーザー（n=119、首都圏中心）,2023,オイロバ＆パートナーズ合同会社（XROOMS Pro）「賃貸サイト人気ランキング」,https://news.pretest5.ielove.co.jp/41163/,今まで使ったことのある賃貸サイト（複数回答）。小サンプル・自社サービス利用者限定
+SUUMO,usage_rate,62,pct,中古マンション購入経験者（n=114）,2025,株式会社MEMOCO／スムナラ「中古マンション探しにおけるポータルサイト利用」調査,https://residenceonline.jp/130665/,実際に使った物件探しポータルサイト（約62%）。小サンプル
+LIFULL HOME'S,usage_rate,42.0,pct,XROOMS Pro利用経験のある20〜59歳の一般ユーザー（n=119、首都圏中心）,2023,オイロバ＆パートナーズ合同会社（XROOMS Pro）「賃貸サイト人気ランキング」,https://news.pretest5.ielove.co.jp/41163/,今まで使ったことのある賃貸サイト（複数回答）。小サンプル・自社サービス利用者限定
+LIFULL HOME'S,usage_rate,8,pct,中古マンション購入経験者（n=114）,2025,株式会社MEMOCO／スムナラ「中古マンション探しにおけるポータルサイト利用」調査,https://residenceonline.jp/130665/,実際に使った物件探しポータルサイト（HOMES 約8%）。小サンプル
+いい部屋ネット,usage_rate,26.9,pct,XROOMS Pro利用経験のある20〜59歳の一般ユーザー（n=119、首都圏中心）,2023,オイロバ＆パートナーズ合同会社（XROOMS Pro）「賃貸サイト人気ランキング」,https://news.pretest5.ielove.co.jp/41163/,今まで使ったことのある賃貸サイト（複数回答）。小サンプル・自社サービス利用者限定
+いい部屋ネット,usage_rate,8,pct,中古マンション購入経験者（n=114）,2025,株式会社MEMOCO／スムナラ「中古マンション探しにおけるポータルサイト利用」調査,https://residenceonline.jp/130665/,実際に使った物件探しポータルサイト（約8%）。小サンプル
+インディード,users,30000000,persons,日本国内 月間訪問者数,2023,ダシトレ「2023年主要求人サイト 訪問者数ランキング」（note記事経由）,https://note.com/marketing_column/n/nb5895a78daef,"月間訪問者数3,000万人（求人サイト1位）。二次情報"
+インディード,users,33800000,persons,日本における月間総訪問数,2026,Indeed Japan 公式（SimilarWeb 2026年8月総訪問数）,https://jp.indeed.com/%E6%B1%82%E4%BA%BA%E5%BA%83%E5%91%8A/indeed%E3%81%AE%E5%88%A9%E7%82%B9,訪問数（visits）ベースでユニーク人数ではない点に注意
+タウンワーク,users,5090000,persons,日本のトータルデジタル月間利用者数（PC・モバイル重複除く）,2024,ニールセン デジタルコンテンツ視聴率 Monthly Totalレポート（2024年9月）,https://prtimes.jp/main/html/rd/p/000000130.000047896.html,Townwork.net 月間利用者509万人（アルバイト求人情報サービスで2位、1位Timee 525万人）
+タウンワーク,users,15700000,persons,日本国内 月間訪問者数,2023,ダシトレ「2023年主要求人サイト 訪問者数ランキング」（note記事経由）,https://note.com/marketing_column/n/nb5895a78daef,"月間訪問者数1,570万人（求人サイト2位）。二次情報"
+マイナビバイト,awareness,92.3,pct,アルバイト求職者のうち高校生男性（マイナビ「アルバイトに関するユーザー調査2024」）,2024,株式会社マイナビ「アルバイトに関するユーザー調査（2024年）」,https://nalevi.mynavi.jp/legal-data/22161/,高校生（男性）での認知度92.3%、高校生（女性）93.6%で第1位。全体値は非公開（マイナビ自社調査）
+アフラック,usage_rate,21.3,pct,生命保険加入者（MyVoiceモニター n=9240 のうち加入者、全国）,2024,マイボイスコム「生命保険会社のイメージに関するアンケート調査（第21回）」（2024年12月）,https://www.myvoice.co.jp/biz/surveys/31706/index.html,加入している生命保険会社（複数回答）。全体の生保加入率は約75%
+アフラック,awareness,74.1,pct,全国の個人（MyVoiceモニター n=11688）,2025,マイボイスコム「生命保険の加入実態に関するアンケート調査（第15回）」（2025年7月）,https://www.myvoice.co.jp/biz/surveys/32406/index.html,生命保険会社の認知率（複数回答）で1位
+アフラック,users,21852000,persons,個人保険 保有契約件数（2024年度末）,2025,各社2024年度決算（All About まとめ記事）,https://allabout.co.jp/gm/gc/512912/,"2,185.2万件（業界3位）。業界全体1億9,530万件（生命保険協会）に対するシェアは約11.2%（計算値）"
+日本生命,usage_rate,14.8,pct,生命保険加入者（MyVoiceモニター n=9240 のうち加入者、全国）,2024,マイボイスコム「生命保険会社のイメージに関するアンケート調査（第21回）」（2024年12月）,https://www.myvoice.co.jp/biz/surveys/31706/index.html,加入している生命保険会社（複数回答）
+日本生命,usage_rate,7.6,pct,全国の個人（MyVoiceモニター n=11688、非加入者含む）,2025,マイボイスコム「生命保険の加入実態に関するアンケート調査（第15回）」（2025年7月）,https://www.myvoice.co.jp/biz/surveys/32406/index.html,最も多く保険料を払っている生命保険会社（主加入、単一回答）
+日本生命,users,30336000,persons,個人保険 保有契約件数（2024年度末）,2025,各社2024年度決算（All About まとめ記事）,https://allabout.co.jp/gm/gc/512912/,"3,033.6万件（業界1位）。業界全体1億9,530万件に対するシェアは約15.5%（計算値）"
+第一生命,users,22634000,persons,個人保険 保有契約件数（2024年度末）,2025,第一生命保険株式会社「2024年度決算について」,https://www.daiichilife-group.com/investor/library/earning/pdf/2024/index_016.pdf,"個人保険22,634千件（前年度末比100.9%）"
+第一生命,share,11.6,pct,国内生命保険41社の個人保険保有契約件数（1億9,530万件、2024年度末）,2025,第一生命決算資料と生命保険協会「生命保険の動向2025」から算出,"https://www.seiho.or.jp/data/statistics/trend/pdf/all_2025.pdf,22,634千件÷19,530万件の計算値"
+明治安田生命,users,10670000,persons,個人保険 保有契約件数（2024年度末）,2025,明治安田生命保険相互会社「2024年度決算の概況」,https://www.meijiyasuda.co.jp/profile/corporate_info/disclosure/account/2024/pdf/close_2025_all.pdf,"個人保険10,670千件（前年度末比100.4%）。個人営業お客さま数は721万人"
+明治安田生命,share,5.5,pct,国内生命保険41社の個人保険保有契約件数（1億9,530万件、2024年度末）,2025,明治安田生命決算資料と生命保険協会「生命保険の動向2025」から算出,"https://www.seiho.or.jp/data/statistics/trend/pdf/all_2025.pdf,10,670千件÷19,530万件の計算値"
+住友生命,users,7833000,persons,個人保険 保有契約件数（2024年度末）,2025,住友生命保険相互会社「2024年度決算（案）のお知らせ」,https://www.sumitomolife.co.jp/about/company/ir/settlement/pdf/250526a.pdf,"個人保険7,833千件（前年度末比99.0%）。個人年金保険は2,980千件"
+住友生命,share,4.0,pct,国内生命保険41社の個人保険保有契約件数（1億9,530万件、2024年度末）,2025,住友生命決算資料と生命保険協会「生命保険の動向2025」から算出,"https://www.seiho.or.jp/data/statistics/trend/pdf/all_2025.pdf,7,833千件÷19,530万件の計算値"
+ソニー損保,usage_rate,8.5,pct,自動車保険（任意保険）世帯加入者（MyVoiceモニター n=11728 のうち加入者、全国）,2025,マイボイスコム「自動車保険の利用に関するアンケート調査（第24回）」（2025年8月）,https://myel.myvoice.jp/products/detail/32508,加入している自動車保険会社（複数回答）。公表値は「約8〜9%」の範囲表記のため中央値を記載
+ソニー損保,usage_rate,7.5,pct,自動車保険（任意保険）世帯加入者（MyVoiceモニター n=9230 のうち加入者、全国）,2024,マイボイスコム「自動車保険の利用に関するアンケート調査（第23回）」（2024年8月）,https://www.myvoice.co.jp/biz/surveys/31307/index.html,加入している自動車保険会社（複数回答）。公表値は「7〜8%」の範囲表記のため中央値を記載
+ソニー損保,share,32.1,pct,国内ダイレクト自動車保険市場（ダイレクト系損保各社の自動車保険元受正味保険料合計）,2023,ソニーフィナンシャルグループ 金融Investor Day 2025 説明資料,https://www.sony.com/ja/SonyInfo/IR/library/presen/irday/pdf/2025/FinancialServices.pdf,FY2023 ダイレクト自動車保険シェア32.1%（22年連続1位）。自動車保険市場全体に占めるダイレクトは約10%
+ＳＯＭＰＯダイレクト損害保険,usage_rate,7.5,pct,自動車保険（任意保険）世帯加入者（MyVoiceモニター n=9230 のうち加入者、全国）,2024,マイボイスコム「自動車保険の利用に関するアンケート調査（第23回）」（2024年8月）,https://www.myvoice.co.jp/biz/surveys/31307/index.html,旧社名「セゾン自動車火災保険」として集計。公表値は「7〜8%」の範囲表記のため中央値を記載
+ＳＯＭＰＯダイレクト損害保険,users,1406719,persons,「おとなの自動車保険」保有契約件数（2024年3月末）,2024,ＳＯＭＰＯダイレクト損害保険「お客さま本位の業務運営 取組み状況報告（2023年度）」,https://www.sompo-direct.co.jp/information/pdf/fiduciaryduty_11.pdf,"2023年3月末1,347,952件から4.4%増"
+ＳＯＭＰＯダイレクト損害保険,share,15.1,pct,国内ダイレクト自動車保険7社の自動車保険元受正味保険料合計（4,524億円、2024年度）,2025,保険毎日新聞「ダイレクト自動車保険 2024年度決算」,"https://homai.co.jp/news/26719/,自動車保険元受正味保険料684億円÷7社合計4,524億円の計算値"
+アクサダイレクト,users,1000000,persons,「アクサダイレクト総合自動車保険」保有契約件数,2025,アクサ損害保険株式会社「2024年度の主要業績のお知らせ」,https://www.axa-direct.co.jp/company/official_info/pr/2025/250521.html,公表は「保有契約件数100万件超」のため下限値を記載
+アクサダイレクト,share,11.8,pct,国内ダイレクト自動車保険7社の自動車保険元受正味保険料合計（4,524億円、2024年度）,2025,保険毎日新聞「ダイレクト自動車保険 2024年度決算」およびディスクロージャー集計,"https://homai.co.jp/news/26719/,自動車保険元受正味保険料約533億円÷7社合計4,524億円の計算値（会社全体の元受正味保険料は552億円）"

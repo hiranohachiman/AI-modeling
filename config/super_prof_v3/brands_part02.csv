@@ -1,0 +1,40 @@
+brand,split,category,qtype
+ダマリンL,test,antifungal,buy
+みずほ銀行,test,bank,account
+クリアターンごめんね素肌マスク,test,beauty,buy
+トランシーノEX,test,beauty_supplement,buy
+午後の紅茶シリーズ,test,black_tea,buy
+セレナ,test,car_model,car_model
+三ツ矢サイダー,test,carbonated,buy
+ジョージアカフェラテ,test,coffee,buy
+消臭力,test,deodorizer,buy
+進研ゼミ,test,education,use
+マクドナルド,test,fast_food,use
+颯,test,green_tea,buy
+ヘーベルハウス,test,housing,interest
+キリンおいしい免疫ケア,test,lactic,buy
+アリエール,test,laundry,buy
+プロミス,test,loan,loan
+ポリデント,test,oral_care,buy
+ガスト,test,restaurant,use
+セブンプレミアム強炭酸水,test,sparkling_water,buy
+トクホン,test,topical_analgesic,buy
+フェイタス5.0,test,topical_analgesic,buy
+ロキソニンSテープ,test,topical_analgesic,buy
+ホテルズドットコム,test,travel,use
+Panasonic 冷蔵庫,train,appliance,buy
+東芝 ドラム式洗濯機,train,appliance,buy
+HAKU メラノフォーカスIV,train,beauty,buy
+ドクターシーラボ アクアコラーゲンゲル エンリッチリフトEX,train,beauty,buy
+大正製薬 アルフェ,train,beauty,buy
+Chatwork,train,biz_tool,use
+Webex,train,biz_tool,use
+トヨタ,train,car_maker,car_maker
+スペーシア,train,car_model,car_model
+出前館,train,delivery,use
+マイナビバイト,train,job,use
+PayPay,train,payment,use
+東急不動産,train,real_estate,corp_aware
+UQ mobile,train,telecom,contract
+ABEMA,train,video,use
+TVer,train,video,use

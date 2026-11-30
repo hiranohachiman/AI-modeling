@@ -1,0 +1,39 @@
+brand,split,category,qtype
+AOKI,test,apparel,visit
+爽健美茶,test,barley_tea,buy
+アサヒパーフェクトアスタコラーゲン,test,beauty_supplement,buy
+一番搾り,test,beer,buy
+カルピスウォーター,test,calpis,buy
+C.C.レモン,test,carbonated,buy
+FIREONEDAY,test,coffee,buy
+ファブリーズ,test,deodorizer,buy
+スタディサプリENGLISH,test,education,use
+レノア,test,fabric_softener,buy
+生茶,test,green_tea,buy
+＋ｔｍｒ（プラストゥモロー）のインバスシリーズ,test,haircare,buy
+PLUSカルピスシリーズ,test,lactic,buy
+ヤクルト1000、Y1000,test,lactic,buy
+サントリージャパニーズジン翠（SUI）,test,liquor,buy
+サカイ引越センター,test,moving,use
+京浜急行電鉄,test,railway,favor
+CRYSTALSPARK,test,sparkling_water,buy
+エアーサロンパス,test,topical_analgesic,buy
+バンテリンコーワエアロゲルEX,test,topical_analgesic,buy
+ボルタレンEXスプレー,test,topical_analgesic,buy
+エクスペディア,test,travel,use
+サントリー天然水,test,water,buy
+三菱電機 冷蔵庫,train,appliance,buy
+三井住友銀行,train,bank,account
+デコルテ リポソーム アドバンスト リペアセラム,train,beauty,buy
+プリオール 薬用うるおい美リフトゲル,train,beauty,buy
+アサヒ おいしい水,train,beverage,buy
+Mattermost,train,biz_tool,use
+ソニー損保の自動車保険,train,car_insurance,favor
+三菱自動車,train,car_maker,car_maker
+ハスラー,train,car_model,car_model
+いい部屋ネット,train,housing_info,use
+日本生命,train,life_insurance,favor
+三井不動産,train,real_estate,corp_aware
+LINEMO,train,telecom,use
+povo,train,telecom,use
+Lemino,train,video,subscribe

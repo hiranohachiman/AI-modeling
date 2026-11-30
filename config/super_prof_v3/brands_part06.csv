@@ -1,0 +1,39 @@
+brand,split,category,qtype
+ユニクロ,test,apparel,visit
+ONEBYKOSEメラノショットWマスク,test,beauty,buy
+エーザイチョコラBBリッチセラミド,test,beauty_supplement,buy
+本麒麟,test,beer,buy
+カルピスシリーズ,test,calpis,buy
+コカ・コーラ,test,carbonated,buy
+クラフトボス,test,coffee,buy
+リセッシュ,test,deodorizer,buy
+ユーキャン,test,education,favor
+ケンタッキーフライドチキン,test,fast_food,use
+綾鷹,test,green_tea,buy
+UR賃貸住宅,test,housing,interest
+PLUSカルピス免疫サポート,test,lactic,buy
+明治プロビオヨーグルトR-1,test,lactic,buy
+アイフル,test,loan,loan
+日本通運（日通）の引越サービス,test,moving,use
+東日本旅客鉄道,test,railway,favor
+ウィルキンソンタンサン,test,sparkling_water,buy
+サロメチール・ゾル,test,topical_analgesic,buy
+バンテリンコーワパットEX,test,topical_analgesic,buy
+ロイヒつぼ膏,test,topical_analgesic,buy
+トラベルコ,test,travel,use
+Panasonic タテ型洗濯機,train,appliance,buy
+日立 冷蔵庫,train,appliance,buy
+三菱UFJ銀行,train,bank,account
+トランシーノ ホワイトCプレミアム,train,beauty,buy
+ホワイトロジスト ネオジェネシス ブライトニング コンセントレイト/クロノジェネシス ブライトニング コンセントレイト,train,beauty,buy
+十六茶,train,beverage,buy
+Microsoft Teams,train,biz_tool,use
+ＳＯＭＰＯダイレクト損害保険の自動車保険,train,car_insurance,favor
+日産,train,car_maker,car_maker
+Uber Eats,train,delivery,use
+インディード,train,job,use
+明治安田生命,train,life_insurance,favor
+三菱地所,train,real_estate,corp_aware
+NTTドコモ,train,telecom,contract
+ワイモバイル,train,telecom,contract
+NHK ONE,train,video,use

@@ -128,7 +128,11 @@ def pscat_values(v: pd.DataFrame) -> pd.DataFrame:
     if scale_mode() != "sem":
         return (5 - v) / 4
     n = _n_codes("PS_CAT_")[list(v.columns)]
-    return (n - v) / (n - 1)
+    out = (n - v) / (n - 1)
+    if "PS_CAT_26" in v.columns:
+        # 6=「携帯電話・PHS会社と契約していない」は 5=「当面、見直す予定はない」と同じ最下位 0.0
+        out["PS_CAT_26"] = v["PS_CAT_26"].map({1: 1.0, 2: 0.75, 3: 0.5, 4: 0.25, 5: 0.0, 6: 0.0})
+    return out
 
 
 def _picat_matrix() -> pd.DataFrame:
@@ -140,9 +144,14 @@ def _picat_matrix() -> pd.DataFrame:
 
 def _scale_matrix() -> pd.DataFrame:
     main = load_main().set_index("SampleID")
+    fix = os.environ.get("SCALE_FIX", "0") == "1"
     out = {}
     for c in range(1, 17):
-        cols = [x for x in main.columns if x.startswith(f"PI_Scale_{c:02d}_")]
+        if fix:
+            # 項目 11 は排他項目「あてはまるものはない」なので除外し、項目 1〜10 のみ平均
+            cols = [f"PI_Scale_{c:02d}_{k:02d}_MX" for k in range(1, 11) if f"PI_Scale_{c:02d}_{k:02d}_MX" in main.columns]
+        else:
+            cols = [x for x in main.columns if x.startswith(f"PI_Scale_{c:02d}_")]
         out[c] = main[cols].apply(pd.to_numeric, errors="coerce").mean(1)
     return pd.DataFrame(out)
 

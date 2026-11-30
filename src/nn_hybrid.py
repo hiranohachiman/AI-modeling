@@ -27,13 +27,16 @@ from brand_features import NUM, attach
 from data import ART, CFG, FILES, question_meta, target_matrices
 from features import build_long
 from folds import Split
-from llm_prof import load_prof
+import os
 from model_lgb import assemble, base_rates, build_train, fix_rel_reference, train_qinfo
-from profile_items import item_matrix
+if os.environ.get("V3_TOWER", "0") == "1":
+    from super_prof_v3 import item_matrix_v3 as item_matrix, load_prof_v3 as load_prof
+else:
+    from llm_prof import load_prof
+    from profile_items import item_matrix
 
 DEVICE = torch.device("mps" if torch.backends.mps.is_available() else "cpu")
 CAT_COLS = ("q_type", "q_category")
-import os
 # LightGBM 二値と同じ(自分の回答を含む回答者特徴は外す)。NN_EXTRAS 環境変数で上書き可(例: ...,pscat)
 EXTRAS = tuple(os.environ.get("NN_EXTRAS", "fam,lsim,prof,nousvd,notype").split(","))
 
@@ -264,7 +267,7 @@ if __name__ == "__main__":
         Xtr, tr, tr_q = build_train(all_q, True, True, True, extras=EXTRAS)
         test = pd.read_csv(FILES["test"]).rename(columns={"QuestionID": "qid"})
         tq = pd.read_csv(CFG / "test_questions.csv", dtype={"brand_code": str})
-        te_q = tq.set_index("qid")[["wave", "n_choices", "qtype", "train_category", "brand_name", "picat", "scale"]].rename(
+        te_q = tq.set_index("qid")[["wave", "n_choices", "qtype", "train_category", "brand_name", "picat", "scale", "test_category"]].rename(
             columns={"train_category": "category"})
         _, base_te = base_rates(tr_q, te_q, True)
         Xte = assemble(test[["SampleID", "qid"]], te_q, all_q, True, base_te, True, tr_q, extras=EXTRAS)

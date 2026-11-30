@@ -1,0 +1,596 @@
+brand,item,weight
+ユニクロ,PI_18,3.0
+ユニクロ,PS_18,3.0
+ユニクロ,CH_06,2.0
+ユニクロ,CH_02,1.5
+ユニクロ,PSY_REC_BARGAIN,1.5
+ユニクロ,SEN_01,1.0
+ユニクロ,SEN_02,1.0
+ユニクロ,SEN_16,1.0
+ユニクロ,WITH_KIDS,1.0
+ユニクロ,MARRIED,0.5
+ユニクロ,CH_12,1.0
+ユニクロ,WEB_IG,0.5
+ユニクロ,SEN_14,-1.0
+ユニクロ,SEN_23,-1.0
+ユニクロ,STORE_DEPT_USER,-0.5
+ユニクロ,PSY_REC_FRUGAL,-1.0
+ONEBYKOSEメラノショットWマスク,FEMALE,3.0
+ONEBYKOSEメラノショットWマスク,PI_10,3.0
+ONEBYKOSEメラノショットWマスク,PS_10,2.5
+ONEBYKOSEメラノショットWマスク,SYM_14,2.5
+ONEBYKOSEメラノショットWマスク,PI_12,2.0
+ONEBYKOSEメラノショットWマスク,PS_12,2.0
+ONEBYKOSEメラノショットWマスク,CINFO_12,2.0
+ONEBYKOSEメラノショットWマスク,SCALE_12,2.0
+ONEBYKOSEメラノショットWマスク,WEB_COSME,2.0
+ONEBYKOSEメラノショットWマスク,WEB_WOMAN_CNT,1.5
+ONEBYKOSEメラノショットWマスク,WEB_IG,1.0
+ONEBYKOSEメラノショットWマスク,SEN_03,1.5
+ONEBYKOSEメラノショットWマスク,STORE_DRUG_USER,1.0
+ONEBYKOSEメラノショットWマスク,AGE_30S,1.0
+ONEBYKOSEメラノショットWマスク,AGE_40S,1.0
+ONEBYKOSEメラノショットWマスク,SEN_01,-1.0
+ONEBYKOSEメラノショットWマスク,PSY_REC_FRUGAL,-1.5
+エーザイチョコラBBリッチセラミド,FEMALE,2.5
+エーザイチョコラBBリッチセラミド,SYM_14,2.5
+エーザイチョコラBBリッチセラミド,PI_52,2.5
+エーザイチョコラBBリッチセラミド,PS_52,2.0
+エーザイチョコラBBリッチセラミド,PI_53,1.5
+エーザイチョコラBBリッチセラミド,PI_06,2.0
+エーザイチョコラBBリッチセラミド,PS_06,2.0
+エーザイチョコラBBリッチセラミド,SYM_26,1.5
+エーザイチョコラBBリッチセラミド,CINFO_10,2.0
+エーザイチョコラBBリッチセラミド,SCALE_10,2.0
+エーザイチョコラBBリッチセラミド,CINFO_12,1.5
+エーザイチョコラBBリッチセラミド,SCALE_12,1.0
+エーザイチョコラBBリッチセラミド,WEB_COSME,1.5
+エーザイチョコラBBリッチセラミド,PI_10,1.5
+エーザイチョコラBBリッチセラミド,STORE_DRUG_USER,2.0
+エーザイチョコラBBリッチセラミド,CH_04,1.5
+エーザイチョコラBBリッチセラミド,PSY_REC_FRUGAL,-1.5
+本麒麟,PI_45,3.0
+本麒麟,PS_45,3.0
+本麒麟,SEN_01,1.5
+本麒麟,PSY_REC_BARGAIN,1.5
+本麒麟,PI_44,1.0
+本麒麟,PS_44,1.0
+本麒麟,PI_46,0.5
+本麒麟,STORE_SUPER_USER,1.0
+本麒麟,CH_03,1.0
+本麒麟,SEN_22,0.5
+本麒麟,AGE_40S,1.0
+本麒麟,AGE_50S,1.0
+本麒麟,MARRIED,0.5
+本麒麟,FEMALE,-1.5
+本麒麟,AGE_20S,-1.0
+本麒麟,INCOME,-0.5
+カルピスシリーズ,PI_39,2.0
+カルピスシリーズ,PS_39,2.0
+カルピスシリーズ,PI_31,1.5
+カルピスシリーズ,PS_31,1.5
+カルピスシリーズ,PI_04,1.0
+カルピスシリーズ,PS_43,1.0
+カルピスシリーズ,WITH_KIDS,2.0
+カルピスシリーズ,CHILD_0_6,1.5
+カルピスシリーズ,CHILD_7_12,2.0
+カルピスシリーズ,CINFO_08,1.5
+カルピスシリーズ,SCALE_08,1.5
+カルピスシリーズ,STORE_SUPER_USER,1.0
+カルピスシリーズ,CH_03,1.0
+カルピスシリーズ,FEMALE,0.5
+カルピスシリーズ,SINGLE,-1.5
+カルピスシリーズ,PSY_REC_FRUGAL,-1.0
+コカ・コーラ,PI_31,3.0
+コカ・コーラ,PS_31,3.0
+コカ・コーラ,AGE_20S,1.5
+コカ・コーラ,CH_13,1.5
+コカ・コーラ,PI_56,1.5
+コカ・コーラ,PS_56,1.0
+コカ・コーラ,PI_03,1.0
+コカ・コーラ,STORE_CONV_ALL,1.0
+コカ・コーラ,CH_01,1.0
+コカ・コーラ,CINFO_08,1.0
+コカ・コーラ,SCALE_08,1.0
+コカ・コーラ,SYM_15,0.5
+コカ・コーラ,AGE,-1.0
+コカ・コーラ,AGE_50S,-1.0
+コカ・コーラ,SYM_24,-1.5
+コカ・コーラ,SEN_18,-0.5
+クラフトボス,PI_34,2.0
+クラフトボス,PS_34,2.0
+クラフトボス,PI_32,2.0
+クラフトボス,PS_32,2.0
+クラフトボス,JOB_OFFICE,2.0
+クラフトボス,STORE_CONV_ALL,1.5
+クラフトボス,CH_01,1.5
+クラフトボス,STORE_SEVEN,0.5
+クラフトボス,CINFO_08,1.5
+クラフトボス,SCALE_08,1.5
+クラフトボス,AGE_20S,0.5
+クラフトボス,AGE_30S,1.0
+クラフトボス,TV_COMMERCIAL,0.5
+クラフトボス,FEMALE,-0.5
+クラフトボス,JOB_HOMEMAKER,-1.5
+クラフトボス,PSY_REC_FRUGAL,-1.0
+リセッシュ,PS_08,3.0
+リセッシュ,PI_08,2.0
+リセッシュ,CH_03,1.5
+リセッシュ,CH_04,1.5
+リセッシュ,STORE_DRUG_USER,1.5
+リセッシュ,STORE_SUPER_USER,1.0
+リセッシュ,FEMALE,1.5
+リセッシュ,MARRIED,1.0
+リセッシュ,WITH_KIDS,1.5
+リセッシュ,JOB_HOMEMAKER,1.0
+リセッシュ,SEN_21,1.0
+リセッシュ,TV_COMMERCIAL,1.0
+リセッシュ,PSY_REC_AD,1.0
+リセッシュ,SINGLE,-1.5
+リセッシュ,PSY_REC_FRUGAL,-1.0
+ユーキャン,PI_23,3.0
+ユーキャン,PS_23,2.5
+ユーキャン,PSY_NC_THINK,2.0
+ユーキャン,PSY_RF_PROMO,1.5
+ユーキャン,JOB_OFFICE,1.5
+ユーキャン,FEMALE,1.0
+ユーキャン,JOB_HOMEMAKER,1.0
+ユーキャン,JOB_PARTTIME,1.0
+ユーキャン,CINFO_04,1.5
+ユーキャン,SCALE_04,1.5
+ユーキャン,HOB_16,1.0
+ユーキャン,HOB_12,1.0
+ユーキャン,CH_09,1.5
+ユーキャン,TV_TOTAL,1.0
+ユーキャン,PSY_REC_FRUGAL,-1.0
+ケンタッキーフライドチキン,CH_13,3.0
+ケンタッキーフライドチキン,CINFO_11,2.0
+ケンタッキーフライドチキン,SCALE_11,2.0
+ケンタッキーフライドチキン,WEB_HOTPEPPER,1.0
+ケンタッキーフライドチキン,WEB_TABELOG,1.0
+ケンタッキーフライドチキン,HOB_21,1.5
+ケンタッキーフライドチキン,WITH_KIDS,1.5
+ケンタッキーフライドチキン,CHILD_7_12,1.0
+ケンタッキーフライドチキン,PS_56,1.0
+ケンタッキーフライドチキン,PS_31,1.0
+ケンタッキーフライドチキン,AGE_20S,1.0
+ケンタッキーフライドチキン,AGE_30S,1.0
+ケンタッキーフライドチキン,SYM_13,-0.5
+ケンタッキーフライドチキン,SEN_17,-0.5
+ケンタッキーフライドチキン,PSY_REC_FRUGAL,-1.5
+綾鷹,PI_35,3.0
+綾鷹,PS_35,3.0
+綾鷹,STORE_CONV_ALL,1.5
+綾鷹,CH_01,1.0
+綾鷹,STORE_SEVEN,0.5
+綾鷹,JOB_OFFICE,1.0
+綾鷹,CINFO_08,1.0
+綾鷹,SCALE_08,1.0
+綾鷹,SEN_05,1.0
+綾鷹,SEN_29,1.0
+綾鷹,PI_37,0.5
+綾鷹,AGE_30S,0.5
+綾鷹,AGE_40S,0.5
+綾鷹,PSY_REC_FRUGAL,-1.0
+UR賃貸住宅,HOME_RENT_PUBLIC,3.0
+UR賃貸住宅,PI_14,3.0
+UR賃貸住宅,PS_14,2.5
+UR賃貸住宅,HOME_RENT_PRIV,2.0
+UR賃貸住宅,CINFO_01,2.0
+UR賃貸住宅,SCALE_01,2.0
+UR賃貸住宅,SINGLE,1.0
+UR賃貸住宅,SEN_01,1.0
+UR賃貸住宅,PSY_REC_BARGAIN,0.5
+UR賃貸住宅,HOME_OWN_HOUSE,-2.5
+UR賃貸住宅,HOME_OWN_MANSION,-2.0
+UR賃貸住宅,HOME_MORTGAGE,-2.0
+UR賃貸住宅,INCOME,-1.0
+UR賃貸住宅,ASSETS,-1.0
+PLUSカルピス免疫サポート,PI_02,2.0
+PLUSカルピス免疫サポート,PS_02,2.0
+PLUSカルピス免疫サポート,PI_06,1.5
+PLUSカルピス免疫サポート,CINFO_10,2.0
+PLUSカルピス免疫サポート,SCALE_10,2.0
+PLUSカルピス免疫サポート,PI_04,1.5
+PLUSカルピス免疫サポート,PI_43,1.5
+PLUSカルピス免疫サポート,PS_43,1.5
+PLUSカルピス免疫サポート,SYM_18,1.5
+PLUSカルピス免疫サポート,SYM_20,1.5
+PLUSカルピス免疫サポート,SEN_18,1.0
+PLUSカルピス免疫サポート,SEN_03,1.0
+PLUSカルピス免疫サポート,FEMALE,1.0
+PLUSカルピス免疫サポート,AGE_40S,1.0
+PLUSカルピス免疫サポート,AGE_50S,1.0
+PLUSカルピス免疫サポート,AGE_20S,-1.0
+PLUSカルピス免疫サポート,PSY_REC_FRUGAL,-1.5
+明治プロビオヨーグルトR-1,PI_43,3.0
+明治プロビオヨーグルトR-1,PS_43,3.0
+明治プロビオヨーグルトR-1,PI_04,2.0
+明治プロビオヨーグルトR-1,PS_04,2.0
+明治プロビオヨーグルトR-1,SYM_20,2.0
+明治プロビオヨーグルトR-1,CINFO_10,1.5
+明治プロビオヨーグルトR-1,SCALE_10,1.5
+明治プロビオヨーグルトR-1,STORE_SUPER_USER,1.5
+明治プロビオヨーグルトR-1,CH_03,1.0
+明治プロビオヨーグルトR-1,FEMALE,1.0
+明治プロビオヨーグルトR-1,WITH_KIDS,1.0
+明治プロビオヨーグルトR-1,SEN_03,1.0
+明治プロビオヨーグルトR-1,SEN_18,0.5
+明治プロビオヨーグルトR-1,SINGLE,-1.0
+明治プロビオヨーグルトR-1,PSY_REC_FRUGAL,-1.5
+アイフル,PI_17,3.0
+アイフル,PS_17,3.0
+アイフル,CINFO_06,3.0
+アイフル,SCALE_06,2.5
+アイフル,SEN_27,2.5
+アイフル,HOB_24,1.5
+アイフル,HOB_23,1.0
+アイフル,HOB_25,0.5
+アイフル,JOB_PARTTIME,1.0
+アイフル,AGE_20S,1.0
+アイフル,SEN_01,0.5
+アイフル,INCOME,-2.0
+アイフル,ASSETS,-2.5
+アイフル,HOME_OWN_HOUSE,-1.0
+アイフル,PSY_RF_PREV,-1.0
+アイフル,PSY_NC_THINK,-0.5
+日本通運（日通）の引越サービス,CINFO_01,2.0
+日本通運（日通）の引越サービス,SCALE_01,2.0
+日本通運（日通）の引越サービス,PI_14,2.5
+日本通運（日通）の引越サービス,PS_14,2.0
+日本通運（日通）の引越サービス,HOME_RENT_PRIV,1.5
+日本通運（日通）の引越サービス,AGE_20S,1.0
+日本通運（日通）の引越サービス,AGE_30S,1.5
+日本通運（日通）の引越サービス,JOB_OFFICE,1.5
+日本通運（日通）の引越サービス,SEN_13,1.5
+日本通運（日通）の引越サービス,SEN_08,1.5
+日本通運（日通）の引越サービス,SEN_04,1.0
+日本通運（日通）の引越サービス,INCOME,1.0
+日本通運（日通）の引越サービス,HOME_OWN_HOUSE,-1.5
+日本通運（日通）の引越サービス,AGE_50S,-1.5
+日本通運（日通）の引越サービス,FAMILY_3GEN,-1.0
+日本通運（日通）の引越サービス,SEN_01,-1.0
+東日本旅客鉄道,RAIL_JR_EAST,3.0
+東日本旅客鉄道,RAIL_ANY_CNT,2.0
+東日本旅客鉄道,WEB_NORIKAE,1.5
+東日本旅客鉄道,HOB_26,1.5
+東日本旅客鉄道,PI_20,1.5
+東日本旅客鉄道,RAIL_TOKAIDO,1.0
+東日本旅客鉄道,JOB_OFFICE,1.0
+東日本旅客鉄道,PREF_TOKYO,1.0
+東日本旅客鉄道,PREF_SAITAMA,1.0
+東日本旅客鉄道,PREF_CHIBA,0.5
+東日本旅客鉄道,CINFO_05,1.0
+東日本旅客鉄道,SCALE_05,1.0
+東日本旅客鉄道,PREF_NORTH_KANTO,-1.0
+東日本旅客鉄道,GOODS_03,-1.0
+東日本旅客鉄道,HOB_28,-0.5
+ウィルキンソンタンサン,PI_31,2.5
+ウィルキンソンタンサン,PS_31,2.5
+ウィルキンソンタンサン,PI_37,1.5
+ウィルキンソンタンサン,PS_37,1.0
+ウィルキンソンタンサン,PI_46,1.5
+ウィルキンソンタンサン,PI_44,1.0
+ウィルキンソンタンサン,PS_44,1.0
+ウィルキンソンタンサン,CINFO_08,1.5
+ウィルキンソンタンサン,SCALE_08,1.5
+ウィルキンソンタンサン,STORE_CONV_ALL,1.0
+ウィルキンソンタンサン,JOB_OFFICE,1.0
+ウィルキンソンタンサン,AGE_30S,1.0
+ウィルキンソンタンサン,AGE_40S,1.0
+ウィルキンソンタンサン,FEMALE,-1.0
+ウィルキンソンタンサン,PSY_REC_FRUGAL,-1.0
+サロメチール・ゾル,SYM_04,2.5
+サロメチール・ゾル,SYM_05,2.5
+サロメチール・ゾル,SYM_06,2.0
+サロメチール・ゾル,SYM_09,2.5
+サロメチール・ゾル,PI_51,2.5
+サロメチール・ゾル,PS_51,2.0
+サロメチール・ゾル,CINFO_14,2.0
+サロメチール・ゾル,SCALE_14,2.0
+サロメチール・ゾル,STORE_DRUG_USER,1.5
+サロメチール・ゾル,CH_04,1.0
+サロメチール・ゾル,AGE,1.5
+サロメチール・ゾル,AGE_50S,1.0
+サロメチール・ゾル,HOB_01,1.0
+サロメチール・ゾル,HOB_02,1.0
+サロメチール・ゾル,AGE_20S,-1.5
+サロメチール・ゾル,PSY_REC_FRUGAL,-1.0
+バンテリンコーワパットEX,SYM_05,3.0
+バンテリンコーワパットEX,SYM_04,2.5
+バンテリンコーワパットEX,SYM_06,2.5
+バンテリンコーワパットEX,SYM_09,2.0
+バンテリンコーワパットEX,PI_51,2.5
+バンテリンコーワパットEX,PS_51,2.5
+バンテリンコーワパットEX,CINFO_14,2.0
+バンテリンコーワパットEX,SCALE_14,2.0
+バンテリンコーワパットEX,STORE_DRUG_USER,1.5
+バンテリンコーワパットEX,CH_04,1.0
+バンテリンコーワパットEX,AGE,1.5
+バンテリンコーワパットEX,SEN_04,1.0
+バンテリンコーワパットEX,SEN_08,1.0
+バンテリンコーワパットEX,TV_COMMERCIAL,1.0
+バンテリンコーワパットEX,AGE_20S,-1.5
+バンテリンコーワパットEX,PSY_REC_FRUGAL,-1.0
+ロイヒつぼ膏,SYM_04,3.0
+ロイヒつぼ膏,SYM_05,2.0
+ロイヒつぼ膏,SYM_06,1.5
+ロイヒつぼ膏,SYM_02,1.0
+ロイヒつぼ膏,SYM_21,1.0
+ロイヒつぼ膏,PI_51,2.0
+ロイヒつぼ膏,PS_51,2.0
+ロイヒつぼ膏,CINFO_14,2.0
+ロイヒつぼ膏,SCALE_14,1.5
+ロイヒつぼ膏,STORE_DRUG_USER,2.0
+ロイヒつぼ膏,CH_04,1.5
+ロイヒつぼ膏,STORE_DRUG_CNT,1.0
+ロイヒつぼ膏,HOB_19,1.0
+ロイヒつぼ膏,AGE,1.5
+ロイヒつぼ膏,AGE_50S,1.0
+ロイヒつぼ膏,FEMALE,0.5
+ロイヒつぼ膏,AGE_20S,-1.5
+トラベルコ,PI_20,2.5
+トラベルコ,PS_20,2.0
+トラベルコ,PI_19,2.0
+トラベルコ,PS_19,1.5
+トラベルコ,HOB_26,2.5
+トラベルコ,HOB_27,1.5
+トラベルコ,CINFO_07,2.0
+トラベルコ,SCALE_07,2.0
+トラベルコ,PI_55,1.5
+トラベルコ,WEB_KAKAKU,1.5
+トラベルコ,PSY_REC_COMPARE,2.0
+トラベルコ,SEN_24,1.5
+トラベルコ,SEN_02,1.0
+トラベルコ,JOB_NONE,-0.5
+トラベルコ,PSY_REC_FRUGAL,-1.5
+Panasonic タテ型洗濯機,CINFO_16,2.5
+Panasonic タテ型洗濯機,SCALE_16,2.5
+Panasonic タテ型洗濯機,WEB_KAKAKU,2.0
+Panasonic タテ型洗濯機,CH_08,2.0
+Panasonic タテ型洗濯機,PS_08,1.5
+Panasonic タテ型洗濯機,MARRIED,1.5
+Panasonic タテ型洗濯機,WITH_KIDS,1.5
+Panasonic タテ型洗濯機,FEMALE,0.5
+Panasonic タテ型洗濯機,HOME_OWN_HOUSE,1.0
+Panasonic タテ型洗濯機,SEN_08,1.5
+Panasonic タテ型洗濯機,SEN_29,1.5
+Panasonic タテ型洗濯機,SEN_13,1.0
+Panasonic タテ型洗濯機,SEN_16,1.0
+Panasonic タテ型洗濯機,SINGLE,-1.0
+Panasonic タテ型洗濯機,PSY_REC_FRUGAL,-1.5
+日立 冷蔵庫,CINFO_16,2.5
+日立 冷蔵庫,SCALE_16,2.5
+日立 冷蔵庫,WEB_KAKAKU,2.0
+日立 冷蔵庫,CH_08,2.0
+日立 冷蔵庫,MARRIED,1.5
+日立 冷蔵庫,WITH_KIDS,1.5
+日立 冷蔵庫,HOME_OWN_HOUSE,1.0
+日立 冷蔵庫,HOME_MORTGAGE,1.0
+日立 冷蔵庫,SEN_29,1.5
+日立 冷蔵庫,SEN_08,1.0
+日立 冷蔵庫,SEN_16,1.0
+日立 冷蔵庫,SEN_13,1.0
+日立 冷蔵庫,GOODS2_14,1.0
+日立 冷蔵庫,HOB_13,0.5
+日立 冷蔵庫,SINGLE,-1.5
+日立 冷蔵庫,PSY_REC_FRUGAL,-1.5
+三菱UFJ銀行,WEB_NETBANK,2.5
+三菱UFJ銀行,JOB_OFFICE,2.0
+三菱UFJ銀行,CINFO_05,1.5
+三菱UFJ銀行,SCALE_05,1.5
+三菱UFJ銀行,PI_16,1.5
+三菱UFJ銀行,PS_16,1.0
+三菱UFJ銀行,PREF_TOKYO,1.5
+三菱UFJ銀行,INCOME,1.0
+三菱UFJ銀行,ASSETS,1.0
+三菱UFJ銀行,SEN_08,1.5
+三菱UFJ銀行,SEN_04,1.0
+三菱UFJ銀行,PSY_RF_PREV,1.0
+三菱UFJ銀行,RAIL_ANY_CNT,0.5
+三菱UFJ銀行,PREF_NORTH_KANTO,-1.5
+三菱UFJ銀行,JOB_NONE,-1.0
+トランシーノ ホワイトCプレミアム,FEMALE,3.0
+トランシーノ ホワイトCプレミアム,SYM_14,3.0
+トランシーノ ホワイトCプレミアム,PI_53,2.5
+トランシーノ ホワイトCプレミアム,PS_53,2.0
+トランシーノ ホワイトCプレミアム,PI_52,1.5
+トランシーノ ホワイトCプレミアム,CINFO_14,1.5
+トランシーノ ホワイトCプレミアム,SCALE_14,1.5
+トランシーノ ホワイトCプレミアム,CINFO_12,1.5
+トランシーノ ホワイトCプレミアム,SCALE_12,1.5
+トランシーノ ホワイトCプレミアム,PI_12,1.5
+トランシーノ ホワイトCプレミアム,WEB_COSME,1.0
+トランシーノ ホワイトCプレミアム,STORE_DRUG_USER,2.0
+トランシーノ ホワイトCプレミアム,AGE_30S,1.0
+トランシーノ ホワイトCプレミアム,AGE_40S,1.5
+トランシーノ ホワイトCプレミアム,AGE_20S,-1.0
+トランシーノ ホワイトCプレミアム,PSY_REC_FRUGAL,-1.5
+ホワイトロジスト ネオジェネシス ブライトニング コンセントレイト/クロノジェネシス ブライトニング コンセントレイト,FEMALE,3.0
+ホワイトロジスト ネオジェネシス ブライトニング コンセントレイト/クロノジェネシス ブライトニング コンセントレイト,PI_12,2.5
+ホワイトロジスト ネオジェネシス ブライトニング コンセントレイト/クロノジェネシス ブライトニング コンセントレイト,PS_12,2.5
+ホワイトロジスト ネオジェネシス ブライトニング コンセントレイト/クロノジェネシス ブライトニング コンセントレイト,PI_10,2.0
+ホワイトロジスト ネオジェネシス ブライトニング コンセントレイト/クロノジェネシス ブライトニング コンセントレイト,SYM_14,2.0
+ホワイトロジスト ネオジェネシス ブライトニング コンセントレイト/クロノジェネシス ブライトニング コンセントレイト,INCOME,2.0
+ホワイトロジスト ネオジェネシス ブライトニング コンセントレイト/クロノジェネシス ブライトニング コンセントレイト,ASSETS,1.0
+ホワイトロジスト ネオジェネシス ブライトニング コンセントレイト/クロノジェネシス ブライトニング コンセントレイト,STORE_DEPT_USER,2.0
+ホワイトロジスト ネオジェネシス ブライトニング コンセントレイト/クロノジェネシス ブライトニング コンセントレイト,CH_05,1.5
+ホワイトロジスト ネオジェネシス ブライトニング コンセントレイト/クロノジェネシス ブライトニング コンセントレイト,SEN_03,2.0
+ホワイトロジスト ネオジェネシス ブライトニング コンセントレイト/クロノジェネシス ブライトニング コンセントレイト,SEN_04,1.5
+ホワイトロジスト ネオジェネシス ブライトニング コンセントレイト/クロノジェネシス ブライトニング コンセントレイト,CINFO_12,2.0
+ホワイトロジスト ネオジェネシス ブライトニング コンセントレイト/クロノジェネシス ブライトニング コンセントレイト,SCALE_12,2.0
+ホワイトロジスト ネオジェネシス ブライトニング コンセントレイト/クロノジェネシス ブライトニング コンセントレイト,WEB_COSME,1.5
+ホワイトロジスト ネオジェネシス ブライトニング コンセントレイト/クロノジェネシス ブライトニング コンセントレイト,AGE_40S,1.0
+ホワイトロジスト ネオジェネシス ブライトニング コンセントレイト/クロノジェネシス ブライトニング コンセントレイト,SEN_01,-2.0
+ホワイトロジスト ネオジェネシス ブライトニング コンセントレイト/クロノジェネシス ブライトニング コンセントレイト,PSY_REC_FRUGAL,-2.0
+十六茶,PI_35,3.0
+十六茶,PS_35,2.5
+十六茶,SEN_18,1.5
+十六茶,FEMALE,1.0
+十六茶,WITH_KIDS,1.5
+十六茶,CHILD_0_6,1.5
+十六茶,STORE_SUPER_USER,1.0
+十六茶,CH_03,1.0
+十六茶,CINFO_08,1.0
+十六茶,SCALE_08,1.0
+十六茶,PI_37,1.0
+十六茶,PI_02,0.5
+十六茶,CINFO_10,0.5
+十六茶,PSY_REC_FRUGAL,-1.0
+Microsoft Teams,JOB_OFFICE,3.0
+Microsoft Teams,GOODS_20,2.0
+Microsoft Teams,HOB_17,2.0
+Microsoft Teams,GOODS_22,1.0
+Microsoft Teams,WEB_NEWSPICKS,1.5
+Microsoft Teams,INCOME,1.5
+Microsoft Teams,CINFO_04,1.0
+Microsoft Teams,PSY_NC_THINK,1.0
+Microsoft Teams,RAIL_ANY_CNT,1.0
+Microsoft Teams,CH_11,1.0
+Microsoft Teams,AGE_30S,0.5
+Microsoft Teams,AGE_40S,0.5
+Microsoft Teams,JOB_HOMEMAKER,-2.5
+Microsoft Teams,JOB_NONE,-2.0
+Microsoft Teams,JOB_PARTTIME,-1.0
+ＳＯＭＰＯダイレクト損害保険の自動車保険,CINFO_02,2.5
+ＳＯＭＰＯダイレクト損害保険の自動車保険,SCALE_02,2.0
+ＳＯＭＰＯダイレクト損害保険の自動車保険,PI_15,2.0
+ＳＯＭＰＯダイレクト損害保険の自動車保険,PS_15,1.5
+ＳＯＭＰＯダイレクト損害保険の自動車保険,PI_13,2.0
+ＳＯＭＰＯダイレクト損害保険の自動車保険,PS_13,2.0
+ＳＯＭＰＯダイレクト損害保険の自動車保険,GOODS_03,2.0
+ＳＯＭＰＯダイレクト損害保険の自動車保険,GOODS_02,2.0
+ＳＯＭＰＯダイレクト損害保険の自動車保険,GOODS_01,1.0
+ＳＯＭＰＯダイレクト損害保険の自動車保険,CINFO_15,1.5
+ＳＯＭＰＯダイレクト損害保険の自動車保険,SCALE_15,1.0
+ＳＯＭＰＯダイレクト損害保険の自動車保険,WEB_KAKAKU,1.5
+ＳＯＭＰＯダイレクト損害保険の自動車保険,PSY_REC_COMPARE,1.5
+ＳＯＭＰＯダイレクト損害保険の自動車保険,HOB_28,1.5
+ＳＯＭＰＯダイレクト損害保険の自動車保険,PREF_NORTH_KANTO,1.0
+ＳＯＭＰＯダイレクト損害保険の自動車保険,SEN_01,0.5
+ＳＯＭＰＯダイレクト損害保険の自動車保険,PREF_TOKYO,-0.5
+日産,PI_13,3.0
+日産,PS_13,2.5
+日産,GOODS2_01,2.5
+日産,GOODS2_02,2.0
+日産,GOODS2_03,2.0
+日産,GOODS_01,2.0
+日産,GOODS_03,1.5
+日産,CINFO_15,2.0
+日産,SCALE_15,2.0
+日産,HOB_28,2.0
+日産,HOB_14,1.0
+日産,WITH_KIDS,1.0
+日産,PREF_KANAGAWA,1.0
+日産,PREF_NORTH_KANTO,1.0
+日産,FEMALE,-1.0
+日産,PREF_TOKYO,-0.5
+日産,SINGLE,-0.5
+Uber Eats,PI_30,3.0
+Uber Eats,PS_30,2.5
+Uber Eats,CINFO_11,2.0
+Uber Eats,SCALE_11,2.0
+Uber Eats,SEN_09,2.0
+Uber Eats,AGE_20S,2.0
+Uber Eats,CH_12,1.5
+Uber Eats,PREF_TOKYO,1.5
+Uber Eats,SINGLE,1.5
+Uber Eats,CINFO_05,1.5
+Uber Eats,SCALE_05,1.0
+Uber Eats,WEB_IG,1.0
+Uber Eats,WEB_TIKTOK,1.0
+Uber Eats,INNOVATOR,1.0
+Uber Eats,AGE_50S,-2.0
+Uber Eats,PREF_NORTH_KANTO,-1.5
+Uber Eats,PSY_REC_FRUGAL,-2.0
+インディード,CINFO_04,3.0
+インディード,SCALE_04,3.0
+インディード,JOB_PARTTIME,2.0
+インディード,JOB_STUDENT,1.5
+インディード,JOB_NONE,1.5
+インディード,AGE_20S,1.5
+インディード,HOME_RENT_PRIV,1.0
+インディード,PSY_RF_PROMO,1.0
+インディード,TV_COMMERCIAL,0.5
+インディード,WEB_LINE,0.5
+インディード,AGE_50S,-1.0
+インディード,INCOME,-1.0
+インディード,ASSETS,-1.0
+インディード,JOB_SELF,-1.0
+明治安田生命,PI_15,3.0
+明治安田生命,PS_15,2.5
+明治安田生命,CINFO_02,2.5
+明治安田生命,SCALE_02,2.5
+明治安田生命,MARRIED,1.5
+明治安田生命,HAS_CHILD,1.5
+明治安田生命,HOME_MORTGAGE,1.0
+明治安田生命,AGE_40S,1.0
+明治安田生命,PSY_RF_PREV,1.5
+明治安田生命,SEN_08,1.5
+明治安田生命,SEN_29,1.0
+明治安田生命,TV_TOTAL,1.0
+明治安田生命,TV_NHK,0.5
+明治安田生命,HOB_06,0.5
+明治安田生命,INCOME,0.5
+明治安田生命,AGE_20S,-1.0
+三菱地所,CINFO_01,2.5
+三菱地所,SCALE_01,2.5
+三菱地所,PREF_TOKYO,2.0
+三菱地所,JOB_OFFICE,2.0
+三菱地所,INCOME,2.0
+三菱地所,ASSETS,1.5
+三菱地所,HOME_OWN_MANSION,1.5
+三菱地所,WEB_STOCK,1.5
+三菱地所,WEB_NEWSPICKS,1.5
+三菱地所,PI_16,1.0
+三菱地所,RAIL_JR_EAST,1.0
+三菱地所,RAIL_TOKAIDO,1.0
+三菱地所,AGE,1.0
+三菱地所,TV_NHK,0.5
+三菱地所,AGE_20S,-1.0
+三菱地所,PREF_NORTH_KANTO,-1.5
+NTTドコモ,SEN_13,2.0
+NTTドコモ,AGE,1.5
+NTTドコモ,AGE_50S,1.5
+NTTドコモ,PI_54,1.5
+NTTドコモ,SEN_08,1.5
+NTTドコモ,SEN_05,1.5
+NTTドコモ,PSY_RF_PREV,1.0
+NTTドコモ,INCOME,1.0
+NTTドコモ,GOODS_23,1.0
+NTTドコモ,FAMILY_3GEN,0.5
+NTTドコモ,TV_TOTAL,0.5
+NTTドコモ,AGE_20S,-1.0
+NTTドコモ,PI_26,-1.0
+NTTドコモ,PS_26,-1.0
+NTTドコモ,SEN_01,-1.5
+NTTドコモ,PSY_REC_COMPARE,-0.5
+ワイモバイル,PI_26,3.0
+ワイモバイル,PS_26,2.5
+ワイモバイル,SEN_01,2.0
+ワイモバイル,SEN_02,1.5
+ワイモバイル,WEB_YAHOOSHOP,2.0
+ワイモバイル,PI_54,1.5
+ワイモバイル,PSY_REC_BARGAIN,1.0
+ワイモバイル,PSY_REC_COMPARE,1.0
+ワイモバイル,WEB_KAKAKU,1.0
+ワイモバイル,CINFO_05,1.0
+ワイモバイル,AGE_20S,0.5
+ワイモバイル,JOB_PARTTIME,0.5
+ワイモバイル,SEN_13,-1.0
+ワイモバイル,SEN_08,-1.0
+ワイモバイル,INCOME,-0.5
+NHK ONE,TV_NHK,3.0
+NHK ONE,WEB_NHKPLUS,3.0
+NHK ONE,AGE,1.5
+NHK ONE,AGE_50S,1.0
+NHK ONE,CINFO_03,1.5
+NHK ONE,SCALE_03,1.5
+NHK ONE,WEB_TVER,1.5
+NHK ONE,TV_TOTAL,1.5
+NHK ONE,HOB_16,1.0
+NHK ONE,PSY_NC_THINK,1.0
+NHK ONE,GOODS_32,0.5
+NHK ONE,WEB_NEWSPICKS,0.5
+NHK ONE,AGE_20S,-1.5
+NHK ONE,WEB_TIKTOK,-1.0

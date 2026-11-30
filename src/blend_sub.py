@@ -50,6 +50,8 @@ if __name__ == "__main__":
     ap.add_argument("--alpha_file", default=None, help="fit_level.py の出力(artifacts/ 内)。設問水準の alpha をここの値(再センタリング前の OOF から算出)で上書きする")
     ap.add_argument("--ref_tags", nargs="*", default=None,
                     help="設問水準の参照(非ランク構成の確率平均)だけを別の構成群から取る。tags と同じ並び・同じ数で渡す(設問内の並びは tags、水準は ref_tags)")
+    ap.add_argument("--norm_model_std", action="store_true",
+                    help="設問内相対 logit をモデル全体の標準偏差で割って揃えてから加重平均する(モデル間スケール差を解消)")
     a = ap.parse_args()
     if a.params_file:
         prm = json.loads((ART / a.params_file).read_text())
@@ -73,6 +75,12 @@ if __name__ == "__main__":
     bin_tags = a.lvl_tags if a.lvl_tags else [t for t in a.tags if t not in a.rank_tags]
     Z = logit(P)
     Zc = Z - Z.groupby(qids.values).transform("mean")               # 設問内相対 logit
+    if a.norm_model_std:
+        # ランク/二値/順序/NN 間で設問内 logit の分散が最大 1.7 倍違うため、モデル単位の std で揃えて平均する
+        m_stds = Zc.std(axis=0).replace(0, 1.0)
+        ref_std = float(m_stds[bin_tags].mean()) if bin_tags else float(m_stds.mean())
+        Zc = Zc.div(m_stds, axis=1) * ref_std
+        print("norm_model_std 適用: 元std=", m_stds.round(3).to_dict(), "基準std=", round(ref_std, 3))
     z = (Zc.values * w[None, :]).sum(1) / w.sum()
     if bin_tags:
         wb = np.ones(len(bin_tags)) if a.lvl_equal else np.array([w[a.tags.index(t)] for t in bin_tags])
@@ -107,6 +115,9 @@ if __name__ == "__main__":
     if a.resp:
         from resp_level import apply_test as apply_resp
         pred = apply_resp(pred, p["SampleID"], qids, a.resp)
+    import os
+    if os.environ.get("SAVE_PRED"):                                  # 単調変換前の確率を保存(lb_probe.py の入力)
+        pd.DataFrame({"RowID": sample["RowID"], "SampleID": p["SampleID"].values, "qid": qids.values, "p": pred}).to_parquet(os.environ["SAVE_PRED"], index=False)
     sub = pd.DataFrame({"RowID": sample["RowID"], "target": to_unit(pred)})
     out = ART / f"submission_{a.out_tag}.csv"
     sub.to_csv(out, index=False)

@@ -100,7 +100,8 @@ if LLM_VAR:
 
 @lru_cache(maxsize=None)
 def brand_table() -> pd.DataFrame:
-    b = pd.read_csv(CFG / "brand_attributes.csv").set_index("brand_name")
+    fname = os.environ.get("BRAND_ATTR_FILE", "brand_attributes.csv")
+    b = pd.read_csv(CFG / fname).set_index("brand_name")
     if LLM_RATE_COL != "llm_rate" and LLM_RATE_COL in b.columns:
         b["llm_rate"] = b[LLM_RATE_COL].fillna(b["llm_rate"])
     if EXT_FEATS:
@@ -129,6 +130,9 @@ def calibrated_rate(qinfo: pd.DataFrame, train_q: pd.DataFrame, exclude_self: bo
     if "brand_code" not in tq.columns:
         tq["brand_code"] = [q.split("_")[-1] for q in tq.index]
     qi = attach(qinfo.copy())
+    if os.environ.get("CAL_QTYPE_FIX", "0") == "1":
+        from features import QTYPE_FALLBACK
+        qi["qtype"] = qi["qtype"].map(lambda t: QTYPE_FALLBACK.get(t, t))
     types = sorted(tq["qtype"].unique())
 
     def design(df: pd.DataFrame) -> np.ndarray:
@@ -168,23 +172,31 @@ def _link_matrix() -> pd.DataFrame:
     main = load_main().set_index("SampleID")
     web = load_table("web").set_index("SampleID")
     src = main.join(web, rsuffix="_web")
-    from category_map import picat_values
+    from category_map import picat_values, pscat_values
     out = {}
     for c in src.columns:
         v = pd.to_numeric(src[c], errors="coerce")
         if c.startswith("PI_CAT_"):
             out[c] = picat_values(v.to_frame(c))[c]      # 既定は (4 − v)/3。CAT_SCALE=sem なら項目ごとの選択肢数に合わせる
+        elif c.startswith("PS_CAT_"):
+            out[c] = pscat_values(v.to_frame(c))[c]
         elif c.startswith("NET_Freq_"):
             out[c] = (7 - v) / 6          # 1=ほぼ毎日 … 7=利用していない
         elif c.startswith("CV_"):
             out[c] = (v - 1) / 4          # 1=利用していない … 5=週5回以上
+        elif c.startswith(("SP_", "DS_", "DP_")):
+            out[c] = v                    # 0/1 (利用有無)
         elif c.startswith("CHANNEL_"):
-            out[c] = 1 - (v - 1) / 6      # 1=ほとんど毎日 … 7(?)=利用しない。値域は粗くてよい
+            out[c] = 1 - (v - 1) / 6      # 1=ほとんど毎日 … 7=利用しない
         elif c.endswith("_MA"):
             out[c] = v                    # 0/1
     df = pd.DataFrame(out, index=src.index)
-    for s in range(1, 17):                # PI_Scale_CC → 11項目平均
-        cols = [x for x in main.columns if x.startswith(f"PI_Scale_{s:02d}_")]
+    scale_fix = os.environ.get("SCALE_FIX", "0") == "1"
+    for s in range(1, 17):                # PI_Scale_CC → SCALE_FIX=1 なら項目 1〜10 平均（項目 11 排他を除外）
+        if scale_fix:
+            cols = [f"PI_Scale_{s:02d}_{k:02d}_MX" for k in range(1, 11) if f"PI_Scale_{s:02d}_{k:02d}_MX" in main.columns]
+        else:
+            cols = [x for x in main.columns if x.startswith(f"PI_Scale_{s:02d}_")]
         df[f"PI_Scale_{s:02d}"] = main[cols].apply(pd.to_numeric, errors="coerce").mean(1)
     return df
 

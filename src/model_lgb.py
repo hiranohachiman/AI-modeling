@@ -87,7 +87,7 @@ def estimate_base_rate(qinfo: pd.DataFrame, train_q: pd.DataFrame, exclude_self:
 
 
 # ---------------------------------------------------------------- 特徴組み立て
-EXTRAS_ALL = ("catout", "attr", "type", "knnw", "knn10", "pscat", "cm", "fam", "knn1", "fillu", "lsim", "prof", "seg", "tight", "nousvd", "loo", "notype", "rel", "pinc", "inv", "udisc", "drv", "drvax", "pers", "pcat", "cinfo", "mag", "cinfolean", "ae", "aenolat", "indiv", "sty", "uhalf", "relfix", "scitem", "sessout", "ssr")
+EXTRAS_ALL = ("catout", "attr", "type", "knnw", "knn10", "pscat", "cm", "fam", "knn1", "fillu", "lsim", "prof", "seg", "tight", "nousvd", "loo", "notype", "rel", "pinc", "inv", "udisc", "drv", "drvax", "pers", "pcat", "cinfo", "mag", "cinfolean", "ae", "aenolat", "indiv", "indiv2", "indiv2c", "v3prof", "ept", "sty", "uhalf", "relfix", "scitem", "sessout", "ssr", "p2emb", "cmtarg")
 
 
 def fix_rel_reference(X: pd.DataFrame, Xtr: pd.DataFrame, n_base: int) -> pd.DataFrame:
@@ -309,6 +309,41 @@ def assemble(pairs: pd.DataFrame, qinfo: pd.DataFrame, train_qids: list[str], us
         I = indiv_features(pairs, qinfo)
         X = X.merge(I, on=["SampleID", "qid"], how="left")
         X["x_indiv_brel"] = X["x_indiv"] - X.groupby("qid")["x_indiv"].transform("mean")   # 同ブランド内の回答者間相対
+    if "indiv2" in extras:      # Phase 4: バグ修正 + WEB/路線/EV入り + 41精密カテゴリ版 LLM 個票予測 (Q-AUC +0.087!)
+        from llm_indiv_v2 import indiv_v2_features
+        I2 = indiv_v2_features(pairs, qinfo)
+        X = X.merge(I2, on=["SampleID", "qid"], how="left")
+        X["x_indiv2_brel"] = X["x_indiv2"] - X.groupby("qid")["x_indiv2"].transform("mean")
+    if "indiv2c" in extras:     # Phase 5: 属性制御済み Debiased Part-FE Removal 完了版 indiv2 (バッチバイアス完全除去!)
+        from indiv2_clean import indiv2_clean_features
+        I2C = indiv2_clean_features(pairs, qinfo)
+        X = X.merge(I2C, on=["SampleID", "qid"], how="left")
+        X["x_indiv2c_brel"] = X["x_indiv2c_z"] - X.groupby("qid")["x_indiv2c_z"].transform("mean")
+    if "v3prof" in extras:      # Phase 5 Breakthrough 1: 3-LLM合議 Super-Prof v3 (399項目 + Positive Covariance Diffusion!)
+        from super_prof_v3 import super_prof_v3_features
+        V3 = super_prof_v3_features(pairs, qinfo)
+        X = X.merge(V3, on=["SampleID", "qid"], how="left")
+        for c in ("x_v3_all", "x_v3_covdiff", "x_v3_covdiff2", "x_v3_pos"):
+            X[f"{c}_brel"] = (X[c] - X.groupby("qid")[c].transform("mean")).astype("float32")
+    if "ept" in extras:         # Phase 5 Breakthrough 1: Empirical Panel Transfer (2,494人パネル経由 Y_tr/BPS/1850 射影!)
+        from ept_zssm import ept_features
+        EP = ept_features(pairs, qinfo, train_qids, exclude_same_cat=xcat)
+        X = X.merge(EP, on=["SampleID", "qid"], how="left")
+        for c in ("x_ept_pi", "x_ept_bps", "x_ept_1850"):
+            X[f"{c}_brel"] = (X[c] - X.groupby("qid")[c].transform("mean")).astype("float32")
+    if "p2emb" in extras:       # Phase 2: 全 1,775 プロファイル(WEB 538 + MAG 132 + 路線/店舗/耐久財/心理 + 他ブランドPS 196)への ruri+e5 ゼロショット検索特徴
+        from p2_features import p2emb_features
+        k_cats = set(train_q["category"].dropna().astype(str).unique()) if train_q is not None else None
+        P2 = p2emb_features(pairs, qinfo, exclude_same_cat_ps=xcat, known_cats=k_cats)
+        X = X.merge(P2, on=["SampleID", "qid"], how="left")
+        for c in ("x_zs_top1", "x_zs_top3", "x_zs_top10", "x_zs_web5", "x_zs_noncat5", "x_zs_ps5"):
+            X[f"{c}_rel"] = (X[c] - X.groupby("SampleID")[c].transform("mean")).astype("float32")
+    if "cmtarg" in extras:      # Phase 2: 調査日前 CM 接触 + LOO バイアス除去済み CM ターゲット層プロファイル重心親和度
+        from p2_features import cmtarg_features
+        CMT = cmtarg_features(pairs)
+        X = X.merge(CMT, on=["SampleID", "qid"], how="left")
+        for c in ("x_aud_cos_full", "x_aud_cos_cat", "x_cm_pre_log"):
+            X[f"{c}_rel"] = (X[c] - X.groupby("SampleID")[c].transform("mean")).astype("float32")
     if "pcat" in extras:        # LLM ペルソナによる「同カテゴリ内のブランド順位」(+1 最上位 … -1 最下位)。カテゴリ水準を含まない純粋なブランド選好
         from persona import persona_features
         P = persona_features(pairs, qinfo, source="rank")
@@ -737,8 +772,17 @@ def recenter(pred: np.ndarray, qids: pd.Series, base: pd.Series, alpha: float, r
 def base_rates(tr_q: pd.DataFrame, va_q: pd.DataFrame, use_brand: bool, xcat_train: bool = False
                ) -> tuple[pd.Series, pd.Series]:
     """(学習側, 検証/テスト側) のベース率推定。学習側は常に自ブランド抜き(本番と同条件)。
-    use_brand=True なら llm_rate を校正したものを使う。xcat_train=True は学習側で同カテゴリも抜く。"""
+    use_brand=True なら llm_rate を校正したものを使う。xcat_train=True は学習側で同カテゴリも抜く。
+    BASE_RATE_MODE=simple_v1 / phys_v1 / phys_blend で CAL_FEATS 過適合交互作用を撤去したクリーン校正を使用。"""
     if use_brand:
+        bmode = os.environ.get("BASE_RATE_MODE", "")
+        if bmode in ("simple_v1", "phys_v1", "phys_blend"):
+            from base_rate_v3 import calibrated_base_v3
+            from brand_features import calibrated_rate
+            # 学習側はブランド抜き LOO、検証/テスト側は全学習ブランドから物理校正
+            b_tr = calibrated_rate(tr_q, tr_q, exclude_self=True, exclude_cat=xcat_train)
+            b_va = calibrated_base_v3(va_q, tr_q, mode=bmode)
+            return b_tr, b_va
         from brand_features import calibrated_rate
         return (calibrated_rate(tr_q, tr_q, exclude_self=True, exclude_cat=xcat_train), calibrated_rate(va_q, tr_q))
     return estimate_base_rate(tr_q, tr_q, exclude_self=True), estimate_base_rate(va_q, tr_q)

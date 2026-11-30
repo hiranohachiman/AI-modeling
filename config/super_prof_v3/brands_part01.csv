@@ -1,0 +1,40 @@
+brand,split,category,qtype
+エクシブ,test,antifungal,buy
+洋服の青山,test,apparel,visit
+エリクシールホワイトクリアエフェクトマスク,test,beauty,buy
+シナールLホワイトエクシアプレミアム2000,test,beauty_supplement,buy
+金麦,test,beer,buy
+トヨタ自動車,test,car_maker,favor
+ファンタ,test,carbonated,buy
+クラフトボスシリーズ,test,coffee,buy
+消臭元,test,deodorizer,buy
+家庭教師のトライ,test,education,use
+ドミノ・ピザ,test,fast_food,use
+綾鷹濃い抹茶ラテ,test,green_tea,buy
+プラウド,test,housing,interest
+PLUSカルピス睡眠・腸活ケア,test,lactic,buy
+アタック,test,laundry,buy
+アコム,test,loan,loan
+シュミテクト,test,oral_care,buy
+東海旅客鉄道,test,railway,favor
+サントリー天然水SPARKLING／レモン,test,sparkling_water,buy
+サロンパス,test,topical_analgesic,buy
+パテックス,test,topical_analgesic,buy
+ロキソニンEXテープ,test,topical_analgesic,buy
+トリバゴ,test,travel,use
+Panasonic ドラム式洗濯機,train,appliance,buy
+東芝 タテ型洗濯機,train,appliance,buy
+楽天銀行,train,bank,account
+トランシーノ 薬用メラノシグナルエッセンス,train,beauty,buy
+ランコム ジェニフィック アルティメ セラム,train,beauty,buy
+午後の紅茶 ミルクティー,train,beverage,buy
+Slack,train,biz_tool,use
+スバル,train,car_maker,car_maker
+N BOX,train,car_model,car_model
+menu,train,delivery,use
+タウンワーク,train,job,use
+第一生命,train,life_insurance,favor
+住友不動産,train,real_estate,corp_aware
+SoftBank,train,telecom,contract
+楽天モバイル,train,telecom,contract
+Netflix,train,video,use

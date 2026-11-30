@@ -1,0 +1,232 @@
+brand,split,category,qtype
+十六茶,train,beverage,buy
+アフラック,train,life_insurance,favor
+住友生命,train,life_insurance,favor
+第一生命,train,life_insurance,favor
+日本生命,train,life_insurance,favor
+明治安田生命,train,life_insurance,favor
+PayPay,train,payment,use
+ドクターシーラボ アクアコラーゲンゲル エンリッチリフトEX,train,beauty,buy
+d払い,train,payment,use
+資生堂 ザ・コラーゲン,train,beauty,buy
+りそな銀行,train,bank,account
+三井住友銀行,train,bank,account
+三菱UFJ銀行,train,bank,account
+楽天銀行,train,bank,account
+SUUMO,train,housing_info,use
+LIFULL HOME'S,train,housing_info,use
+いい部屋ネット,train,housing_info,use
+アクサのダイレクト自動車保険,train,car_insurance,favor
+ソニー損保の自動車保険,train,car_insurance,favor
+スカパー！,train,video,subscribe
+N BOX,train,car_model,car_model
+インディード,train,job,use
+タウンワーク,train,job,use
+マイナビバイト,train,job,use
+ハスラー,train,car_model,car_model
+au PAY,train,payment,use
+午後の紅茶 ミルクティー,train,beverage,buy
+タント,train,car_model,car_model
+NTTドコモ,train,telecom,contract
+SoftBank,train,telecom,contract
+au,train,telecom,contract
+Zoom,train,biz_tool,use
+Google Meet,train,biz_tool,use
+Microsoft Teams,train,biz_tool,use
+Slack,train,biz_tool,use
+Chatwork,train,biz_tool,use
+LINE WORKS,train,biz_tool,use
+Mattermost,train,biz_tool,use
+Webex,train,biz_tool,use
+Panasonic 冷蔵庫,train,appliance,buy
+三菱電機 冷蔵庫,train,appliance,buy
+東芝 冷蔵庫,train,appliance,buy
+日立 冷蔵庫,train,appliance,buy
+Panasonic タテ型洗濯機,train,appliance,buy
+東芝 タテ型洗濯機,train,appliance,buy
+アイリスオーヤマ タテ型洗濯機,train,appliance,buy
+Panasonic ドラム式洗濯機,train,appliance,buy
+東芝 ドラム式洗濯機,train,appliance,buy
+アイリスオーヤマ ドラム式洗濯機,train,appliance,buy
+Uber Eats,train,delivery,use
+出前館,train,delivery,use
+menu,train,delivery,use
+楽天モバイル,train,telecom,contract
+UQ mobile,train,telecom,contract
+ワイモバイル,train,telecom,contract
+ahamo,train,telecom,use
+povo,train,telecom,use
+LINEMO,train,telecom,use
+ＳＯＭＰＯダイレクト損害保険の自動車保険,train,car_insurance,favor
+Hulu,train,video,subscribe
+タフト,train,car_model,car_model
+スペーシア,train,car_model,car_model
+パーフェクトワン 薬用リンクルストレッチジェル,train,beauty,buy
+デコルテ リポソーム アドバンスト リペアセラム,train,beauty,buy
+トランシーノ ホワイトCプレミアム,train,beauty,buy
+トランシーノ 薬用メラノシグナルエッセンス,train,beauty,buy
+Lemino,train,video,subscribe
+大正製薬 アルフェ,train,beauty,buy
+ハイチオール ホワイティア プレミアム,train,beauty,buy
+アサヒ おいしい水,train,beverage,buy
+TVer,train,video,use
+ABEMA,train,video,use
+Netflix,train,video,use
+Amazonプライム・ビデオ,train,video,use
+プリオール 薬用うるおい美リフトゲル,train,beauty,buy
+ランコム ジェニフィック アルティメ セラム,train,beauty,buy
+HAKU メラノフォーカスIV,train,beauty,buy
+明治　アミノコラーゲン,train,beauty,buy
+SHISEIDO アルティミューン パワライジング セラム,train,beauty,buy
+三菱自動車,train,car_maker,car_maker
+トヨタ,train,car_maker,car_maker
+日産,train,car_maker,car_maker
+ホンダ,train,car_maker,car_maker
+マツダ,train,car_maker,car_maker
+スバル,train,car_maker,car_maker
+ONE BY KOSE メラノショット W / メラノショット P,train,beauty,buy
+ホワイトロジスト ネオジェネシス ブライトニング コンセントレイト/クロノジェネシス ブライトニング コンセントレイト,train,beauty,buy
+NHK ONE,train,video,use
+三井不動産,train,real_estate,corp_aware
+三菱地所,train,real_estate,corp_aware
+住友不動産,train,real_estate,corp_aware
+森ビル,train,real_estate,corp_aware
+野村不動産,train,real_estate,corp_aware
+東急不動産,train,real_estate,corp_aware
+サロンパス,test,topical_analgesic,buy
+トクホン,test,topical_analgesic,buy
+ロイヒつぼ膏,test,topical_analgesic,buy
+のびのびサロンシップ,test,topical_analgesic,buy
+パテックス,test,topical_analgesic,buy
+ハリックス,test,topical_analgesic,buy
+第3類パップ剤（プライベートブランド）,test,topical_analgesic,buy
+フェイタス5.0,test,topical_analgesic,buy
+フェイタスZαジクサス,test,topical_analgesic,buy
+バンテリンコーワパットEX,test,topical_analgesic,buy
+ボルタレンEX/ACαテープ,test,topical_analgesic,buy
+ロキソニンSテープ,test,topical_analgesic,buy
+ロキソニンEXテープ,test,topical_analgesic,buy
+ロキソプロフェン系のテープ剤（プライベートブランド）,test,topical_analgesic,buy
+エアーサロンパス,test,topical_analgesic,buy
+バンテリンコーワエアロゲルEX,test,topical_analgesic,buy
+トクホンダッシュエアロ,test,topical_analgesic,buy
+サロメチール・ゾル,test,topical_analgesic,buy
+ボルタレンEXスプレー,test,topical_analgesic,buy
+ブテナロックＶα,test,antifungal,buy
+ダマリンL,test,antifungal,buy
+エクシブ,test,antifungal,buy
+ピロエースW,test,antifungal,buy
+アリエール,test,laundry,buy
+アタック,test,laundry,buy
+トップ,test,laundry,buy
+献血,test,blood_donation,do
+プリオール薬用リンクル美コルセットゲルn,test,beauty,buy
+颯,test,green_tea,buy
+お～いお茶,test,green_tea,buy
+伊右衛門,test,green_tea,buy
+綾鷹,test,green_tea,buy
+生茶,test,green_tea,buy
+ワンダ（クリアブラック/ロイヤルラテ）,test,coffee,buy
+ジョージアジャパンクラフトマン,test,coffee,buy
+クラフトボス,test,coffee,buy
+FIREONEDAY,test,coffee,buy
+COSTA,test,coffee,buy
+午後の紅茶シリーズ,test,black_tea,buy
+三ツ矢シリーズ,test,carbonated,buy
+い・ろ・は・す天然水,test,water,buy
+サントリー天然水,test,water,buy
+サントリー天然水きりっと果実,test,juice,buy
+クリスタルガイザー,test,water,buy
+ヤクルト1000、Y1000,test,lactic,buy
+PLUSカルピスシリーズ,test,lactic,buy
+明治プロビオヨーグルトR-1,test,lactic,buy
+キリンプラズマ乳酸菌シリーズ,test,lactic,buy
+キリンおいしい免疫ケア,test,lactic,buy
+ピルクルミラクルケア,test,lactic,buy
+PLUSカルピス睡眠・腸活ケア,test,lactic,buy
+PLUSカルピス免疫サポート,test,lactic,buy
+カルピスシリーズ,test,calpis,buy
+クラフトボスシリーズ,test,coffee,buy
+爽健美茶,test,barley_tea,buy
+やかんの麦茶,test,barley_tea,buy
+グリーンダカラやさしい麦茶,test,barley_tea,buy
+ウィルキンソンタンサン,test,sparkling_water,buy
+伊賀の天然水強炭酸水,test,sparkling_water,buy
+サントリー天然水SPARKLING／レモン,test,sparkling_water,buy
+セブンプレミアム強炭酸水,test,sparkling_water,buy
+CRYSTALSPARK,test,sparkling_water,buy
+三ツ矢サイダー,test,carbonated,buy
+コカ・コーラ,test,carbonated,buy
+C.C.レモン,test,carbonated,buy
+ファンタ,test,carbonated,buy
+CALPIS濃いめ,test,calpis,buy
+ジョージアカフェラテ,test,coffee,buy
+綾鷹濃い抹茶ラテ,test,green_tea,buy
+カルピスウォーター,test,calpis,buy
+アリナミンEXプラス,test,otc_vitamin,buy
+チョコラBB,test,otc_vitamin,buy
+サカイ引越センター,test,moving,use
+アート引越センター,test,moving,use
+アリさんマークの引越社,test,moving,use
+日本通運（日通）の引越サービス,test,moving,use
+スーパードライ,test,beer,buy
+本麒麟,test,beer,buy
+金麦,test,beer,buy
+一番搾り,test,beer,buy
+フィット,test,car_model,car_model
+リーフ,test,car_model,car_model
+セレナ,test,car_model,car_model
+トラベルコ,test,travel,use
+エクスペディア,test,travel,use
+ホテルズドットコム,test,travel,use
+トリバゴ,test,travel,use
+プロミス,test,loan,loan
+アコム,test,loan,loan
+アイフル,test,loan,loan
+＋ｔｍｒ（プラストゥモロー）のインバスシリーズ,test,haircare,buy
+プリュスオーのインバスシリーズ,test,haircare,buy
+THEANSWERのインバスシリーズ,test,haircare,buy
+ファブリーズ,test,deodorizer,buy
+リセッシュ,test,deodorizer,buy
+消臭力,test,deodorizer,buy
+消臭元,test,deodorizer,buy
+ポリデント,test,oral_care,buy
+シュミテクト,test,oral_care,buy
+マクドナルド,test,fast_food,use
+ケンタッキーフライドチキン,test,fast_food,use
+ドミノ・ピザ,test,fast_food,use
+プラウド,test,housing,interest
+ヘーベルハウス,test,housing,interest
+UR賃貸住宅,test,housing,interest
+三井のリハウス,test,housing,interest
+ユニクロ,test,apparel,visit
+洋服の青山,test,apparel,visit
+AOKI,test,apparel,visit
+みずほ銀行,test,bank,account
+丸亀製麺,test,restaurant,use
+ガスト,test,restaurant,use
+サイゼリヤ,test,restaurant,use
+レノア,test,fabric_softener,buy
+フレアフレグランス,test,fabric_softener,buy
+ソフラン,test,fabric_softener,buy
+進研ゼミ,test,education,use
+家庭教師のトライ,test,education,use
+こどもちゃれんじ,test,education,use
+ユーキャン,test,education,favor
+トヨタ自動車,test,car_maker,favor
+東海旅客鉄道,test,railway,favor
+京浜急行電鉄,test,railway,favor
+東日本旅客鉄道,test,railway,favor
+TheCHOYA,test,liquor,buy
+サントリージャパニーズジン翠（SUI）,test,liquor,buy
+スタディサプリENGLISH,test,education,use
+DMM英会話,test,education,use
+トランシーノEX,test,beauty_supplement,buy
+ハイチオールCプラス2,test,beauty_supplement,buy
+シナールLホワイトエクシアプレミアム2000,test,beauty_supplement,buy
+アサヒパーフェクトアスタコラーゲン,test,beauty_supplement,buy
+エーザイチョコラBBリッチセラミド,test,beauty_supplement,buy
+トランシーノ薬用ブライトニングフェイシャルマスク,test,beauty,buy
+ONEBYKOSEメラノショットWマスク,test,beauty,buy
+エリクシールホワイトクリアエフェクトマスク,test,beauty,buy
+クリアターンごめんね素肌マスク,test,beauty,buy

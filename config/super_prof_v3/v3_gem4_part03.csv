@@ -1,0 +1,736 @@
+brand,item,weight
+ピロエースW,SYM_27,3.0
+ピロエースW,SCALE_14,2.5
+ピロエースW,CINFO_14,2.0
+ピロエースW,FEMALE,-2.0
+ピロエースW,AGE,2.0
+ピロエースW,AGE_20S,-2.0
+ピロエースW,AGE_50S,1.5
+ピロエースW,AGE_40S,1.0
+ピロエースW,STORE_DRUG_USER,1.5
+ピロエースW,CH_04,1.5
+ピロエースW,SYM_25,1.5
+ピロエースW,JOB_HOMEMAKER,-1.5
+ピロエースW,JOB_OFFICE,1.0
+ピロエースW,PSY_REC_FRUGAL,-1.5
+ピロエースW,SEN_08,1.0
+ピロエースW,PS_49,1.0
+ピロエースW,TV_COMMERCIAL,0.5
+やかんの麦茶,PI_35,3.0
+やかんの麦茶,PS_35,3.0
+やかんの麦茶,SCALE_08,2.5
+やかんの麦茶,CINFO_08,1.5
+やかんの麦茶,STORE_CONV_ALL,1.5
+やかんの麦茶,CH_01,1.5
+やかんの麦茶,CH_03,1.5
+やかんの麦茶,PI_37,1.5
+やかんの麦茶,WITH_KIDS,1.5
+やかんの麦茶,PSY_REC_AD,1.5
+やかんの麦茶,TV_COMMERCIAL,1.0
+やかんの麦茶,PS_37,1.0
+やかんの麦茶,STORE_SUPER_USER,1.0
+やかんの麦茶,SEN_09,1.0
+やかんの麦茶,MARRIED,1.0
+やかんの麦茶,PSY_REC_FRUGAL,-2.0
+やかんの麦茶,JOB_NONE,-1.0
+やかんの麦茶,SINGLE,-0.5
+トランシーノ薬用ブライトニングフェイシャルマスク,FEMALE,3.0
+トランシーノ薬用ブライトニングフェイシャルマスク,PI_10,3.0
+トランシーノ薬用ブライトニングフェイシャルマスク,PS_10,3.0
+トランシーノ薬用ブライトニングフェイシャルマスク,SCALE_12,3.0
+トランシーノ薬用ブライトニングフェイシャルマスク,CINFO_12,2.5
+トランシーノ薬用ブライトニングフェイシャルマスク,SYM_14,2.5
+トランシーノ薬用ブライトニングフェイシャルマスク,PI_12,2.5
+トランシーノ薬用ブライトニングフェイシャルマスク,WEB_COSME,2.5
+トランシーノ薬用ブライトニングフェイシャルマスク,PS_12,2.0
+トランシーノ薬用ブライトニングフェイシャルマスク,WEB_WOMAN_CNT,2.0
+トランシーノ薬用ブライトニングフェイシャルマスク,STORE_DRUG_USER,1.5
+トランシーノ薬用ブライトニングフェイシャルマスク,CH_04,1.5
+トランシーノ薬用ブライトニングフェイシャルマスク,WEB_IG,1.5
+トランシーノ薬用ブライトニングフェイシャルマスク,PI_11,1.5
+トランシーノ薬用ブライトニングフェイシャルマスク,AGE_40S,1.5
+トランシーノ薬用ブライトニングフェイシャルマスク,AGE_30S,1.0
+トランシーノ薬用ブライトニングフェイシャルマスク,SEN_03,1.0
+トランシーノ薬用ブライトニングフェイシャルマスク,PSY_REC_FRUGAL,-2.0
+トランシーノ薬用ブライトニングフェイシャルマスク,SEN_01,-1.0
+ハイチオールCプラス2,PI_53,3.0
+ハイチオールCプラス2,PS_53,3.0
+ハイチオールCプラス2,SYM_14,3.0
+ハイチオールCプラス2,FEMALE,2.5
+ハイチオールCプラス2,PI_52,2.5
+ハイチオールCプラス2,SCALE_14,2.5
+ハイチオールCプラス2,CINFO_14,2.0
+ハイチオールCプラス2,PS_52,2.0
+ハイチオールCプラス2,PI_06,2.0
+ハイチオールCプラス2,SYM_21,2.0
+ハイチオールCプラス2,SCALE_10,2.0
+ハイチオールCプラス2,SCALE_12,2.0
+ハイチオールCプラス2,CH_04,1.5
+ハイチオールCプラス2,STORE_DRUG_USER,1.5
+ハイチオールCプラス2,PI_10,1.5
+ハイチオールCプラス2,WEB_COSME,1.5
+ハイチオールCプラス2,PSY_REC_AD,1.0
+ハイチオールCプラス2,PSY_REC_FRUGAL,-2.0
+ハイチオールCプラス2,SEN_01,-1.0
+献血,HOB_30,3.0
+献血,SYM_11,-3.0
+献血,FEMALE,-2.0
+献血,SEN_17,2.0
+献血,HOB_01,1.5
+献血,JOB_OFFICE,1.5
+献血,JOB_STUDENT,1.5
+献血,RAIL_ANY_CNT,1.5
+献血,PSY_RF_PROMO,1.5
+献血,SYM_12,-1.5
+献血,SYM_24,-1.5
+献血,SYM_21,-1.5
+献血,PSY_NC_THINK,1.0
+献血,TV_NHK,1.0
+献血,SYM_10,-1.0
+献血,JOB_HOMEMAKER,-1.0
+献血,PSY_RF_PREV,-1.0
+フィット,PI_13,3.0
+フィット,PS_13,2.5
+フィット,SCALE_15,2.5
+フィット,GOODS2_02,2.5
+フィット,GOODS2_03,2.0
+フィット,CINFO_15,2.0
+フィット,GOODS_02,2.0
+フィット,GOODS_03,2.0
+フィット,HOB_28,2.0
+フィット,GOODS2_04,1.5
+フィット,GOODS_05,1.5
+フィット,PREF_NORTH_KANTO,1.5
+フィット,MARRIED,1.0
+フィット,HOME_OWN_HOUSE,1.0
+フィット,SEN_02,1.0
+フィット,SINGLE,-1.5
+フィット,PSY_REC_FRUGAL,-1.5
+フィット,PREF_TOKYO,-1.0
+フィット,JOB_NONE,-1.0
+三ツ矢シリーズ,PI_31,3.0
+三ツ矢シリーズ,PS_31,3.0
+三ツ矢シリーズ,SCALE_08,2.5
+三ツ矢シリーズ,CINFO_08,1.5
+三ツ矢シリーズ,PI_39,1.5
+三ツ矢シリーズ,PS_39,1.5
+三ツ矢シリーズ,CH_01,1.5
+三ツ矢シリーズ,STORE_CONV_ALL,1.5
+三ツ矢シリーズ,CH_03,1.5
+三ツ矢シリーズ,WITH_KIDS,1.5
+三ツ矢シリーズ,CHILD_7_12,1.0
+三ツ矢シリーズ,PI_56,1.0
+三ツ矢シリーズ,PSY_REC_AD,1.0
+三ツ矢シリーズ,TV_COMMERCIAL,1.0
+三ツ矢シリーズ,PSY_REC_FRUGAL,-2.0
+三ツ矢シリーズ,SYM_24,-1.5
+三ツ矢シリーズ,AGE,-1.0
+三ツ矢シリーズ,AGE_50S,-1.0
+ジョージアジャパンクラフトマン,PI_32,3.0
+ジョージアジャパンクラフトマン,PS_32,3.0
+ジョージアジャパンクラフトマン,PI_34,2.5
+ジョージアジャパンクラフトマン,PS_34,2.5
+ジョージアジャパンクラフトマン,SCALE_08,2.5
+ジョージアジャパンクラフトマン,CH_01,2.0
+ジョージアジャパンクラフトマン,STORE_CONV_ALL,2.0
+ジョージアジャパンクラフトマン,CINFO_08,1.5
+ジョージアジャパンクラフトマン,JOB_OFFICE,1.5
+ジョージアジャパンクラフトマン,STORE_SEVEN,1.0
+ジョージアジャパンクラフトマン,CH_03,1.0
+ジョージアジャパンクラフトマン,HOB_28,1.0
+ジョージアジャパンクラフトマン,SEN_09,1.0
+ジョージアジャパンクラフトマン,PSY_REC_AD,1.0
+ジョージアジャパンクラフトマン,PSY_REC_FRUGAL,-2.0
+ジョージアジャパンクラフトマン,JOB_HOMEMAKER,-1.5
+ジョージアジャパンクラフトマン,JOB_NONE,-1.5
+ジョージアジャパンクラフトマン,FEMALE,-1.0
+DMM英会話,PI_23,3.0
+DMM英会話,PS_23,2.5
+DMM英会話,PI_19,2.5
+DMM英会話,HOB_27,2.0
+DMM英会話,PSY_NC_THINK,2.0
+DMM英会話,PSY_RF_PROMO,2.0
+DMM英会話,JOB_OFFICE,1.5
+DMM英会話,JOB_STUDENT,1.5
+DMM英会話,PS_19,1.5
+DMM英会話,WEB_NEWSPICKS,1.5
+DMM英会話,CINFO_04,1.5
+DMM英会話,INNOVATOR,1.5
+DMM英会話,INCOME,1.5
+DMM英会話,AGE_20S,1.5
+DMM英会話,SEN_25,1.0
+DMM英会話,PSY_REC_FRUGAL,-2.0
+DMM英会話,AGE,-1.5
+DMM英会話,AGE_50S,-1.5
+DMM英会話,JOB_NONE,-1.5
+ソフラン,PI_08,3.0
+ソフラン,PS_08,3.0
+ソフラン,FEMALE,2.5
+ソフラン,CH_04,2.0
+ソフラン,STORE_DRUG_USER,2.0
+ソフラン,CH_03,2.0
+ソフラン,MARRIED,2.0
+ソフラン,WITH_KIDS,2.0
+ソフラン,SINGLE,-2.0
+ソフラン,STORE_SUPER_USER,1.5
+ソフラン,HAS_CHILD,1.5
+ソフラン,JOB_HOMEMAKER,1.5
+ソフラン,PSY_REC_AD,1.5
+ソフラン,PSY_REC_FRUGAL,-1.5
+ソフラン,JOB_STUDENT,-1.5
+ソフラン,STORE_DRUG_CNT,1.0
+ソフラン,PSY_REC_BARGAIN,1.0
+ソフラン,TV_COMMERCIAL,1.0
+ソフラン,SEN_08,1.0
+お～いお茶,PI_35,3.0
+お～いお茶,PS_35,3.0
+お～いお茶,SCALE_08,2.5
+お～いお茶,CH_01,2.0
+お～いお茶,STORE_CONV_ALL,2.0
+お～いお茶,CINFO_08,1.5
+お～いお茶,CH_03,1.5
+お～いお茶,PI_37,1.5
+お～いお茶,SEN_08,1.5
+お～いお茶,PS_37,1.0
+お～いお茶,PI_02,1.0
+お～いお茶,STORE_SUPER_USER,1.0
+お～いお茶,AGE,1.0
+お～いお茶,JOB_OFFICE,1.0
+お～いお茶,SEN_05,1.0
+お～いお茶,PSY_REC_AD,1.0
+お～いお茶,PSY_REC_FRUGAL,-2.0
+お～いお茶,JOB_NONE,-1.0
+THEANSWERのインバスシリーズ,FEMALE,3.0
+THEANSWERのインバスシリーズ,PI_09,3.0
+THEANSWERのインバスシリーズ,PS_09,3.0
+THEANSWERのインバスシリーズ,SCALE_13,3.0
+THEANSWERのインバスシリーズ,CINFO_13,2.5
+THEANSWERのインバスシリーズ,WEB_COSME,2.5
+THEANSWERのインバスシリーズ,WEB_WOMAN_CNT,2.0
+THEANSWERのインバスシリーズ,WEB_IG,2.0
+THEANSWERのインバスシリーズ,SCALE_12,2.0
+THEANSWERのインバスシリーズ,PI_10,2.0
+THEANSWERのインバスシリーズ,INNOVATOR,2.0
+THEANSWERのインバスシリーズ,PSY_REC_TREND,1.5
+THEANSWERのインバスシリーズ,SEN_03,1.5
+THEANSWERのインバスシリーズ,SEN_10,1.5
+THEANSWERのインバスシリーズ,AGE_30S,1.5
+THEANSWERのインバスシリーズ,STORE_DRUG_USER,1.0
+THEANSWERのインバスシリーズ,PSY_REC_FRUGAL,-2.5
+THEANSWERのインバスシリーズ,SEN_01,-2.0
+THEANSWERのインバスシリーズ,AGE_50S,-1.0
+三井のリハウス,SCALE_01,3.0
+三井のリハウス,CINFO_01,3.0
+三井のリハウス,INCOME,2.5
+三井のリハウス,ASSETS,2.5
+三井のリハウス,PI_16,2.0
+三井のリハウス,HOME_OWN_MANSION,2.0
+三井のリハウス,MARRIED,2.0
+三井のリハウス,HOME_OWN_HOUSE,1.5
+三井のリハウス,HOME_MORTGAGE,1.5
+三井のリハウス,PS_16,1.5
+三井のリハウス,SEN_08,1.5
+三井のリハウス,SEN_04,1.5
+三井のリハウス,PREF_TOKYO,1.0
+三井のリハウス,JOB_STUDENT,-2.5
+三井のリハウス,JOB_NONE,-2.0
+三井のリハウス,AGE_20S,-1.5
+三井のリハウス,SINGLE,-1.5
+三井のリハウス,PSY_REC_FRUGAL,-1.5
+キリンプラズマ乳酸菌シリーズ,PI_02,3.0
+キリンプラズマ乳酸菌シリーズ,PS_02,3.0
+キリンプラズマ乳酸菌シリーズ,PI_43,2.5
+キリンプラズマ乳酸菌シリーズ,PS_43,2.5
+キリンプラズマ乳酸菌シリーズ,SCALE_10,2.5
+キリンプラズマ乳酸菌シリーズ,SYM_20,2.5
+キリンプラズマ乳酸菌シリーズ,CINFO_10,2.0
+キリンプラズマ乳酸菌シリーズ,SCALE_08,2.0
+キリンプラズマ乳酸菌シリーズ,PI_06,2.0
+キリンプラズマ乳酸菌シリーズ,PI_04,2.0
+キリンプラズマ乳酸菌シリーズ,SYM_21,1.5
+キリンプラズマ乳酸菌シリーズ,CH_03,1.5
+キリンプラズマ乳酸菌シリーズ,WITH_KIDS,1.5
+キリンプラズマ乳酸菌シリーズ,SEN_18,1.5
+キリンプラズマ乳酸菌シリーズ,PI_40,1.5
+キリンプラズマ乳酸菌シリーズ,PSY_REC_AD,1.0
+キリンプラズマ乳酸菌シリーズ,AGE,1.0
+キリンプラズマ乳酸菌シリーズ,PSY_REC_FRUGAL,-2.0
+キリンプラズマ乳酸菌シリーズ,SEN_01,-1.5
+トップ,PI_08,3.0
+トップ,PS_08,3.0
+トップ,CH_04,2.0
+トップ,STORE_DRUG_USER,2.0
+トップ,CH_03,2.0
+トップ,FEMALE,2.0
+トップ,MARRIED,2.0
+トップ,WITH_KIDS,2.0
+トップ,STORE_SUPER_USER,1.5
+トップ,HAS_CHILD,1.5
+トップ,JOB_HOMEMAKER,1.5
+トップ,SEN_08,1.5
+トップ,SINGLE,-1.5
+トップ,JOB_STUDENT,-1.5
+トップ,PSY_REC_FRUGAL,-1.5
+トップ,PSY_REC_BARGAIN,1.0
+トップ,PSY_REC_AD,1.0
+トップ,GOODS_07,1.0
+アリさんマークの引越社,PI_14,3.0
+アリさんマークの引越社,SCALE_01,3.0
+アリさんマークの引越社,HOME_OWN_HOUSE,-3.0
+アリさんマークの引越社,CINFO_01,2.5
+アリさんマークの引越社,PS_14,2.5
+アリさんマークの引越社,HOME_RENT_PRIV,2.5
+アリさんマークの引越社,AGE_50S,-2.5
+アリさんマークの引越社,AGE,-2.0
+アリさんマークの引越社,AGE_20S,2.0
+アリさんマークの引越社,HOME_OWN_MANSION,-2.0
+アリさんマークの引越社,AGE_30S,1.5
+アリさんマークの引越社,HOME_RENT_PUBLIC,1.5
+アリさんマークの引越社,CINFO_04,1.5
+アリさんマークの引越社,PSY_REC_AD,1.5
+アリさんマークの引越社,HOME_MORTGAGE,-1.5
+アリさんマークの引越社,PSY_REC_FRUGAL,-1.5
+アリさんマークの引越社,PSY_REC_COMPARE,1.0
+アリさんマークの引越社,TV_COMMERCIAL,1.0
+アリさんマークの引越社,SCALE_04,1.0
+アリナミンEXプラス,PI_53,3.0
+アリナミンEXプラス,PS_53,3.0
+アリナミンEXプラス,SYM_02,2.5
+アリナミンEXプラス,SYM_04,2.5
+アリナミンEXプラス,SYM_05,2.5
+アリナミンEXプラス,SCALE_14,2.5
+アリナミンEXプラス,CINFO_14,2.0
+アリナミンEXプラス,SYM_21,2.0
+アリナミンEXプラス,PI_52,2.0
+アリナミンEXプラス,AGE,2.0
+アリナミンEXプラス,AGE_20S,-2.0
+アリナミンEXプラス,PSY_REC_FRUGAL,-2.0
+アリナミンEXプラス,PS_52,1.5
+アリナミンEXプラス,PI_47,1.5
+アリナミンEXプラス,SYM_06,1.5
+アリナミンEXプラス,CH_04,1.5
+アリナミンEXプラス,STORE_DRUG_USER,1.5
+アリナミンEXプラス,AGE_50S,1.5
+アリナミンEXプラス,SEN_01,-1.5
+アリナミンEXプラス,SEN_08,1.0
+サイゼリヤ,SCALE_11,3.0
+サイゼリヤ,CH_13,3.0
+サイゼリヤ,CINFO_11,2.5
+サイゼリヤ,HOB_21,2.0
+サイゼリヤ,SEN_01,2.0
+サイゼリヤ,JOB_STUDENT,2.0
+サイゼリヤ,WEB_TABELOG,1.5
+サイゼリヤ,WEB_HOTPEPPER,1.5
+サイゼリヤ,CH_06,1.5
+サイゼリヤ,PSY_REC_BARGAIN,1.5
+サイゼリヤ,AGE_20S,1.5
+サイゼリヤ,WITH_KIDS,1.5
+サイゼリヤ,AGE,-1.5
+サイゼリヤ,AGE_50S,-1.5
+サイゼリヤ,PSY_REC_FRUGAL,-1.5
+サイゼリヤ,WEB_GURUNAVI,1.0
+サイゼリヤ,CHILD_13_18,1.0
+サイゼリヤ,SEN_02,1.0
+サイゼリヤ,SEN_03,-1.0
+伊賀の天然水強炭酸水,PI_31,3.0
+伊賀の天然水強炭酸水,PS_31,3.0
+伊賀の天然水強炭酸水,PI_37,2.5
+伊賀の天然水強炭酸水,PS_37,2.5
+伊賀の天然水強炭酸水,SCALE_08,2.5
+伊賀の天然水強炭酸水,SEN_01,2.0
+伊賀の天然水強炭酸水,CINFO_08,1.5
+伊賀の天然水強炭酸水,PSY_REC_BARGAIN,1.5
+伊賀の天然水強炭酸水,CH_03,1.5
+伊賀の天然水強炭酸水,WEB_AMAZON,1.5
+伊賀の天然水強炭酸水,WEB_RAKUTEN,1.5
+伊賀の天然水強炭酸水,PI_46,1.5
+伊賀の天然水強炭酸水,SEN_22,1.0
+伊賀の天然水強炭酸水,STORE_DRUG_USER,1.0
+伊賀の天然水強炭酸水,PI_45,1.0
+伊賀の天然水強炭酸水,PS_46,1.0
+伊賀の天然水強炭酸水,PSY_REC_FRUGAL,-2.0
+伊賀の天然水強炭酸水,SEN_04,-1.5
+伊賀の天然水強炭酸水,SEN_08,-1.0
+トクホンダッシュエアロ,PI_51,3.0
+トクホンダッシュエアロ,PS_51,3.0
+トクホンダッシュエアロ,SYM_09,3.0
+トクホンダッシュエアロ,SCALE_14,2.5
+トクホンダッシュエアロ,CINFO_14,2.0
+トクホンダッシュエアロ,SYM_04,2.0
+トクホンダッシュエアロ,SYM_05,2.0
+トクホンダッシュエアロ,SYM_06,2.0
+トクホンダッシュエアロ,HOB_01,2.0
+トクホンダッシュエアロ,CH_04,1.5
+トクホンダッシュエアロ,STORE_DRUG_USER,1.5
+トクホンダッシュエアロ,HOB_02,1.0
+トクホンダッシュエアロ,PI_38,1.0
+トクホンダッシュエアロ,SEN_09,1.0
+トクホンダッシュエアロ,AGE,1.0
+トクホンダッシュエアロ,SEN_08,1.0
+トクホンダッシュエアロ,PSY_REC_FRUGAL,-2.0
+トクホンダッシュエアロ,JOB_NONE,-1.0
+トクホンダッシュエアロ,FEMALE,-0.5
+フェイタスZαジクサス,PI_51,3.0
+フェイタスZαジクサス,PS_51,3.0
+フェイタスZαジクサス,SYM_05,3.0
+フェイタスZαジクサス,SYM_04,2.5
+フェイタスZαジクサス,SYM_06,2.5
+フェイタスZαジクサス,SCALE_14,2.5
+フェイタスZαジクサス,CINFO_14,2.0
+フェイタスZαジクサス,SYM_09,2.0
+フェイタスZαジクサス,AGE,2.0
+フェイタスZαジクサス,AGE_50S,2.0
+フェイタスZαジクサス,AGE_20S,-2.0
+フェイタスZαジクサス,PSY_REC_FRUGAL,-2.0
+フェイタスZαジクサス,CH_04,1.5
+フェイタスZαジクサス,STORE_DRUG_USER,1.5
+フェイタスZαジクサス,SEN_03,1.5
+フェイタスZαジクサス,SEN_08,1.5
+フェイタスZαジクサス,SEN_01,-1.5
+フェイタスZαジクサス,AGE_40S,1.0
+フェイタスZαジクサス,PSY_REC_AD,1.0
+ロキソプロフェン系のテープ剤（プライベートブランド）,PI_51,3.0
+ロキソプロフェン系のテープ剤（プライベートブランド）,PS_51,3.0
+ロキソプロフェン系のテープ剤（プライベートブランド）,SEN_22,2.5
+ロキソプロフェン系のテープ剤（プライベートブランド）,SYM_05,2.5
+ロキソプロフェン系のテープ剤（プライベートブランド）,SYM_04,2.5
+ロキソプロフェン系のテープ剤（プライベートブランド）,SCALE_14,2.5
+ロキソプロフェン系のテープ剤（プライベートブランド）,SEN_01,2.0
+ロキソプロフェン系のテープ剤（プライベートブランド）,CINFO_14,2.0
+ロキソプロフェン系のテープ剤（プライベートブランド）,SYM_06,2.0
+ロキソプロフェン系のテープ剤（プライベートブランド）,CH_04,2.0
+ロキソプロフェン系のテープ剤（プライベートブランド）,STORE_DRUG_USER,2.0
+ロキソプロフェン系のテープ剤（プライベートブランド）,SEN_04,-2.0
+ロキソプロフェン系のテープ剤（プライベートブランド）,SEN_02,1.5
+ロキソプロフェン系のテープ剤（プライベートブランド）,PSY_REC_BARGAIN,1.5
+ロキソプロフェン系のテープ剤（プライベートブランド）,STORE_DRUG_CNT,1.5
+ロキソプロフェン系のテープ剤（プライベートブランド）,SYM_09,1.5
+ロキソプロフェン系のテープ剤（プライベートブランド）,AGE,1.5
+ロキソプロフェン系のテープ剤（プライベートブランド）,SEN_08,-1.5
+ロキソプロフェン系のテープ剤（プライベートブランド）,AGE_20S,-1.5
+ロキソプロフェン系のテープ剤（プライベートブランド）,PSY_REC_FRUGAL,-1.0
+い・ろ・は・す天然水,PI_37,3.0
+い・ろ・は・す天然水,PS_37,3.0
+い・ろ・は・す天然水,SCALE_08,2.5
+い・ろ・は・す天然水,PSY_REC_FRUGAL,-2.5
+い・ろ・は・す天然水,CH_01,2.0
+い・ろ・は・す天然水,STORE_CONV_ALL,2.0
+い・ろ・は・す天然水,CINFO_08,1.5
+い・ろ・は・す天然水,CH_03,1.5
+い・ろ・は・す天然水,PI_35,1.5
+い・ろ・は・す天然水,SEN_17,1.5
+い・ろ・は・す天然水,STORE_SUPER_USER,1.0
+い・ろ・は・す天然水,PS_35,1.0
+い・ろ・は・す天然水,HOB_01,1.0
+い・ろ・は・す天然水,GOODS_41,1.0
+い・ろ・は・す天然水,RAIL_ANY_CNT,1.0
+い・ろ・は・す天然水,SEN_08,1.0
+い・ろ・は・す天然水,PSY_REC_AD,1.0
+い・ろ・は・す天然水,JOB_NONE,-1.0
+アイリスオーヤマ タテ型洗濯機,SCALE_16,3.0
+アイリスオーヤマ タテ型洗濯機,CINFO_16,2.5
+アイリスオーヤマ タテ型洗濯機,SEN_01,2.5
+アイリスオーヤマ タテ型洗濯機,WEB_KAKAKU,2.0
+アイリスオーヤマ タテ型洗濯機,CH_08,2.0
+アイリスオーヤマ タテ型洗濯機,PI_14,2.0
+アイリスオーヤマ タテ型洗濯機,SEN_04,-2.0
+アイリスオーヤマ タテ型洗濯機,SEN_02,1.5
+アイリスオーヤマ タテ型洗濯機,PSY_REC_BARGAIN,1.5
+アイリスオーヤマ タテ型洗濯機,HOME_RENT_PRIV,1.5
+アイリスオーヤマ タテ型洗濯機,WEB_RAKUTEN,1.5
+アイリスオーヤマ タテ型洗濯機,WEB_AMAZON,1.5
+アイリスオーヤマ タテ型洗濯機,SEN_03,-1.5
+アイリスオーヤマ タテ型洗濯機,INCOME,-1.5
+アイリスオーヤマ タテ型洗濯機,GOODS_07,-1.5
+アイリスオーヤマ タテ型洗濯機,CH_11,1.0
+アイリスオーヤマ タテ型洗濯機,AGE_20S,1.0
+アイリスオーヤマ タテ型洗濯機,SEN_22,1.0
+アイリスオーヤマ タテ型洗濯機,PSY_REC_FRUGAL,-1.0
+東芝 冷蔵庫,SCALE_16,3.0
+東芝 冷蔵庫,CINFO_16,2.5
+東芝 冷蔵庫,CH_08,2.5
+東芝 冷蔵庫,WEB_KAKAKU,2.0
+東芝 冷蔵庫,SEN_08,2.0
+東芝 冷蔵庫,MARRIED,2.0
+東芝 冷蔵庫,SINGLE,-2.0
+東芝 冷蔵庫,JOB_STUDENT,-2.0
+東芝 冷蔵庫,SEN_29,1.5
+東芝 冷蔵庫,SEN_16,1.5
+東芝 冷蔵庫,SEN_03,1.5
+東芝 冷蔵庫,WITH_KIDS,1.5
+東芝 冷蔵庫,HOME_OWN_HOUSE,1.5
+東芝 冷蔵庫,AGE,1.5
+東芝 冷蔵庫,PSY_REC_FRUGAL,-1.5
+東芝 冷蔵庫,INCOME,1.0
+東芝 冷蔵庫,SEN_13,1.0
+東芝 冷蔵庫,WEB_COOKPAD,1.0
+東芝 冷蔵庫,HOME_OWN_MANSION,1.0
+ONE BY KOSE メラノショット W / メラノショット P,FEMALE,3.0
+ONE BY KOSE メラノショット W / メラノショット P,PI_10,3.0
+ONE BY KOSE メラノショット W / メラノショット P,PS_10,3.0
+ONE BY KOSE メラノショット W / メラノショット P,SCALE_12,3.0
+ONE BY KOSE メラノショット W / メラノショット P,CINFO_12,2.5
+ONE BY KOSE メラノショット W / メラノショット P,PI_12,2.5
+ONE BY KOSE メラノショット W / メラノショット P,PS_12,2.5
+ONE BY KOSE メラノショット W / メラノショット P,SYM_14,2.5
+ONE BY KOSE メラノショット W / メラノショット P,WEB_COSME,2.5
+ONE BY KOSE メラノショット W / メラノショット P,PSY_REC_FRUGAL,-2.5
+ONE BY KOSE メラノショット W / メラノショット P,WEB_WOMAN_CNT,2.0
+ONE BY KOSE メラノショット W / メラノショット P,SEN_01,-2.0
+ONE BY KOSE メラノショット W / メラノショット P,WEB_IG,1.5
+ONE BY KOSE メラノショット W / メラノショット P,PI_11,1.5
+ONE BY KOSE メラノショット W / メラノショット P,SEN_03,1.5
+ONE BY KOSE メラノショット W / メラノショット P,STORE_DRUG_USER,1.5
+ONE BY KOSE メラノショット W / メラノショット P,AGE_40S,1.5
+ONE BY KOSE メラノショット W / メラノショット P,AGE_30S,1.0
+ONE BY KOSE メラノショット W / メラノショット P,STORE_DEPT_USER,1.0
+ONE BY KOSE メラノショット W / メラノショット P,INCOME,1.0
+ハイチオール ホワイティア プレミアム,FEMALE,3.0
+ハイチオール ホワイティア プレミアム,PI_53,3.0
+ハイチオール ホワイティア プレミアム,PS_53,3.0
+ハイチオール ホワイティア プレミアム,SYM_14,3.0
+ハイチオール ホワイティア プレミアム,PI_52,2.5
+ハイチオール ホワイティア プレミアム,SCALE_12,2.5
+ハイチオール ホワイティア プレミアム,PSY_REC_FRUGAL,-2.5
+ハイチオール ホワイティア プレミアム,PS_52,2.0
+ハイチオール ホワイティア プレミアム,PI_06,2.0
+ハイチオール ホワイティア プレミアム,PI_10,2.0
+ハイチオール ホワイティア プレミアム,PI_12,2.0
+ハイチオール ホワイティア プレミアム,SCALE_14,2.0
+ハイチオール ホワイティア プレミアム,SCALE_10,2.0
+ハイチオール ホワイティア プレミアム,CINFO_12,2.0
+ハイチオール ホワイティア プレミアム,WEB_COSME,2.0
+ハイチオール ホワイティア プレミアム,CH_04,1.5
+ハイチオール ホワイティア プレミアム,STORE_DRUG_USER,1.5
+ハイチオール ホワイティア プレミアム,SEN_01,-1.5
+ハイチオール ホワイティア プレミアム,SEN_03,1.0
+明治　アミノコラーゲン,FEMALE,3.0
+明治　アミノコラーゲン,PI_06,3.0
+明治　アミノコラーゲン,PS_06,3.0
+明治　アミノコラーゲン,SCALE_10,3.0
+明治　アミノコラーゲン,CINFO_10,2.5
+明治　アミノコラーゲン,SCALE_12,2.5
+明治　アミノコラーゲン,PI_12,2.5
+明治　アミノコラーゲン,PSY_REC_FRUGAL,-2.5
+明治　アミノコラーゲン,PS_12,2.0
+明治　アミノコラーゲン,PI_10,2.0
+明治　アミノコラーゲン,SYM_14,2.0
+明治　アミノコラーゲン,AGE_20S,-2.0
+明治　アミノコラーゲン,AGE,1.5
+明治　アミノコラーゲン,AGE_40S,1.5
+明治　アミノコラーゲン,AGE_50S,1.5
+明治　アミノコラーゲン,PI_52,1.5
+明治　アミノコラーゲン,CH_04,1.5
+明治　アミノコラーゲン,STORE_DRUG_USER,1.5
+明治　アミノコラーゲン,WEB_COSME,1.5
+明治　アミノコラーゲン,SEN_01,-1.0
+Google Meet,JOB_OFFICE,3.0
+Google Meet,GOODS_20,2.5
+Google Meet,JOB_HOMEMAKER,-2.5
+Google Meet,JOB_NONE,-2.5
+Google Meet,JOB_STUDENT,2.0
+Google Meet,HOB_17,2.0
+Google Meet,WEB_NEWSPICKS,2.0
+Google Meet,INCOME,2.0
+Google Meet,GOODS_19,1.5
+Google Meet,GOODS_22,1.5
+Google Meet,PREF_TOKYO,1.5
+Google Meet,INNOVATOR,1.5
+Google Meet,PSY_NC_THINK,1.5
+Google Meet,JOB_PARTTIME,-1.5
+Google Meet,WEB_FB,1.0
+Google Meet,WEB_X,1.0
+Google Meet,PI_54,1.0
+Google Meet,AGE,-1.0
+Google Meet,FEMALE,-1.0
+Zoom,JOB_OFFICE,3.0
+Zoom,GOODS_20,2.5
+Zoom,JOB_NONE,-2.5
+Zoom,JOB_STUDENT,2.0
+Zoom,HOB_17,2.0
+Zoom,WEB_NEWSPICKS,2.0
+Zoom,INCOME,2.0
+Zoom,JOB_SELF,1.5
+Zoom,GOODS_21,1.5
+Zoom,GOODS_22,1.5
+Zoom,PI_23,1.5
+Zoom,WEB_FB,1.5
+Zoom,PREF_TOKYO,1.5
+Zoom,INNOVATOR,1.5
+Zoom,PSY_NC_THINK,1.5
+Zoom,JOB_HOMEMAKER,-1.5
+Zoom,JOB_PARTTIME,-1.5
+Zoom,PSY_RF_PROMO,1.0
+Zoom,PSY_REC_FRUGAL,-1.0
+ホンダ,PI_13,3.0
+ホンダ,PS_13,2.5
+ホンダ,SCALE_15,2.5
+ホンダ,GOODS2_02,2.5
+ホンダ,GOODS2_03,2.5
+ホンダ,CINFO_15,2.0
+ホンダ,GOODS_02,2.0
+ホンダ,GOODS_03,2.0
+ホンダ,HOB_28,2.0
+ホンダ,GOODS_05,1.5
+ホンダ,GOODS2_04,1.5
+ホンダ,PREF_NORTH_KANTO,1.5
+ホンダ,MARRIED,1.5
+ホンダ,HOME_OWN_HOUSE,1.5
+ホンダ,SINGLE,-1.5
+ホンダ,PSY_REC_FRUGAL,-1.5
+ホンダ,WITH_KIDS,1.0
+ホンダ,HOB_14,1.0
+ホンダ,FEMALE,-1.0
+ホンダ,PREF_TOKYO,-1.0
+タフト,PI_13,3.0
+タフト,GOODS2_03,3.0
+タフト,SCALE_15,2.5
+タフト,HOB_05,2.5
+タフト,PS_13,2.0
+タフト,CINFO_15,2.0
+タフト,GOODS_03,2.0
+タフト,HOB_28,2.0
+タフト,PREF_NORTH_KANTO,2.0
+タフト,GOODS2_04,1.5
+タフト,GOODS_05,1.5
+タフト,HOB_04,1.5
+タフト,SEN_14,1.5
+タフト,SEN_15,1.5
+タフト,PREF_TOKYO,-1.5
+タフト,PSY_REC_FRUGAL,-1.5
+タフト,JOB_NONE,-1.5
+タフト,HOME_OWN_HOUSE,1.0
+タフト,AGE,-1.0
+LIFULL HOME'S,SCALE_01,3.0
+LIFULL HOME'S,CINFO_01,3.0
+LIFULL HOME'S,PI_14,3.0
+LIFULL HOME'S,PS_14,2.5
+LIFULL HOME'S,HOME_RENT_PRIV,2.5
+LIFULL HOME'S,HOME_OWN_HOUSE,-2.5
+LIFULL HOME'S,AGE,-2.0
+LIFULL HOME'S,AGE_20S,2.0
+LIFULL HOME'S,AGE_50S,-2.0
+LIFULL HOME'S,AGE_30S,1.5
+LIFULL HOME'S,HOME_RENT_PUBLIC,1.5
+LIFULL HOME'S,SEN_24,1.5
+LIFULL HOME'S,PSY_REC_COMPARE,1.5
+LIFULL HOME'S,CINFO_04,1.5
+LIFULL HOME'S,HOME_OWN_MANSION,-1.5
+LIFULL HOME'S,HOME_MORTGAGE,-1.5
+LIFULL HOME'S,PSY_REC_FRUGAL,-1.5
+LIFULL HOME'S,PREF_TOKYO,1.0
+アフラック,PI_15,3.0
+アフラック,PS_15,3.0
+アフラック,SCALE_02,3.0
+アフラック,CINFO_02,2.5
+アフラック,MARRIED,2.5
+アフラック,JOB_STUDENT,-2.5
+アフラック,WITH_KIDS,2.0
+アフラック,SINGLE,-2.0
+アフラック,HAS_CHILD,1.5
+アフラック,PI_16,1.5
+アフラック,INCOME,1.5
+アフラック,ASSETS,1.5
+アフラック,AGE,1.5
+アフラック,AGE_20S,-1.5
+アフラック,TV_COMMERCIAL,1.5
+アフラック,PSY_REC_AD,1.5
+アフラック,SEN_08,1.5
+アフラック,PSY_RF_PREV,1.5
+アフラック,PSY_REC_FRUGAL,-1.5
+au PAY,SCALE_05,3.0
+au PAY,CINFO_05,3.0
+au PAY,STORE_LAWSON,2.5
+au PAY,WEB_NETBANK,2.0
+au PAY,CH_12,2.0
+au PAY,PI_54,2.0
+au PAY,PS_54,1.5
+au PAY,PI_26,1.5
+au PAY,CH_01,1.5
+au PAY,STORE_CONV_ALL,1.5
+au PAY,CH_04,1.5
+au PAY,PSY_REC_BARGAIN,1.5
+au PAY,INNOVATOR,1.5
+au PAY,SEN_09,1.5
+au PAY,PSY_REC_FRUGAL,-1.5
+au PAY,JOB_NONE,-1.5
+au PAY,WEB_MERCARI,1.0
+au PAY,AGE,-1.0
+au PAY,AGE_50S,-1.0
+森ビル,PREF_TOKYO,3.0
+森ビル,INCOME,3.0
+森ビル,ASSETS,2.5
+森ビル,SCALE_01,2.5
+森ビル,WEB_NEWSPICKS,2.5
+森ビル,PREF_NORTH_KANTO,-2.5
+森ビル,CINFO_01,2.0
+森ビル,WEB_STOCK,2.0
+森ビル,PI_16,2.0
+森ビル,JOB_OFFICE,2.0
+森ビル,HOB_08,2.0
+森ビル,JOB_NONE,-2.0
+森ビル,RAIL_TOKYU_ODAKYU,1.5
+森ビル,RAIL_ANY_CNT,1.5
+森ビル,STORE_DEPT_USER,1.5
+森ビル,STORE_SEIJOSHII,1.5
+森ビル,JOB_PARTTIME,-1.5
+森ビル,JOB_STUDENT,-1.5
+森ビル,AGE_20S,-1.0
+ahamo,PI_26,3.0
+ahamo,PS_26,3.0
+ahamo,PI_54,2.5
+ahamo,AGE_20S,2.5
+ahamo,AGE,-2.5
+ahamo,AGE_50S,-2.5
+ahamo,PS_54,2.0
+ahamo,CH_12,2.0
+ahamo,WEB_KAKAKU,2.0
+ahamo,INNOVATOR,2.0
+ahamo,SEN_13,-2.0
+ahamo,AGE_30S,1.5
+ahamo,WEB_YT,1.5
+ahamo,WEB_X,1.5
+ahamo,WEB_IG,1.5
+ahamo,SEN_24,1.5
+ahamo,PSY_REC_COMPARE,1.5
+ahamo,SEN_32,-1.5
+ahamo,JOB_HOMEMAKER,-1.0
+Amazonプライム・ビデオ,WEB_PRIME,3.0
+Amazonプライム・ビデオ,WEB_AMAZON,3.0
+Amazonプライム・ビデオ,SCALE_03,3.0
+Amazonプライム・ビデオ,CINFO_03,2.5
+Amazonプライム・ビデオ,WEB_NETFLIX,2.0
+Amazonプライム・ビデオ,PI_21,2.0
+Amazonプライム・ビデオ,PSY_REC_FRUGAL,-2.0
+Amazonプライム・ビデオ,WEB_TVER,1.5
+Amazonプライム・ビデオ,WEB_HULU,1.5
+Amazonプライム・ビデオ,WEB_YT,1.5
+Amazonプライム・ビデオ,PS_21,1.5
+Amazonプライム・ビデオ,HOB_08,1.5
+Amazonプライム・ビデオ,HOB_09,1.5
+Amazonプライム・ビデオ,CH_11,1.5
+Amazonプライム・ビデオ,CH_12,1.5
+Amazonプライム・ビデオ,WEB_ABEMA,1.0
+Amazonプライム・ビデオ,GOODS_32,1.0
+Amazonプライム・ビデオ,AGE,-1.0
+Amazonプライム・ビデオ,JOB_NONE,-1.0
+スカパー！,SCALE_03,3.0
+スカパー！,HOB_06,3.0
+スカパー！,CINFO_03,2.5
+スカパー！,WEB_DAZN,2.5
+スカパー！,PSY_REC_FRUGAL,-2.5
+スカパー！,TV_TOTAL,2.0
+スカパー！,GOODS_32,2.0
+スカパー！,HOB_09,2.0
+スカパー！,FEMALE,-2.0
+スカパー！,AGE_20S,-2.0
+スカパー！,JOB_STUDENT,-2.0
+スカパー！,GOODS_31,1.5
+スカパー！,HOB_07,1.5
+スカパー！,HOB_08,1.5
+スカパー！,AGE,1.5
+スカパー！,AGE_50S,1.5
+スカパー！,INCOME,1.5
+スカパー！,SEN_01,-1.5
+スカパー！,HOB_02,1.0
+スカパー！,HOB_23,1.0

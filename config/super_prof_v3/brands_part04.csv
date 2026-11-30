@@ -1,0 +1,39 @@
+brand,split,category,qtype
+ブテナロックＶα,test,antifungal,buy
+グリーンダカラやさしい麦茶,test,barley_tea,buy
+プリオール薬用リンクル美コルセットゲルn,test,beauty,buy
+スーパードライ,test,beer,buy
+CALPIS濃いめ,test,calpis,buy
+リーフ,test,car_model,car_model
+COSTA,test,coffee,buy
+ワンダ（クリアブラック/ロイヤルラテ）,test,coffee,buy
+こどもちゃれんじ,test,education,use
+フレアフレグランス,test,fabric_softener,buy
+伊右衛門,test,green_tea,buy
+プリュスオーのインバスシリーズ,test,haircare,buy
+サントリー天然水きりっと果実,test,juice,buy
+ピルクルミラクルケア,test,lactic,buy
+TheCHOYA,test,liquor,buy
+アート引越センター,test,moving,use
+チョコラBB,test,otc_vitamin,buy
+丸亀製麺,test,restaurant,use
+のびのびサロンシップ,test,topical_analgesic,buy
+ハリックス,test,topical_analgesic,buy
+ボルタレンEX/ACαテープ,test,topical_analgesic,buy
+第3類パップ剤（プライベートブランド）,test,topical_analgesic,buy
+クリスタルガイザー,test,water,buy
+アイリスオーヤマ ドラム式洗濯機,train,appliance,buy
+りそな銀行,train,bank,account
+SHISEIDO アルティミューン パワライジング セラム,train,beauty,buy
+パーフェクトワン 薬用リンクルストレッチジェル,train,beauty,buy
+資生堂 ザ・コラーゲン,train,beauty,buy
+LINE WORKS,train,biz_tool,use
+アクサのダイレクト自動車保険,train,car_insurance,favor
+マツダ,train,car_maker,car_maker
+タント,train,car_model,car_model
+SUUMO,train,housing_info,use
+住友生命,train,life_insurance,favor
+d払い,train,payment,use
+野村不動産,train,real_estate,corp_aware
+au,train,telecom,contract
+Hulu,train,video,subscribe

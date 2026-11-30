@@ -1,0 +1,607 @@
+brand,item,weight
+ブテナロックＶα,SYM_27,3.0
+ブテナロックＶα,FEMALE,-2.0
+ブテナロックＶα,AGE_40S,1.0
+ブテナロックＶα,AGE_50S,1.5
+ブテナロックＶα,AGE_20S,-1.0
+ブテナロックＶα,STORE_DRUG_USER,1.5
+ブテナロックＶα,CH_04,1.5
+ブテナロックＶα,CINFO_14,2.0
+ブテナロックＶα,SCALE_14,2.0
+ブテナロックＶα,SYM_25,1.0
+ブテナロックＶα,JOB_OFFICE,1.0
+ブテナロックＶα,HOB_01,0.5
+ブテナロックＶα,PSY_REC_FRUGAL,-0.5
+ブテナロックＶα,TV_COMMERCIAL,0.5
+グリーンダカラやさしい麦茶,PI_35,3.0
+グリーンダカラやさしい麦茶,PS_35,3.0
+グリーンダカラやさしい麦茶,WITH_KIDS,2.0
+グリーンダカラやさしい麦茶,CHILD_0_6,2.0
+グリーンダカラやさしい麦茶,CHILD_7_12,1.5
+グリーンダカラやさしい麦茶,SCALE_08,2.0
+グリーンダカラやさしい麦茶,CINFO_08,1.5
+グリーンダカラやさしい麦茶,CH_01,1.0
+グリーンダカラやさしい麦茶,CH_03,1.0
+グリーンダカラやさしい麦茶,STORE_CONV_ALL,1.0
+グリーンダカラやさしい麦茶,FEMALE,0.5
+グリーンダカラやさしい麦茶,SINGLE,-1.0
+グリーンダカラやさしい麦茶,PSY_REC_FRUGAL,-1.0
+グリーンダカラやさしい麦茶,PI_38,1.0
+グリーンダカラやさしい麦茶,SEN_18,1.0
+プリオール薬用リンクル美コルセットゲルn,FEMALE,3.0
+プリオール薬用リンクル美コルセットゲルn,AGE_50S,3.0
+プリオール薬用リンクル美コルセットゲルn,AGE,2.5
+プリオール薬用リンクル美コルセットゲルn,AGE_20S,-2.5
+プリオール薬用リンクル美コルセットゲルn,PI_12,3.0
+プリオール薬用リンクル美コルセットゲルn,PS_12,2.5
+プリオール薬用リンクル美コルセットゲルn,PI_10,1.5
+プリオール薬用リンクル美コルセットゲルn,SYM_14,1.5
+プリオール薬用リンクル美コルセットゲルn,CINFO_12,1.5
+プリオール薬用リンクル美コルセットゲルn,SCALE_12,2.0
+プリオール薬用リンクル美コルセットゲルn,CH_04,1.0
+プリオール薬用リンクル美コルセットゲルn,STORE_DRUG_USER,1.0
+プリオール薬用リンクル美コルセットゲルn,WEB_COSME,1.0
+プリオール薬用リンクル美コルセットゲルn,PSY_REC_FRUGAL,-1.0
+プリオール薬用リンクル美コルセットゲルn,TV_COMMERCIAL,1.0
+スーパードライ,PI_44,3.0
+スーパードライ,PS_44,3.0
+スーパードライ,FEMALE,-1.5
+スーパードライ,AGE_20S,-1.0
+スーパードライ,INCOME,1.0
+スーパードライ,SCALE_08,1.5
+スーパードライ,CINFO_08,1.0
+スーパードライ,SEN_05,1.5
+スーパードライ,SEN_08,1.0
+スーパードライ,CH_03,1.0
+スーパードライ,STORE_CONV_ALL,1.0
+スーパードライ,HOB_06,1.0
+スーパードライ,HOB_21,1.0
+スーパードライ,PI_45,0.5
+スーパードライ,PI_01,-0.5
+スーパードライ,TV_COMMERCIAL,1.0
+スーパードライ,JOB_OFFICE,1.0
+CALPIS濃いめ,PI_31,2.0
+CALPIS濃いめ,PS_31,2.0
+CALPIS濃いめ,PI_39,2.0
+CALPIS濃いめ,PS_39,2.0
+CALPIS濃いめ,SCALE_08,2.0
+CALPIS濃いめ,CINFO_08,1.5
+CALPIS濃いめ,AGE_20S,1.5
+CALPIS濃いめ,AGE_50S,-1.0
+CALPIS濃いめ,WITH_KIDS,1.0
+CALPIS濃いめ,CH_01,1.5
+CALPIS濃いめ,STORE_CONV_ALL,1.5
+CALPIS濃いめ,PI_56,1.0
+CALPIS濃いめ,PI_41,1.0
+CALPIS濃いめ,PSY_REC_FRUGAL,-1.0
+CALPIS濃いめ,FEMALE,0.5
+リーフ,GOODS2_01,3.0
+リーフ,GOODS_01,2.0
+リーフ,SEN_17,1.5
+リーフ,PI_13,2.5
+リーフ,PS_13,2.0
+リーフ,CINFO_15,2.0
+リーフ,SCALE_15,2.0
+リーフ,GOODS_16,1.5
+リーフ,GOODS2_07,1.0
+リーフ,HOME_OWN_HOUSE,1.5
+リーフ,INNOVATOR,1.5
+リーフ,INCOME,1.0
+リーフ,FEMALE,-1.0
+リーフ,HOME_RENT_PRIV,-1.0
+リーフ,PSY_REC_FRUGAL,-1.0
+リーフ,PREF_NORTH_KANTO,0.5
+リーフ,HOB_28,1.0
+COSTA,PI_34,2.0
+COSTA,PS_34,2.0
+COSTA,PI_32,2.0
+COSTA,PS_32,2.0
+COSTA,SCALE_08,2.0
+COSTA,CINFO_08,1.5
+COSTA,STORE_CONV_ALL,2.0
+COSTA,CH_01,1.5
+COSTA,AGE_20S,1.0
+COSTA,AGE_30S,1.0
+COSTA,JOB_OFFICE,1.5
+COSTA,PSY_REC_TREND,1.0
+COSTA,INNOVATOR,1.0
+COSTA,PSY_REC_FRUGAL,-1.5
+COSTA,AGE_50S,-0.5
+ワンダ（クリアブラック/ロイヤルラテ）,PI_32,3.0
+ワンダ（クリアブラック/ロイヤルラテ）,PS_32,3.0
+ワンダ（クリアブラック/ロイヤルラテ）,FEMALE,-2.0
+ワンダ（クリアブラック/ロイヤルラテ）,JOB_OFFICE,1.5
+ワンダ（クリアブラック/ロイヤルラテ）,CH_01,1.5
+ワンダ（クリアブラック/ロイヤルラテ）,STORE_CONV_ALL,1.5
+ワンダ（クリアブラック/ロイヤルラテ）,SCALE_08,1.5
+ワンダ（クリアブラック/ロイヤルラテ）,CINFO_08,1.0
+ワンダ（クリアブラック/ロイヤルラテ）,PI_34,1.0
+ワンダ（クリアブラック/ロイヤルラテ）,PI_03,1.0
+ワンダ（クリアブラック/ロイヤルラテ）,HOB_24,1.0
+ワンダ（クリアブラック/ロイヤルラテ）,AGE_40S,1.0
+ワンダ（クリアブラック/ロイヤルラテ）,TV_COMMERCIAL,1.0
+ワンダ（クリアブラック/ロイヤルラテ）,SEN_01,0.5
+ワンダ（クリアブラック/ロイヤルラテ）,PSY_REC_FRUGAL,-1.0
+こどもちゃれんじ,CHILD_0_6,3.0
+こどもちゃれんじ,CHILD_13_18,-1.5
+こどもちゃれんじ,SINGLE,-2.0
+こどもちゃれんじ,PI_23,2.5
+こどもちゃれんじ,PS_23,2.0
+こどもちゃれんじ,WITH_KIDS,2.0
+こどもちゃれんじ,HAS_CHILD,1.5
+こどもちゃれんじ,AGE_30S,2.0
+こどもちゃれんじ,AGE_50S,-2.5
+こどもちゃれんじ,FEMALE,1.0
+こどもちゃれんじ,JOB_HOMEMAKER,1.0
+こどもちゃれんじ,MARRIED,1.5
+こどもちゃれんじ,COUPLE_ONLY,-1.5
+こどもちゃれんじ,HOB_29,1.0
+こどもちゃれんじ,PSY_NC_THINK,0.5
+フレアフレグランス,PS_08,3.0
+フレアフレグランス,PI_08,2.5
+フレアフレグランス,FEMALE,1.5
+フレアフレグランス,MARRIED,1.0
+フレアフレグランス,WITH_KIDS,1.0
+フレアフレグランス,SINGLE,-1.5
+フレアフレグランス,CH_03,1.5
+フレアフレグランス,CH_04,1.5
+フレアフレグランス,STORE_DRUG_USER,1.5
+フレアフレグランス,STORE_SUPER_USER,1.0
+フレアフレグランス,JOB_HOMEMAKER,1.0
+フレアフレグランス,PSY_REC_TREND,1.0
+フレアフレグランス,TV_COMMERCIAL,1.0
+フレアフレグランス,PSY_REC_FRUGAL,-1.0
+フレアフレグランス,AGE_20S,0.5
+フレアフレグランス,WEB_IG,0.5
+伊右衛門,PI_35,3.0
+伊右衛門,PS_35,3.0
+伊右衛門,SCALE_08,1.5
+伊右衛門,CINFO_08,1.0
+伊右衛門,STORE_CONV_ALL,1.5
+伊右衛門,CH_01,1.0
+伊右衛門,AGE,1.0
+伊右衛門,SEN_05,1.0
+伊右衛門,SEN_29,1.0
+伊右衛門,JOB_OFFICE,1.0
+伊右衛門,TV_COMMERCIAL,1.0
+伊右衛門,PSY_REC_FRUGAL,-1.0
+伊右衛門,PI_37,0.5
+伊右衛門,PI_31,-0.5
+プリュスオーのインバスシリーズ,PI_09,3.0
+プリュスオーのインバスシリーズ,PS_09,2.5
+プリュスオーのインバスシリーズ,FEMALE,2.5
+プリュスオーのインバスシリーズ,AGE_20S,2.0
+プリュスオーのインバスシリーズ,AGE_50S,-1.5
+プリュスオーのインバスシリーズ,SCALE_13,2.0
+プリュスオーのインバスシリーズ,CINFO_13,2.0
+プリュスオーのインバスシリーズ,WEB_IG,1.5
+プリュスオーのインバスシリーズ,WEB_COSME,1.5
+プリュスオーのインバスシリーズ,WEB_WOMAN_CNT,1.5
+プリュスオーのインバスシリーズ,WEB_TIKTOK,1.0
+プリュスオーのインバスシリーズ,STORE_DRUG_USER,1.5
+プリュスオーのインバスシリーズ,CH_04,1.0
+プリュスオーのインバスシリーズ,PSY_REC_TREND,1.5
+プリュスオーのインバスシリーズ,SEN_01,0.5
+プリュスオーのインバスシリーズ,PSY_REC_FRUGAL,-1.0
+サントリー天然水きりっと果実,PI_37,2.0
+サントリー天然水きりっと果実,PS_37,2.0
+サントリー天然水きりっと果実,PI_39,2.0
+サントリー天然水きりっと果実,PS_39,1.5
+サントリー天然水きりっと果実,SCALE_08,2.0
+サントリー天然水きりっと果実,CINFO_08,1.5
+サントリー天然水きりっと果実,STORE_CONV_ALL,1.5
+サントリー天然水きりっと果実,CH_01,1.5
+サントリー天然水きりっと果実,AGE_20S,1.0
+サントリー天然水きりっと果実,AGE_30S,1.0
+サントリー天然水きりっと果実,FEMALE,1.0
+サントリー天然水きりっと果実,PI_31,1.0
+サントリー天然水きりっと果実,PSY_REC_TREND,1.0
+サントリー天然水きりっと果実,PSY_REC_FRUGAL,-1.0
+サントリー天然水きりっと果実,AGE_50S,-0.5
+ピルクルミラクルケア,PI_43,2.0
+ピルクルミラクルケア,PS_43,2.0
+ピルクルミラクルケア,PI_04,2.0
+ピルクルミラクルケア,PS_04,1.5
+ピルクルミラクルケア,PI_02,2.0
+ピルクルミラクルケア,PS_02,1.5
+ピルクルミラクルケア,SYM_16,1.5
+ピルクルミラクルケア,SYM_21,1.5
+ピルクルミラクルケア,SCALE_10,1.5
+ピルクルミラクルケア,CINFO_10,1.5
+ピルクルミラクルケア,CH_03,1.0
+ピルクルミラクルケア,STORE_SUPER_USER,1.0
+ピルクルミラクルケア,FEMALE,1.0
+ピルクルミラクルケア,AGE,0.5
+ピルクルミラクルケア,SEN_18,1.0
+ピルクルミラクルケア,PSY_REC_FRUGAL,-1.0
+TheCHOYA,PI_46,3.0
+TheCHOYA,PS_46,3.0
+TheCHOYA,FEMALE,1.5
+TheCHOYA,AGE_20S,1.0
+TheCHOYA,AGE_30S,1.0
+TheCHOYA,SCALE_08,1.5
+TheCHOYA,CINFO_08,1.0
+TheCHOYA,STORE_CONV_ALL,1.0
+TheCHOYA,CH_03,1.0
+TheCHOYA,PI_44,0.5
+TheCHOYA,PSY_REC_TREND,1.0
+TheCHOYA,HOB_21,1.0
+TheCHOYA,PI_01,-0.5
+TheCHOYA,PSY_REC_FRUGAL,-1.0
+アート引越センター,CINFO_01,2.5
+アート引越センター,SCALE_01,2.5
+アート引越センター,PI_14,2.5
+アート引越センター,PS_14,2.0
+アート引越センター,HOME_RENT_PRIV,2.0
+アート引越センター,HOME_RENT_PUBLIC,1.0
+アート引越センター,HOME_OWN_HOUSE,-2.0
+アート引越センター,AGE_50S,-1.5
+アート引越センター,AGE_20S,1.0
+アート引越センター,AGE_30S,1.5
+アート引越センター,GOODS2_14,1.0
+アート引越センター,GOODS2_13,1.0
+アート引越センター,CINFO_04,1.0
+アート引越センター,SCALE_04,1.0
+アート引越センター,TV_COMMERCIAL,1.0
+アート引越センター,PSY_REC_FRUGAL,-1.0
+アート引越センター,MARRIED,0.5
+チョコラBB,PI_53,3.0
+チョコラBB,PS_53,2.5
+チョコラBB,PI_52,2.0
+チョコラBB,CINFO_14,2.0
+チョコラBB,SCALE_14,2.0
+チョコラBB,SCALE_10,1.0
+チョコラBB,SYM_14,2.5
+チョコラBB,SYM_26,2.0
+チョコラBB,SYM_21,1.5
+チョコラBB,FEMALE,2.0
+チョコラBB,STORE_DRUG_USER,1.5
+チョコラBB,CH_04,1.5
+チョコラBB,PI_47,1.0
+チョコラBB,PI_10,1.0
+チョコラBB,AGE_20S,1.0
+チョコラBB,AGE_30S,1.0
+チョコラBB,PSY_REC_FRUGAL,-1.0
+丸亀製麺,CH_13,2.5
+丸亀製麺,SCALE_11,2.5
+丸亀製麺,CINFO_11,2.0
+丸亀製麺,HOB_21,1.5
+丸亀製麺,WEB_TABELOG,1.0
+丸亀製麺,WEB_HOTPEPPER,1.0
+丸亀製麺,WEB_GURUNAVI,0.5
+丸亀製麺,CH_06,1.5
+丸亀製麺,WITH_KIDS,1.0
+丸亀製麺,SEN_01,1.0
+丸亀製麺,SEN_02,1.0
+丸亀製麺,PSY_REC_FRUGAL,-1.5
+丸亀製麺,PS_05,0.5
+丸亀製麺,AGE_50S,-0.5
+丸亀製麺,TV_COMMERCIAL,1.0
+丸亀製麺,STORE_CONV_ALL,0.5
+のびのびサロンシップ,SYM_04,2.5
+のびのびサロンシップ,SYM_05,2.0
+のびのびサロンシップ,SYM_06,1.5
+のびのびサロンシップ,SYM_09,2.0
+のびのびサロンシップ,SYM_21,1.0
+のびのびサロンシップ,PI_51,2.5
+のびのびサロンシップ,PS_51,2.0
+のびのびサロンシップ,CINFO_14,1.5
+のびのびサロンシップ,SCALE_14,1.5
+のびのびサロンシップ,STORE_DRUG_USER,1.5
+のびのびサロンシップ,CH_04,1.5
+のびのびサロンシップ,AGE,1.5
+のびのびサロンシップ,AGE_20S,-1.5
+のびのびサロンシップ,SEN_01,1.0
+のびのびサロンシップ,TV_COMMERCIAL,1.0
+ハリックス,SYM_04,2.5
+ハリックス,SYM_05,2.5
+ハリックス,SYM_06,2.0
+ハリックス,SYM_09,1.5
+ハリックス,SYM_21,1.0
+ハリックス,PI_51,2.5
+ハリックス,PS_51,2.0
+ハリックス,CINFO_14,1.5
+ハリックス,SCALE_14,1.5
+ハリックス,STORE_DRUG_USER,1.5
+ハリックス,CH_04,1.5
+ハリックス,AGE,2.0
+ハリックス,AGE_50S,1.5
+ハリックス,AGE_20S,-2.0
+ハリックス,TV_NHK,0.5
+ハリックス,TV_COMMERCIAL,1.0
+ボルタレンEX/ACαテープ,PI_51,3.0
+ボルタレンEX/ACαテープ,PS_51,2.5
+ボルタレンEX/ACαテープ,PI_50,1.5
+ボルタレンEX/ACαテープ,SYM_05,2.5
+ボルタレンEX/ACαテープ,SYM_06,2.5
+ボルタレンEX/ACαテープ,SYM_04,2.0
+ボルタレンEX/ACαテープ,SYM_09,1.5
+ボルタレンEX/ACαテープ,CINFO_14,2.0
+ボルタレンEX/ACαテープ,SCALE_14,2.0
+ボルタレンEX/ACαテープ,STORE_DRUG_USER,1.5
+ボルタレンEX/ACαテープ,CH_04,1.5
+ボルタレンEX/ACαテープ,AGE,1.5
+ボルタレンEX/ACαテープ,AGE_20S,-1.5
+ボルタレンEX/ACαテープ,SEN_03,1.0
+ボルタレンEX/ACαテープ,SEN_08,1.0
+ボルタレンEX/ACαテープ,PSY_REC_FRUGAL,-1.0
+ボルタレンEX/ACαテープ,TV_COMMERCIAL,1.0
+第3類パップ剤（プライベートブランド）,SEN_22,2.5
+第3類パップ剤（プライベートブランド）,SEN_01,2.0
+第3類パップ剤（プライベートブランド）,PSY_REC_BARGAIN,1.5
+第3類パップ剤（プライベートブランド）,SYM_04,2.0
+第3類パップ剤（プライベートブランド）,SYM_05,2.0
+第3類パップ剤（プライベートブランド）,SYM_06,1.5
+第3類パップ剤（プライベートブランド）,SYM_09,1.5
+第3類パップ剤（プライベートブランド）,PI_51,2.0
+第3類パップ剤（プライベートブランド）,PS_51,1.5
+第3類パップ剤（プライベートブランド）,STORE_DRUG_USER,1.5
+第3類パップ剤（プライベートブランド）,CH_04,1.5
+第3類パップ剤（プライベートブランド）,STORE_DRUG_CNT,1.0
+第3類パップ剤（プライベートブランド）,SEN_04,-1.5
+第3類パップ剤（プライベートブランド）,SEN_08,-1.0
+第3類パップ剤（プライベートブランド）,AGE,1.0
+第3類パップ剤（プライベートブランド）,CINFO_14,1.0
+第3類パップ剤（プライベートブランド）,SCALE_14,1.0
+クリスタルガイザー,PI_37,3.0
+クリスタルガイザー,PS_37,3.0
+クリスタルガイザー,SCALE_08,1.5
+クリスタルガイザー,CINFO_08,1.0
+クリスタルガイザー,CH_01,1.0
+クリスタルガイザー,STORE_CONV_ALL,1.0
+クリスタルガイザー,WEB_AMAZON,1.0
+クリスタルガイザー,CH_12,1.0
+クリスタルガイザー,SEN_01,1.0
+クリスタルガイザー,HOME_RENT_PRIV,0.5
+クリスタルガイザー,AGE_20S,1.0
+クリスタルガイザー,AGE_30S,0.5
+クリスタルガイザー,HOB_01,1.0
+クリスタルガイザー,PI_38,1.0
+クリスタルガイザー,PSY_REC_FRUGAL,-0.5
+クリスタルガイザー,PI_32,-0.5
+アイリスオーヤマ ドラム式洗濯機,CINFO_16,2.5
+アイリスオーヤマ ドラム式洗濯機,SCALE_16,2.5
+アイリスオーヤマ ドラム式洗濯機,WEB_KAKAKU,2.0
+アイリスオーヤマ ドラム式洗濯機,GOODS_07,1.5
+アイリスオーヤマ ドラム式洗濯機,CH_08,1.5
+アイリスオーヤマ ドラム式洗濯機,SEN_01,1.5
+アイリスオーヤマ ドラム式洗濯機,SEN_02,1.5
+アイリスオーヤマ ドラム式洗濯機,PSY_REC_COMPARE,1.5
+アイリスオーヤマ ドラム式洗濯機,SEN_04,-1.0
+アイリスオーヤマ ドラム式洗濯機,PSY_REC_FRUGAL,-1.0
+アイリスオーヤマ ドラム式洗濯機,WEB_AMAZON,1.0
+アイリスオーヤマ ドラム式洗濯機,WEB_RAKUTEN,1.0
+アイリスオーヤマ ドラム式洗濯機,CH_12,1.0
+アイリスオーヤマ ドラム式洗濯機,MARRIED,1.0
+アイリスオーヤマ ドラム式洗濯機,WITH_KIDS,1.0
+アイリスオーヤマ ドラム式洗濯機,PS_08,1.0
+アイリスオーヤマ ドラム式洗濯機,SEN_29,0.5
+りそな銀行,WEB_NETBANK,2.5
+りそな銀行,PREF_SAITAMA,2.5
+りそな銀行,PREF_TOKYO,1.0
+りそな銀行,PREF_NORTH_KANTO,-1.0
+りそな銀行,HOME_MORTGAGE,2.0
+りそな銀行,HOME_OWN_HOUSE,1.0
+りそな銀行,HOME_OWN_MANSION,1.0
+りそな銀行,HOME_RENT_PRIV,-0.5
+りそな銀行,PI_16,2.0
+りそな銀行,PS_16,1.5
+りそな銀行,CINFO_05,1.5
+りそな銀行,SCALE_05,1.5
+りそな銀行,CINFO_02,1.0
+りそな銀行,JOB_OFFICE,1.0
+りそな銀行,ASSETS,1.0
+りそな銀行,AGE,0.5
+りそな銀行,PSY_RF_PREV,1.0
+SHISEIDO アルティミューン パワライジング セラム,FEMALE,3.0
+SHISEIDO アルティミューン パワライジング セラム,PI_10,2.5
+SHISEIDO アルティミューン パワライジング セラム,PS_10,2.5
+SHISEIDO アルティミューン パワライジング セラム,PI_12,2.0
+SHISEIDO アルティミューン パワライジング セラム,SCALE_12,2.5
+SHISEIDO アルティミューン パワライジング セラム,CINFO_12,2.0
+SHISEIDO アルティミューン パワライジング セラム,WEB_COSME,2.0
+SHISEIDO アルティミューン パワライジング セラム,WEB_WOMAN_CNT,1.5
+SHISEIDO アルティミューン パワライジング セラム,WEB_IG,1.0
+SHISEIDO アルティミューン パワライジング セラム,STORE_DEPT_USER,2.0
+SHISEIDO アルティミューン パワライジング セラム,CH_05,1.5
+SHISEIDO アルティミューン パワライジング セラム,INCOME,1.5
+SHISEIDO アルティミューン パワライジング セラム,SEN_03,2.0
+SHISEIDO アルティミューン パワライジング セラム,SEN_04,1.5
+SHISEIDO アルティミューン パワライジング セラム,SEN_01,-1.5
+SHISEIDO アルティミューン パワライジング セラム,PSY_REC_FRUGAL,-1.5
+SHISEIDO アルティミューン パワライジング セラム,AGE_30S,1.0
+SHISEIDO アルティミューン パワライジング セラム,AGE_40S,1.0
+パーフェクトワン 薬用リンクルストレッチジェル,FEMALE,3.0
+パーフェクトワン 薬用リンクルストレッチジェル,AGE_50S,2.5
+パーフェクトワン 薬用リンクルストレッチジェル,AGE_40S,1.5
+パーフェクトワン 薬用リンクルストレッチジェル,AGE_20S,-2.5
+パーフェクトワン 薬用リンクルストレッチジェル,PI_12,3.0
+パーフェクトワン 薬用リンクルストレッチジェル,PS_12,2.5
+パーフェクトワン 薬用リンクルストレッチジェル,CH_10,2.0
+パーフェクトワン 薬用リンクルストレッチジェル,CH_09,1.5
+パーフェクトワン 薬用リンクルストレッチジェル,TV_COMMERCIAL,1.5
+パーフェクトワン 薬用リンクルストレッチジェル,TV_TOTAL,1.0
+パーフェクトワン 薬用リンクルストレッチジェル,SCALE_12,1.5
+パーフェクトワン 薬用リンクルストレッチジェル,CINFO_12,1.5
+パーフェクトワン 薬用リンクルストレッチジェル,SYM_14,1.5
+パーフェクトワン 薬用リンクルストレッチジェル,SEN_09,1.0
+パーフェクトワン 薬用リンクルストレッチジェル,PSY_REC_AD,1.0
+パーフェクトワン 薬用リンクルストレッチジェル,PSY_REC_FRUGAL,-1.0
+資生堂 ザ・コラーゲン,FEMALE,2.5
+資生堂 ザ・コラーゲン,AGE_40S,1.5
+資生堂 ザ・コラーゲン,AGE_50S,1.5
+資生堂 ザ・コラーゲン,AGE_20S,-1.5
+資生堂 ザ・コラーゲン,PI_06,2.0
+資生堂 ザ・コラーゲン,PS_06,2.0
+資生堂 ザ・コラーゲン,PI_52,1.5
+資生堂 ザ・コラーゲン,SCALE_10,2.0
+資生堂 ザ・コラーゲン,CINFO_10,2.0
+資生堂 ザ・コラーゲン,PI_12,2.0
+資生堂 ザ・コラーゲン,SYM_14,1.5
+資生堂 ザ・コラーゲン,SYM_06,1.0
+資生堂 ザ・コラーゲン,CH_04,1.5
+資生堂 ザ・コラーゲン,STORE_DRUG_USER,1.0
+資生堂 ザ・コラーゲン,PI_02,1.0
+資生堂 ザ・コラーゲン,PSY_REC_FRUGAL,-1.5
+LINE WORKS,JOB_OFFICE,2.5
+LINE WORKS,JOB_SELF,1.5
+LINE WORKS,JOB_HOMEMAKER,-2.0
+LINE WORKS,JOB_NONE,-2.0
+LINE WORKS,JOB_STUDENT,-1.0
+LINE WORKS,WEB_LINE,2.0
+LINE WORKS,HOB_17,1.5
+LINE WORKS,GOODS_20,1.0
+LINE WORKS,WEB_NEWSPICKS,1.5
+LINE WORKS,INNOVATOR,1.5
+LINE WORKS,CINFO_04,1.0
+LINE WORKS,SCALE_04,1.0
+LINE WORKS,SCALE_05,1.0
+LINE WORKS,AGE_30S,1.0
+LINE WORKS,AGE_40S,1.0
+LINE WORKS,PSY_RF_PROMO,1.0
+アクサのダイレクト自動車保険,CINFO_02,2.5
+アクサのダイレクト自動車保険,SCALE_02,2.5
+アクサのダイレクト自動車保険,PI_15,2.5
+アクサのダイレクト自動車保険,PS_15,2.0
+アクサのダイレクト自動車保険,PI_13,2.0
+アクサのダイレクト自動車保険,PS_13,2.0
+アクサのダイレクト自動車保険,GOODS_03,1.5
+アクサのダイレクト自動車保険,GOODS_02,1.0
+アクサのダイレクト自動車保険,CINFO_15,1.5
+アクサのダイレクト自動車保険,SCALE_15,1.0
+アクサのダイレクト自動車保険,WEB_KAKAKU,1.5
+アクサのダイレクト自動車保険,PSY_REC_COMPARE,1.5
+アクサのダイレクト自動車保険,SEN_02,1.0
+アクサのダイレクト自動車保険,PREF_NORTH_KANTO,1.0
+アクサのダイレクト自動車保険,PREF_TOKYO,-0.5
+アクサのダイレクト自動車保険,TV_COMMERCIAL,1.0
+アクサのダイレクト自動車保険,PSY_REC_FRUGAL,-1.0
+マツダ,PI_13,3.0
+マツダ,PS_13,2.5
+マツダ,GOODS2_03,2.0
+マツダ,GOODS2_02,1.5
+マツダ,GOODS_03,1.5
+マツダ,CINFO_15,2.0
+マツダ,SCALE_15,2.0
+マツダ,HOB_28,2.0
+マツダ,HOB_05,1.0
+マツダ,FEMALE,-1.5
+マツダ,SEN_06,1.0
+マツダ,SEN_14,1.5
+マツダ,SEN_15,1.5
+マツダ,PREF_NORTH_KANTO,1.0
+マツダ,HOME_OWN_HOUSE,1.0
+マツダ,PSY_REC_FRUGAL,-1.0
+タント,PI_13,2.5
+タント,PS_13,2.0
+タント,GOODS2_03,2.0
+タント,GOODS_03,1.5
+タント,CINFO_15,1.5
+タント,SCALE_15,1.5
+タント,FEMALE,1.5
+タント,WITH_KIDS,2.0
+タント,CHILD_0_6,2.0
+タント,CHILD_7_12,1.5
+タント,SINGLE,-2.0
+タント,JOB_HOMEMAKER,1.5
+タント,JOB_PARTTIME,1.0
+タント,PREF_NORTH_KANTO,1.5
+タント,PREF_TOKYO,-1.0
+タント,SEN_01,1.0
+タント,INCOME,-0.5
+SUUMO,CINFO_01,3.0
+SUUMO,SCALE_01,3.0
+SUUMO,PI_14,2.5
+SUUMO,PS_14,2.0
+SUUMO,HOME_RENT_PRIV,2.0
+SUUMO,HOME_RENT_PUBLIC,1.0
+SUUMO,HOME_OWN_HOUSE,-1.5
+SUUMO,HOME_MORTGAGE,0.5
+SUUMO,AGE_20S,1.5
+SUUMO,AGE_30S,1.5
+SUUMO,AGE_50S,-1.5
+SUUMO,MARRIED,0.5
+SUUMO,PSY_REC_COMPARE,1.0
+SUUMO,SEN_24,1.0
+SUUMO,CH_12,1.0
+SUUMO,TV_COMMERCIAL,0.5
+住友生命,CINFO_02,2.5
+住友生命,SCALE_02,2.5
+住友生命,PI_15,3.0
+住友生命,PS_15,2.5
+住友生命,MARRIED,1.5
+住友生命,WITH_KIDS,1.5
+住友生命,HAS_CHILD,1.0
+住友生命,AGE_30S,1.0
+住友生命,AGE_40S,1.0
+住友生命,SINGLE,-1.5
+住友生命,JOB_STUDENT,-1.5
+住友生命,PSY_RF_PREV,1.5
+住友生命,SEN_08,1.0
+住友生命,SEN_13,1.0
+住友生命,TV_COMMERCIAL,1.0
+住友生命,SCALE_10,0.5
+住友生命,PI_06,0.5
+d払い,CINFO_05,2.5
+d払い,SCALE_05,3.0
+d払い,STORE_LAWSON,1.5
+d払い,STORE_FAMIMA,1.0
+d払い,STORE_CONV_ALL,1.5
+d払い,CH_01,1.0
+d払い,CH_12,1.5
+d払い,WEB_AMAZON,1.0
+d払い,PI_26,1.5
+d払い,PS_26,1.0
+d払い,PSY_REC_BARGAIN,1.5
+d払い,SEN_01,1.0
+d払い,INNOVATOR,1.0
+d払い,AGE_20S,0.5
+d払い,AGE_30S,1.0
+d払い,PSY_REC_FRUGAL,-1.0
+野村不動産,CINFO_01,2.5
+野村不動産,SCALE_01,2.5
+野村不動産,HOME_OWN_MANSION,2.5
+野村不動産,HOME_MORTGAGE,1.5
+野村不動産,INCOME,2.0
+野村不動産,ASSETS,1.5
+野村不動産,PREF_TOKYO,1.5
+野村不動産,PREF_NORTH_KANTO,-1.5
+野村不動産,WEB_STOCK,1.0
+野村不動産,WEB_NEWSPICKS,1.0
+野村不動産,PI_16,1.5
+野村不動産,PS_16,1.0
+野村不動産,JOB_OFFICE,1.0
+野村不動産,AGE,1.0
+野村不動産,AGE_20S,-1.0
+野村不動産,TV_TOTAL,0.5
+au,PI_54,2.0
+au,PS_54,1.5
+au,PI_26,2.0
+au,PS_26,1.5
+au,CINFO_05,1.5
+au,SCALE_05,1.5
+au,STORE_LAWSON,1.5
+au,AGE_20S,1.0
+au,TV_COMMERCIAL,1.5
+au,SEN_05,1.5
+au,SEN_08,1.0
+au,PSY_REC_AD,1.0
+au,SEN_01,-1.0
+au,PSY_REC_BARGAIN,-0.5
+au,WEB_LINE,0.5
+au,WEB_TIKTOK,0.5
+Hulu,WEB_HULU,3.0
+Hulu,CINFO_03,2.5
+Hulu,SCALE_03,2.5
+Hulu,WEB_TVER,1.0
+Hulu,WEB_NETFLIX,1.0
+Hulu,WEB_PRIME,1.0
+Hulu,WEB_DISNEY,1.0
+Hulu,HOB_09,2.0
+Hulu,HOB_08,1.0
+Hulu,PI_21,1.0
+Hulu,PS_21,1.0
+Hulu,TV_COMMERCIAL,1.0
+Hulu,GOODS_32,1.0
+Hulu,PSY_REC_FRUGAL,-1.5
+Hulu,AGE_20S,0.5

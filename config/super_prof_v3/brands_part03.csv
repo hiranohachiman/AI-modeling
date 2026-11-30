@@ -1,0 +1,40 @@
+brand,split,category,qtype
+ピロエースW,test,antifungal,buy
+やかんの麦茶,test,barley_tea,buy
+トランシーノ薬用ブライトニングフェイシャルマスク,test,beauty,buy
+ハイチオールCプラス2,test,beauty_supplement,buy
+献血,test,blood_donation,do
+フィット,test,car_model,car_model
+三ツ矢シリーズ,test,carbonated,buy
+ジョージアジャパンクラフトマン,test,coffee,buy
+DMM英会話,test,education,use
+ソフラン,test,fabric_softener,buy
+お～いお茶,test,green_tea,buy
+THEANSWERのインバスシリーズ,test,haircare,buy
+三井のリハウス,test,housing,interest
+キリンプラズマ乳酸菌シリーズ,test,lactic,buy
+トップ,test,laundry,buy
+アリさんマークの引越社,test,moving,use
+アリナミンEXプラス,test,otc_vitamin,buy
+サイゼリヤ,test,restaurant,use
+伊賀の天然水強炭酸水,test,sparkling_water,buy
+トクホンダッシュエアロ,test,topical_analgesic,buy
+フェイタスZαジクサス,test,topical_analgesic,buy
+ロキソプロフェン系のテープ剤（プライベートブランド）,test,topical_analgesic,buy
+い・ろ・は・す天然水,test,water,buy
+アイリスオーヤマ タテ型洗濯機,train,appliance,buy
+東芝 冷蔵庫,train,appliance,buy
+ONE BY KOSE メラノショット W / メラノショット P,train,beauty,buy
+ハイチオール ホワイティア プレミアム,train,beauty,buy
+明治　アミノコラーゲン,train,beauty,buy
+Google Meet,train,biz_tool,use
+Zoom,train,biz_tool,use
+ホンダ,train,car_maker,car_maker
+タフト,train,car_model,car_model
+LIFULL HOME'S,train,housing_info,use
+アフラック,train,life_insurance,favor
+au PAY,train,payment,use
+森ビル,train,real_estate,corp_aware
+ahamo,train,telecom,use
+Amazonプライム・ビデオ,train,video,use
+スカパー！,train,video,subscribe

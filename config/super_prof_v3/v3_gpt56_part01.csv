@@ -1,0 +1,469 @@
+brand,item,weight
+エクシブ,SYM_27,3.0
+エクシブ,CINFO_14,2.5
+エクシブ,SCALE_14,2.5
+エクシブ,CH_04,2.0
+エクシブ,STORE_DRUG_USER,2.0
+エクシブ,PI_51,1.5
+エクシブ,PS_51,1.5
+エクシブ,AGE_50S,1.5
+エクシブ,AGE_40S,1.0
+エクシブ,FEMALE,-2.0
+エクシブ,AGE_20S,-1.5
+エクシブ,PSY_REC_FRUGAL,-1.0
+洋服の青山,JOB_OFFICE,3.0
+洋服の青山,CH_06,2.0
+洋服の青山,SEN_04,1.5
+洋服の青山,SEN_08,1.5
+洋服の青山,SEN_16,1.5
+洋服の青山,MARRIED,1.0
+洋服の青山,AGE_40S,1.0
+洋服の青山,AGE_50S,1.0
+洋服の青山,FEMALE,-2.0
+洋服の青山,JOB_HOMEMAKER,-2.5
+洋服の青山,JOB_STUDENT,-2.0
+洋服の青山,PSY_REC_FRUGAL,-1.0
+エリクシールホワイトクリアエフェクトマスク,PI_10,3.0
+エリクシールホワイトクリアエフェクトマスク,PS_10,2.5
+エリクシールホワイトクリアエフェクトマスク,PI_12,2.5
+エリクシールホワイトクリアエフェクトマスク,CINFO_12,2.5
+エリクシールホワイトクリアエフェクトマスク,SCALE_12,2.5
+エリクシールホワイトクリアエフェクトマスク,WEB_COSME,2.0
+エリクシールホワイトクリアエフェクトマスク,WEB_WOMAN_CNT,2.0
+エリクシールホワイトクリアエフェクトマスク,FEMALE,2.5
+エリクシールホワイトクリアエフェクトマスク,SYM_14,2.0
+エリクシールホワイトクリアエフェクトマスク,AGE_40S,1.5
+エリクシールホワイトクリアエフェクトマスク,SEN_03,1.0
+エリクシールホワイトクリアエフェクトマスク,PSY_REC_FRUGAL,-1.5
+シナールLホワイトエクシアプレミアム2000,PI_53,3.0
+シナールLホワイトエクシアプレミアム2000,PS_53,2.5
+シナールLホワイトエクシアプレミアム2000,PI_52,2.0
+シナールLホワイトエクシアプレミアム2000,CINFO_14,2.5
+シナールLホワイトエクシアプレミアム2000,SCALE_14,2.5
+シナールLホワイトエクシアプレミアム2000,CINFO_10,2.0
+シナールLホワイトエクシアプレミアム2000,SCALE_10,2.0
+シナールLホワイトエクシアプレミアム2000,CH_04,1.5
+シナールLホワイトエクシアプレミアム2000,STORE_DRUG_USER,1.5
+シナールLホワイトエクシアプレミアム2000,FEMALE,2.0
+シナールLホワイトエクシアプレミアム2000,SYM_14,2.0
+シナールLホワイトエクシアプレミアム2000,PSY_REC_FRUGAL,-1.0
+金麦,PI_45,3.0
+金麦,PS_45,3.0
+金麦,CINFO_08,2.0
+金麦,SCALE_08,2.0
+金麦,SEN_01,1.5
+金麦,SEN_02,1.5
+金麦,CH_03,1.5
+金麦,STORE_SUPER_USER,1.5
+金麦,AGE_40S,1.0
+金麦,AGE_50S,1.0
+金麦,JOB_STUDENT,-2.0
+金麦,PSY_REC_FRUGAL,-1.0
+トヨタ自動車,PI_13,3.0
+トヨタ自動車,PS_13,2.5
+トヨタ自動車,CINFO_15,2.5
+トヨタ自動車,SCALE_15,2.5
+トヨタ自動車,GOODS2_02,2.0
+トヨタ自動車,GOODS2_03,2.0
+トヨタ自動車,HOB_28,1.5
+トヨタ自動車,SEN_04,1.5
+トヨタ自動車,SEN_29,1.5
+トヨタ自動車,PREF_NORTH_KANTO,1.5
+トヨタ自動車,SINGLE,-1.0
+トヨタ自動車,PSY_REC_FRUGAL,-1.5
+ファンタ,PI_31,3.0
+ファンタ,PS_31,3.0
+ファンタ,CINFO_08,2.0
+ファンタ,SCALE_08,2.0
+ファンタ,CH_01,1.5
+ファンタ,STORE_CONV_ALL,1.5
+ファンタ,AGE_20S,2.0
+ファンタ,JOB_STUDENT,1.5
+ファンタ,PSY_REC_TREND,1.0
+ファンタ,AGE, -1.5
+ファンタ,AGE_50S,-2.0
+ファンタ,PSY_REC_FRUGAL,-1.0
+クラフトボスシリーズ,PI_32,2.5
+クラフトボスシリーズ,PS_32,2.5
+クラフトボスシリーズ,PI_34,2.5
+クラフトボスシリーズ,PS_34,2.5
+クラフトボスシリーズ,CINFO_08,2.0
+クラフトボスシリーズ,SCALE_08,2.0
+クラフトボスシリーズ,CH_01,1.5
+クラフトボスシリーズ,STORE_CONV_ALL,1.5
+クラフトボスシリーズ,JOB_OFFICE,2.0
+クラフトボスシリーズ,AGE_20S,1.0
+クラフトボスシリーズ,JOB_NONE,-1.5
+クラフトボスシリーズ,PSY_REC_FRUGAL,-1.0
+消臭元,PS_08,3.0
+消臭元,PI_08,2.5
+消臭元,CH_04,2.0
+消臭元,CH_03,1.5
+消臭元,STORE_DRUG_USER,2.0
+消臭元,STORE_SUPER_USER,1.5
+消臭元,FEMALE,1.5
+消臭元,MARRIED,1.5
+消臭元,WITH_KIDS,1.5
+消臭元,HOME_OWN_HOUSE,1.0
+消臭元,SINGLE,-1.5
+消臭元,PSY_REC_FRUGAL,-1.0
+家庭教師のトライ,PI_23,3.0
+家庭教師のトライ,PS_23,2.5
+家庭教師のトライ,CHILD_7_12,3.0
+家庭教師のトライ,CHILD_13_18,3.0
+家庭教師のトライ,WITH_KIDS,2.5
+家庭教師のトライ,HAS_CHILD,2.0
+家庭教師のトライ,INCOME,1.5
+家庭教師のトライ,PSY_RF_PROMO,1.5
+家庭教師のトライ,PSY_NC_THINK,1.0
+家庭教師のトライ,SINGLE,-2.5
+家庭教師のトライ,CHILD_0_6,-1.0
+家庭教師のトライ,PSY_REC_FRUGAL,-1.5
+ドミノ・ピザ,CH_13,3.0
+ドミノ・ピザ,CINFO_11,2.5
+ドミノ・ピザ,SCALE_11,2.5
+ドミノ・ピザ,WEB_HOTPEPPER,1.5
+ドミノ・ピザ,WEB_TABELOG,1.5
+ドミノ・ピザ,PI_30,2.0
+ドミノ・ピザ,PS_30,2.0
+ドミノ・ピザ,WITH_KIDS,1.5
+ドミノ・ピザ,AGE_20S,1.0
+ドミノ・ピザ,CH_12,1.0
+ドミノ・ピザ,AGE_50S,-1.0
+ドミノ・ピザ,PSY_REC_FRUGAL,-1.5
+綾鷹濃い抹茶ラテ,PI_35,3.0
+綾鷹濃い抹茶ラテ,PS_35,2.5
+綾鷹濃い抹茶ラテ,PI_33,1.5
+綾鷹濃い抹茶ラテ,CINFO_08,2.0
+綾鷹濃い抹茶ラテ,SCALE_08,2.0
+綾鷹濃い抹茶ラテ,CH_01,1.5
+綾鷹濃い抹茶ラテ,STORE_CONV_ALL,1.5
+綾鷹濃い抹茶ラテ,FEMALE,1.0
+綾鷹濃い抹茶ラテ,AGE_20S,1.0
+綾鷹濃い抹茶ラテ,PSY_REC_TREND,1.5
+綾鷹濃い抹茶ラテ,AGE_50S,-1.0
+綾鷹濃い抹茶ラテ,PSY_REC_FRUGAL,-1.0
+プラウド,CINFO_01,3.0
+プラウド,SCALE_01,3.0
+プラウド,HOME_OWN_MANSION,2.0
+プラウド,HOME_MORTGAGE,1.5
+プラウド,INCOME,2.5
+プラウド,ASSETS,2.0
+プラウド,MARRIED,1.5
+プラウド,SEN_03,1.5
+プラウド,SEN_04,1.5
+プラウド,SEN_24,1.5
+プラウド,PSY_REC_FRUGAL,-2.0
+プラウド,JOB_STUDENT,-2.5
+PLUSカルピス睡眠・腸活ケア,PI_04,2.5
+PLUSカルピス睡眠・腸活ケア,PS_04,2.5
+PLUSカルピス睡眠・腸活ケア,PI_02,2.0
+PLUSカルピス睡眠・腸活ケア,CINFO_08,2.0
+PLUSカルピス睡眠・腸活ケア,SCALE_08,2.0
+PLUSカルピス睡眠・腸活ケア,CINFO_10,1.5
+PLUSカルピス睡眠・腸活ケア,SCALE_10,1.5
+PLUSカルピス睡眠・腸活ケア,SYM_16,1.0
+PLUSカルピス睡眠・腸活ケア,SYM_21,1.5
+PLUSカルピス睡眠・腸活ケア,FEMALE,1.0
+PLUSカルピス睡眠・腸活ケア,SEN_18,1.0
+PLUSカルピス睡眠・腸活ケア,PSY_REC_FRUGAL,-1.0
+アタック,PS_08,3.0
+アタック,PI_08,3.0
+アタック,CH_03,2.0
+アタック,CH_04,2.0
+アタック,STORE_SUPER_USER,1.5
+アタック,STORE_DRUG_USER,1.5
+アタック,FEMALE,1.5
+アタック,MARRIED,1.5
+アタック,WITH_KIDS,1.5
+アタック,SEN_05,1.0
+アタック,SINGLE,-1.5
+アタック,PSY_REC_FRUGAL,-1.0
+アコム,PI_17,3.0
+アコム,PS_17,3.0
+アコム,CINFO_06,3.0
+アコム,SCALE_06,3.0
+アコム,SEN_27,2.5
+アコム,WEB_NETBANK,1.0
+アコム,JOB_PARTTIME,1.5
+アコム,AGE_20S,1.0
+アコム,INCOME,-2.5
+アコム,ASSETS,-2.5
+アコム,PSY_RF_PREV,-1.0
+アコム,PSY_REC_FRUGAL,-1.0
+シュミテクト,SYM_33,3.0
+シュミテクト,CINFO_14,2.5
+シュミテクト,SCALE_14,2.5
+シュミテクト,CH_04,2.0
+シュミテクト,STORE_DRUG_USER,2.0
+シュミテクト,AGE,1.5
+シュミテクト,AGE_40S,1.0
+シュミテクト,AGE_50S,1.5
+シュミテクト,SEN_03,1.0
+シュミテクト,SEN_18,1.0
+シュミテクト,AGE_20S,-1.5
+シュミテクト,PSY_REC_FRUGAL,-1.0
+東海旅客鉄道,RAIL_TOKAIDO,3.0
+東海旅客鉄道,HOB_26,2.5
+東海旅客鉄道,PI_20,2.0
+東海旅客鉄道,PS_20,2.0
+東海旅客鉄道,WEB_NORIKAE,1.5
+東海旅客鉄道,RAIL_ANY_CNT,1.5
+東海旅客鉄道,JOB_OFFICE,1.5
+東海旅客鉄道,INCOME,1.5
+東海旅客鉄道,PREF_TOKYO,1.0
+東海旅客鉄道,PREF_KANAGAWA,1.0
+東海旅客鉄道,PREF_NORTH_KANTO,-1.5
+東海旅客鉄道,PSY_REC_FRUGAL,-1.0
+サントリー天然水SPARKLING／レモン,PI_37,3.0
+サントリー天然水SPARKLING／レモン,PS_37,3.0
+サントリー天然水SPARKLING／レモン,PI_31,1.5
+サントリー天然水SPARKLING／レモン,CINFO_08,2.0
+サントリー天然水SPARKLING／レモン,SCALE_08,2.0
+サントリー天然水SPARKLING／レモン,CH_01,1.5
+サントリー天然水SPARKLING／レモン,STORE_CONV_ALL,1.5
+サントリー天然水SPARKLING／レモン,HOB_01,1.5
+サントリー天然水SPARKLING／レモン,SEN_18,1.0
+サントリー天然水SPARKLING／レモン,AGE_20S,1.0
+サントリー天然水SPARKLING／レモン,AGE_50S,-1.0
+サントリー天然水SPARKLING／レモン,PSY_REC_FRUGAL,-1.0
+サロンパス,SYM_04,3.0
+サロンパス,SYM_05,2.5
+サロンパス,SYM_06,2.0
+サロンパス,SYM_09,2.0
+サロンパス,PI_51,2.5
+サロンパス,PS_51,2.5
+サロンパス,CINFO_14,2.5
+サロンパス,SCALE_14,2.5
+サロンパス,CH_04,1.5
+サロンパス,STORE_DRUG_USER,1.5
+サロンパス,AGE_50S,1.5
+サロンパス,AGE_20S,-1.5
+パテックス,SYM_04,2.5
+パテックス,SYM_05,3.0
+パテックス,SYM_06,2.5
+パテックス,SYM_09,2.0
+パテックス,PI_51,2.5
+パテックス,PS_51,2.5
+パテックス,CINFO_14,2.5
+パテックス,SCALE_14,2.5
+パテックス,CH_04,1.5
+パテックス,STORE_DRUG_USER,1.5
+パテックス,AGE_50S,1.5
+パテックス,AGE_20S,-1.5
+ロキソニンEXテープ,SYM_04,2.5
+ロキソニンEXテープ,SYM_05,3.0
+ロキソニンEXテープ,SYM_06,2.5
+ロキソニンEXテープ,SYM_09,2.5
+ロキソニンEXテープ,PI_51,3.0
+ロキソニンEXテープ,PS_51,3.0
+ロキソニンEXテープ,CINFO_14,2.5
+ロキソニンEXテープ,SCALE_14,2.5
+ロキソニンEXテープ,CH_04,1.5
+ロキソニンEXテープ,STORE_DRUG_USER,1.5
+ロキソニンEXテープ,SEN_04,1.0
+ロキソニンEXテープ,AGE_20S,-1.0
+トリバゴ,PI_20,3.0
+トリバゴ,PS_20,2.5
+トリバゴ,HOB_26,2.5
+トリバゴ,HOB_27,2.0
+トリバゴ,CINFO_07,1.5
+トリバゴ,SCALE_07,1.5
+トリバゴ,WEB_KAKAKU,1.5
+トリバゴ,SEN_24,2.0
+トリバゴ,PSY_REC_COMPARE,2.5
+トリバゴ,CH_12,1.5
+トリバゴ,JOB_NONE,-1.0
+トリバゴ,PSY_REC_FRUGAL,-1.0
+Panasonic ドラム式洗濯機,GOODS2_11,1.0
+Panasonic ドラム式洗濯機,CINFO_16,3.0
+Panasonic ドラム式洗濯機,SCALE_16,3.0
+Panasonic ドラム式洗濯機,WEB_KAKAKU,2.5
+Panasonic ドラム式洗濯機,CH_08,2.0
+Panasonic ドラム式洗濯機,GOODS_07,2.0
+Panasonic ドラム式洗濯機,WITH_KIDS,1.5
+Panasonic ドラム式洗濯機,MARRIED,1.5
+Panasonic ドラム式洗濯機,INCOME,1.5
+Panasonic ドラム式洗濯機,SEN_09,2.0
+Panasonic ドラム式洗濯機,SINGLE,-1.5
+Panasonic ドラム式洗濯機,PSY_REC_FRUGAL,-2.0
+東芝 タテ型洗濯機,CINFO_16,3.0
+東芝 タテ型洗濯機,SCALE_16,3.0
+東芝 タテ型洗濯機,WEB_KAKAKU,2.5
+東芝 タテ型洗濯機,CH_08,2.0
+東芝 タテ型洗濯機,GOODS_07,1.5
+東芝 タテ型洗濯機,MARRIED,1.5
+東芝 タテ型洗濯機,WITH_KIDS,1.5
+東芝 タテ型洗濯機,SEN_02,2.0
+東芝 タテ型洗濯機,SEN_16,1.5
+東芝 タテ型洗濯機,SEN_29,1.0
+東芝 タテ型洗濯機,SINGLE,-1.0
+東芝 タテ型洗濯機,PSY_REC_FRUGAL,-1.0
+楽天銀行,WEB_NETBANK,3.0
+楽天銀行,WEB_RAKUTEN,3.0
+楽天銀行,CINFO_05,2.5
+楽天銀行,SCALE_05,2.5
+楽天銀行,PI_16,1.5
+楽天銀行,PS_16,1.5
+楽天銀行,WEB_STOCK,1.5
+楽天銀行,CH_12,1.5
+楽天銀行,SEN_09,1.5
+楽天銀行,SEN_24,1.5
+楽天銀行,AGE_50S,-1.0
+楽天銀行,PSY_REC_FRUGAL,-1.0
+トランシーノ 薬用メラノシグナルエッセンス,PI_10,3.0
+トランシーノ 薬用メラノシグナルエッセンス,PS_10,2.5
+トランシーノ 薬用メラノシグナルエッセンス,PI_12,2.5
+トランシーノ 薬用メラノシグナルエッセンス,CINFO_12,2.5
+トランシーノ 薬用メラノシグナルエッセンス,SCALE_12,2.5
+トランシーノ 薬用メラノシグナルエッセンス,WEB_COSME,2.0
+トランシーノ 薬用メラノシグナルエッセンス,WEB_WOMAN_CNT,2.0
+トランシーノ 薬用メラノシグナルエッセンス,FEMALE,2.5
+トランシーノ 薬用メラノシグナルエッセンス,SYM_14,3.0
+トランシーノ 薬用メラノシグナルエッセンス,AGE_40S,1.5
+トランシーノ 薬用メラノシグナルエッセンス,AGE_20S,-1.0
+トランシーノ 薬用メラノシグナルエッセンス,PSY_REC_FRUGAL,-1.5
+ランコム ジェニフィック アルティメ セラム,PI_10,3.0
+ランコム ジェニフィック アルティメ セラム,PS_10,2.5
+ランコム ジェニフィック アルティメ セラム,PI_12,2.5
+ランコム ジェニフィック アルティメ セラム,CINFO_12,3.0
+ランコム ジェニフィック アルティメ セラム,SCALE_12,3.0
+ランコム ジェニフィック アルティメ セラム,WEB_COSME,2.5
+ランコム ジェニフィック アルティメ セラム,WEB_WOMAN_CNT,2.0
+ランコム ジェニフィック アルティメ セラム,FEMALE,2.5
+ランコム ジェニフィック アルティメ セラム,INCOME,2.0
+ランコム ジェニフィック アルティメ セラム,SEN_03,2.0
+ランコム ジェニフィック アルティメ セラム,SEN_04,1.5
+ランコム ジェニフィック アルティメ セラム,PSY_REC_FRUGAL,-2.0
+午後の紅茶 ミルクティー,PI_36,3.0
+午後の紅茶 ミルクティー,PS_36,3.0
+午後の紅茶 ミルクティー,PI_33,2.5
+午後の紅茶 ミルクティー,PS_33,2.5
+午後の紅茶 ミルクティー,CINFO_08,2.0
+午後の紅茶 ミルクティー,SCALE_08,2.0
+午後の紅茶 ミルクティー,CH_01,1.5
+午後の紅茶 ミルクティー,STORE_CONV_ALL,1.5
+午後の紅茶 ミルクティー,FEMALE,1.0
+午後の紅茶 ミルクティー,AGE_20S,1.0
+午後の紅茶 ミルクティー,AGE_50S,-1.0
+午後の紅茶 ミルクティー,PSY_REC_FRUGAL,-1.0
+Slack,JOB_OFFICE,3.0
+Slack,GOODS_20,2.0
+Slack,GOODS_22,1.5
+Slack,HOB_17,2.0
+Slack,WEB_NEWSPICKS,2.0
+Slack,PSY_RF_PROMO,1.5
+Slack,PSY_NC_THINK,1.5
+Slack,INNOVATOR,2.0
+Slack,AGE_20S,1.5
+Slack,AGE_30S,1.5
+Slack,JOB_HOMEMAKER,-2.5
+Slack,JOB_NONE,-2.5
+スバル,PI_13,3.0
+スバル,PS_13,2.5
+スバル,CINFO_15,2.5
+スバル,SCALE_15,2.5
+スバル,HOB_28,2.5
+スバル,HOB_05,1.5
+スバル,GOODS_03,1.5
+スバル,GOODS2_03,2.0
+スバル,SEN_18,1.5
+スバル,PREF_NORTH_KANTO,1.0
+スバル,FEMALE,-1.0
+スバル,PSY_REC_FRUGAL,-1.5
+N BOX,PI_13,3.0
+N BOX,PS_13,2.5
+N BOX,CINFO_15,2.5
+N BOX,SCALE_15,2.5
+N BOX,GOODS2_03,3.0
+N BOX,WITH_KIDS,2.0
+N BOX,CHILD_0_6,1.5
+N BOX,MARRIED,1.5
+N BOX,SEN_09,1.5
+N BOX,SEN_02,1.5
+N BOX,SINGLE,-2.0
+N BOX,PSY_REC_FRUGAL,-1.0
+menu,PI_30,3.0
+menu,PS_30,3.0
+menu,CH_12,2.5
+menu,CINFO_11,2.0
+menu,SCALE_11,2.0
+menu,WEB_HOTPEPPER,1.5
+menu,WEB_TABELOG,1.5
+menu,AGE_20S,2.0
+menu,SINGLE,1.5
+menu,JOB_OFFICE,1.0
+menu,AGE_50S,-2.0
+menu,PSY_REC_FRUGAL,-1.5
+タウンワーク,CINFO_04,3.0
+タウンワーク,SCALE_04,3.0
+タウンワーク,JOB_PARTTIME,2.5
+タウンワーク,JOB_STUDENT,2.0
+タウンワーク,JOB_NONE,2.0
+タウンワーク,AGE_20S,2.0
+タウンワーク,WEB_LINE,1.0
+タウンワーク,CH_01,1.0
+タウンワーク,PSY_RF_PROMO,1.5
+タウンワーク,JOB_OFFICE,-2.0
+タウンワーク,INCOME,-1.0
+タウンワーク,AGE_50S,-1.0
+第一生命,PI_15,3.0
+第一生命,PS_15,2.5
+第一生命,CINFO_02,3.0
+第一生命,SCALE_02,3.0
+第一生命,MARRIED,2.0
+第一生命,WITH_KIDS,2.0
+第一生命,HOME_MORTGAGE,1.5
+第一生命,JOB_OFFICE,1.5
+第一生命,SEN_18,1.5
+第一生命,PSY_RF_PREV,1.5
+第一生命,JOB_STUDENT,-2.5
+第一生命,SINGLE,-1.5
+住友不動産,CINFO_01,3.0
+住友不動産,SCALE_01,3.0
+住友不動産,PI_14,1.5
+住友不動産,PS_14,1.5
+住友不動産,HOME_OWN_HOUSE,1.5
+住友不動産,HOME_OWN_MANSION,1.5
+住友不動産,HOME_MORTGAGE,1.5
+住友不動産,INCOME,2.0
+住友不動産,ASSETS,1.5
+住友不動産,SEN_04,1.5
+住友不動産,JOB_STUDENT,-2.5
+住友不動産,PSY_REC_FRUGAL,-1.5
+SoftBank,PI_26,3.0
+SoftBank,PS_26,2.5
+SoftBank,PI_54,2.0
+SoftBank,PS_54,2.0
+SoftBank,CINFO_05,1.5
+SoftBank,SCALE_05,1.5
+SoftBank,WEB_YT,1.0
+SoftBank,CH_12,1.5
+SoftBank,SEN_09,1.0
+SoftBank,AGE_20S,1.0
+SoftBank,PSY_REC_FRUGAL,-1.5
+SoftBank,AGE_50S,-1.0
+楽天モバイル,PI_26,3.0
+楽天モバイル,PS_26,3.0
+楽天モバイル,WEB_RAKUTEN,2.5
+楽天モバイル,CINFO_05,2.0
+楽天モバイル,SCALE_05,2.0
+楽天モバイル,PI_54,1.5
+楽天モバイル,PS_54,1.5
+楽天モバイル,SEN_01,2.0
+楽天モバイル,SEN_02,1.5
+楽天モバイル,CH_12,1.5
+楽天モバイル,AGE_50S,-1.0
+楽天モバイル,SEN_04,-1.0
+Netflix,WEB_NETFLIX,3.0
+Netflix,CINFO_03,3.0
+Netflix,SCALE_03,3.0
+Netflix,WEB_TVER,1.5
+Netflix,WEB_PRIME,1.5
+Netflix,WEB_HULU,1.5
+Netflix,HOB_08,2.0
+Netflix,HOB_09,2.5
+Netflix,TV_COMMERCIAL,1.0
+Netflix,AGE_20S,1.5
+Netflix,AGE_50S,-1.0
+Netflix,PSY_REC_FRUGAL,-1.5

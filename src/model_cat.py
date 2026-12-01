@@ -16,7 +16,7 @@ import time
 
 import numpy as np
 import pandas as pd
-from catboost import CatBoostClassifier, CatBoostRegressor, Pool
+from catboost import CatBoostClassifier, CatBoostRanker, CatBoostRegressor, Pool
 
 from data import ART, CFG, FILES, question_meta
 from features import build_long
@@ -38,10 +38,9 @@ def _prep_cat(X: pd.DataFrame, feats: list[str]) -> pd.DataFrame:
 
 def _fit_cb(Xtr: pd.DataFrame, y: np.ndarray, feats: list[str], target: str,
             iterations: int, lr: float, depth: int, l2: float, rsm: float,
-            seed: int, threads: int):
+            seed: int, threads: int, group_ids: np.ndarray | None = None):
     cat_idx = [i for i, c in enumerate(feats) if c in CAT_COLS]
     tr_df = _prep_cat(Xtr, feats)
-    pool = Pool(tr_df, label=y, cat_features=cat_idx)
     common = dict(
         iterations=iterations,
         learning_rate=lr,
@@ -56,9 +55,24 @@ def _fit_cb(Xtr: pd.DataFrame, y: np.ndarray, feats: list[str], target: str,
         verbose=False,
         allow_writing_files=False,
     )
-    if target == "bin":
+    if target == "qrank":
+        assert group_ids is not None
+        order = np.argsort(group_ids, kind="mergesort")
+        pool = Pool(tr_df.iloc[order], label=y[order].astype(np.float32),
+                    group_id=group_ids[order], cat_features=cat_idx)
+        m = CatBoostRanker(loss_function="PairLogit:max_pairs=500", **common)
+    elif target == "yrkq":
+        assert group_ids is not None
+        order = np.argsort(group_ids, kind="mergesort")
+        pool = Pool(tr_df.iloc[order], label=y[order].astype(np.float32),
+                    group_id=group_ids[order], cat_features=cat_idx)
+        common_y = {k: v for k, v in common.items() if k != "rsm"}
+        m = CatBoostRanker(loss_function="YetiRank", **common_y)
+    elif target == "bin":
+        pool = Pool(tr_df, label=y, cat_features=cat_idx)
         m = CatBoostClassifier(loss_function="Logloss", **common)
     else:
+        pool = Pool(tr_df, label=y, cat_features=cat_idx)
         m = CatBoostRegressor(loss_function="RMSE", **common)
     m.fit(pool)
     return m, cat_idx
@@ -68,6 +82,10 @@ def _pred_cb(m, X: pd.DataFrame, feats: list[str], cat_idx: list[int], target: s
     pool = Pool(_prep_cat(X, feats), cat_features=cat_idx)
     if target == "bin":
         return m.predict_proba(pool)[:, 1]
+    if target in ("qrank", "yrkq"):
+        from scipy.special import expit
+        # Return sigmoid(raw_score) in (0, 1) so downstream logit/recenter works seamlessly!
+        return expit(np.clip(m.predict(pool), -12.0, 12.0))
     return m.predict(pool)
 
 
@@ -93,9 +111,14 @@ def run_cv(levels: list[str], extras: tuple[str, ...], target: str, name: str,
                 Xva = fix_rel_reference(Xva, Xtr, len(Xtr) // 2 if augment_xcat else len(Xtr))
             feats = [c for c in Xtr.columns if c not in DROP_COLS]
             y = tr["y_ord"].values if target == "ord" else tr["y"].values
-            m, cat_idx = _fit_cb(Xtr, y, feats, target, iterations, lr, depth, l2, rsm, seed, threads)
+            gids = None
+            if target in ("qrank", "yrkq"):
+                half = len(Xtr) // 2 if augment_xcat else len(Xtr)
+                blk = (np.arange(len(Xtr)) >= half).astype(int)
+                gids = pd.factorize(Xtr["qid"].astype(str) + "_" + pd.Series(blk).astype(str))[0].astype(np.int64)
+            m, cat_idx = _fit_cb(Xtr, y, feats, target, iterations, lr, depth, l2, rsm, seed, threads, group_ids=gids)
             raw = _pred_cb(m, Xva, feats, cat_idx, target)
-            pred = recenter(raw, Xva["qid"], base_va, recenter_alpha) if (recenter_alpha > 0 and target == "bin") else raw
+            pred = recenter(raw, Xva["qid"], base_va, recenter_alpha) if (recenter_alpha > 0 and target in ("bin", "qrank", "yrkq")) else raw
             out = Xva[["SampleID", "qid"]].copy()
             out["fold"] = sp.fold
             out["y"] = va["y"].values
@@ -130,12 +153,17 @@ def run_test(extras: tuple[str, ...], target: str, name: str, augment_xcat: bool
     feats = [c for c in Xtr.columns if c not in DROP_COLS]
     assert list(Xtr.columns) == list(Xte.columns)
     y = tr["y_ord"].values if target == "ord" else tr["y"].values
+    gids = None
+    if target in ("qrank", "yrkq"):
+        half = len(Xtr) // 2 if augment_xcat else len(Xtr)
+        blk = (np.arange(len(Xtr)) >= half).astype(int)
+        gids = pd.factorize(Xtr["qid"].astype(str) + "_" + pd.Series(blk).astype(str))[0].astype(np.int64)
     preds = np.zeros(len(Xte), dtype=np.float64)
     for s in range(seeds):
-        m, cat_idx = _fit_cb(Xtr, y, feats, target, iterations, lr, depth, l2, rsm, 42 + s * 100, threads)
+        m, cat_idx = _fit_cb(Xtr, y, feats, target, iterations, lr, depth, l2, rsm, 42 + s * 100, threads, group_ids=gids)
         preds += _pred_cb(m, Xte, feats, cat_idx, target) / seeds
         print(f"  [{name} test] seed {s} done ({time.time()-t0:.1f}s)", flush=True)
-    if target == "bin" and recenter_alpha > 0:
+    if target in ("bin", "qrank", "yrkq") and recenter_alpha > 0:
         preds = recenter(preds, test["qid"], base_te, recenter_alpha)
     p_out = ART / f"testpred_{name}.parquet"
     pd.DataFrame({"RowID": test["RowID"], "SampleID": test["SampleID"], "qid": test["qid"], "pred": preds.astype("float32")}).to_parquet(p_out, index=False)
@@ -145,7 +173,7 @@ def run_test(extras: tuple[str, ...], target: str, name: str, augment_xcat: bool
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("--extra", required=True)
-    ap.add_argument("--target", choices=["bin", "ord"], default="bin")
+    ap.add_argument("--target", choices=["bin", "ord", "qrank", "yrkq"], default="bin")
     ap.add_argument("--levels", nargs="+", default=["L1", "L2", "L3"])
     ap.add_argument("--name", required=True)
     ap.add_argument("--no_xcat", action="store_true")

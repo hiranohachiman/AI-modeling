@@ -1,0 +1,7 @@
+key,brands,qtype,panel_pct
+appliance,Panasonic タテ型洗濯機、Panasonic ドラム式洗濯機、Panasonic 冷蔵庫、アイリスオーヤマ タテ型洗濯機、アイリスオーヤマ ドラム式洗濯機,buy,22.8
+beverage,アサヒ おいしい水、十六茶、午後の紅茶 ミルクティー,buy,45.6
+bank,りそな銀行、三井住友銀行、三菱UFJ銀行、楽天銀行,account,35.7
+job,インディード、タウンワーク、マイナビバイト,use,17.0
+biz_tool,Chatwork、Google Meet、LINE WORKS、Mattermost、Microsoft Teams,use,19.2
+car_insurance,アクサのダイレクト自動車保険、ソニー損保の自動車保険、ＳＯＭＰＯダイレクト損害保険の自動車保険,favor,16.6

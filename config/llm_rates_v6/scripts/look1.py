@@ -1,0 +1,26 @@
+import sys, warnings
+sys.path.insert(0, "/Users/shinnosukehirano/Downloads/AIモデリングコンテスト2026テーマ2/src")
+warnings.filterwarnings("ignore")
+import numpy as np, pandas as pd
+from scipy.special import logit, expit
+pd.set_option("display.width", 250); pd.set_option("display.max_rows", 400); pd.set_option("display.max_colwidth", 60)
+def L(p): return logit(np.clip(np.asarray(p, float), 1e-3, 1 - 1e-3))
+def rm(e): return float(np.sqrt(np.nanmean(np.asarray(e, float) ** 2)))
+S = pd.read_parquet("/tmp/v6/train_stack.parquet"); tr = pd.read_csv("/tmp/v6/train_table.csv").set_index("qid")
+S["n_cat"] = S.groupby("cat").truth.transform("size")
+print("=== 既知役: カテゴリ別 (n, v6 の平均誤差, v6 rmse, 校正 rmse, スタック rmse) ===")
+g = S.groupby("cat").apply(lambda d: pd.Series({"n": len(d), "truth%": expit(d.truth).mean() * 100, "v6K_bias": (d.v6K - d.truth).mean(), "v6K": rm(d.v6K - d.truth), "calL1": rm(d.cal_L1 - d.truth), "stackK": rm(d.stackK - d.truth),
+                                               "v6U_bias": (d.v6U - d.truth).mean(), "v6U": rm(d.v6U - d.truth), "calL2": rm(d.cal_L2 - d.truth), "stackU": rm(d.stackU - d.truth)}))
+print(g.round(3).to_string())
+print("\n小カテゴリ(n<=8) と大カテゴリ(n>8) の既知役 v6 rmse:", round(rm((S.v6K - S.truth)[S.n_cat <= 8]), 4), round(rm((S.v6K - S.truth)[S.n_cat > 8]), 4), " 校正:", round(rm((S.cal_L1 - S.truth)[S.n_cat <= 8]), 4), round(rm((S.cal_L1 - S.truth)[S.n_cat > 8]), 4))
+print("\n=== 学習の飲料 6 問 ===")
+print(tr[tr.category == "beverage"][["brand", "wave", "question", "choices", "n_pos", "actual_pct"]].to_string())
+te = pd.read_csv("/tmp/v6/test_table.csv")
+print("\n=== テスト: category_group × category の設問数 ===")
+print(te.groupby(["category_group", "category"]).size().to_string())
+print("\n=== テストの設問文の型(先頭 30 文字)と n_choices/n_pos ===")
+te["qhead"] = te.question.str.replace(r"「.*?」", "「X」", regex=True).str.slice(0, 60)
+print(te.groupby(["qhead", "n_choices", "n_pos"]).size().to_string())
+tr["qhead"] = tr.question.str.replace(r"「.*?」", "「X」", regex=True).str.slice(0, 60)
+print("\n=== 学習の設問文の型 ===")
+print(tr.groupby(["qhead", "n_choices", "n_pos"]).agg(n=("actual_pct", "size"), mean=("actual_pct", "mean"), cats=("category", lambda s: ",".join(sorted(set(s))))).to_string())

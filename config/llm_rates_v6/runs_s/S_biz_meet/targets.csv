@@ -1,0 +1,9 @@
+qid,wave,survey_date,brand,category,category_group,question,choices,n_choices,n_pos,related_panel_categories,panel_cat_intent_pct,panel_cat_usage_pct
+PI_01_B00003723,1,02/26,Google Meet,biz_tool,biz_tool,あなたは今後Google Meetを利用したいと思いますか。,ぜひ利用したい/利用したい/どちらでもない/利用したくない,4,2,,,
+PI_02_B00003723,2,04/07,Google Meet,biz_tool,biz_tool,あなたは今後Google Meetを利用したいと思いますか。,ぜひ利用したい/利用したい/どちらでもない/利用したくない,4,2,,,
+PI_01_B00003724,1,02/26,Microsoft Teams,biz_tool,biz_tool,あなたは今後Microsoft Teamsを利用したいと思いますか。,ぜひ利用したい/利用したい/どちらでもない/利用したくない,4,2,,,
+PI_02_B00003724,2,04/07,Microsoft Teams,biz_tool,biz_tool,あなたは今後Microsoft Teamsを利用したいと思いますか。,ぜひ利用したい/利用したい/どちらでもない/利用したくない,4,2,,,
+PI_01_B00003729,1,02/26,Webex,biz_tool,biz_tool,あなたは今後Webexを利用したいと思いますか。,ぜひ利用したい/利用したい/どちらでもない/利用したくない,4,2,,,
+PI_02_B00003729,2,04/07,Webex,biz_tool,biz_tool,あなたは今後Webexを利用したいと思いますか。,ぜひ利用したい/利用したい/どちらでもない/利用したくない,4,2,,,
+PI_01_B00003721,1,02/26,Zoom,biz_tool,biz_tool,あなたは今後Zoomを利用したいと思いますか。,ぜひ利用したい/利用したい/どちらでもない/利用したくない,4,2,,,
+PI_02_B00003721,2,04/07,Zoom,biz_tool,biz_tool,あなたは今後Zoomを利用したいと思いますか。,ぜひ利用したい/利用したい/どちらでもない/利用したくない,4,2,,,

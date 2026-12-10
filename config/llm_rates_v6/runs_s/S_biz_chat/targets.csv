@@ -1,0 +1,9 @@
+qid,wave,survey_date,brand,category,category_group,question,choices,n_choices,n_pos,related_panel_categories,panel_cat_intent_pct,panel_cat_usage_pct
+PI_01_B00003726,1,02/24,Chatwork,biz_tool,biz_tool,あなたは今後Chatworkを利用したいと思いますか。,ぜひ利用したい/利用したい/どちらでもない/利用したくない,4,2,,,
+PI_02_B00003726,2,04/01,Chatwork,biz_tool,biz_tool,あなたは今後Chatworkを利用したいと思いますか。,ぜひ利用したい/利用したい/どちらでもない/利用したくない,4,2,,,
+PI_01_B00003727,1,02/24,LINE WORKS,biz_tool,biz_tool,あなたは今後LINE WORKSを利用したいと思いますか。,ぜひ利用したい/利用したい/どちらでもない/利用したくない,4,2,,,
+PI_02_B00003727,2,04/01,LINE WORKS,biz_tool,biz_tool,あなたは今後LINE WORKSを利用したいと思いますか。,ぜひ利用したい/利用したい/どちらでもない/利用したくない,4,2,,,
+PI_01_B00003728,1,02/24,Mattermost,biz_tool,biz_tool,あなたは今後Mattermostを利用したいと思いますか。,ぜひ利用したい/利用したい/どちらでもない/利用したくない,4,2,,,
+PI_02_B00003728,2,04/01,Mattermost,biz_tool,biz_tool,あなたは今後Mattermostを利用したいと思いますか。,ぜひ利用したい/利用したい/どちらでもない/利用したくない,4,2,,,
+PI_01_B00003725,1,02/24,Slack,biz_tool,biz_tool,あなたは今後Slackを利用したいと思いますか。,ぜひ利用したい/利用したい/どちらでもない/利用したくない,4,2,,,
+PI_02_B00003725,2,04/01,Slack,biz_tool,biz_tool,あなたは今後Slackを利用したいと思いますか。,ぜひ利用したい/利用したい/どちらでもない/利用したくない,4,2,,,
